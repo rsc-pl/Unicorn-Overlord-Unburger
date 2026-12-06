@@ -38,6 +38,8 @@ UcScriptMsgConv.fms:47606	72560c723035852ec0045404ecebd81252b65f151c0797acaf8959
 Blizzard Village lies northeast of here..."
 UcScriptMsgConv.fms:47608	4f89c178c69648eadf8aa3bf77aec1e62724f5b56a58a78f105b1e893c003b45	Ramona, I'm back.
 UcScriptMsgConv.fms:47626	2d6e140e1551b3cbcd021bddd47ab936af237d3e3b238cb09d46fe9e4dd1a401	Alain, could you help us with the search?
+UcScriptMsgConv.fms:48097	2b6dfafd30f7e4590e2ed12a358d90c76428fcb2176758c43c2100afd69741c5	Thank you, Alain. Thanks to you, we were able to put an end to the conflict.
+UcScriptMsgConv.fms:48106	ddc58e2a2d857ef9f5217e525e9e304fdbf2708667e598b06b84e23d080f7cea	I'm counting on you, Alain.
 UcScriptMsgConv.fms:49224	de8dd1cb289d085c053a68ec6e3ba6cae84274725fd9bc289e4d5556c619f80a	Gordon?
 UcScriptMsgConv.fms:49231	9b02cfc79abd48351adad3bcc961878eccf19111c1a8ef047a901d14694188cb	Come to think of it, Sandro mentioned something...
 UcScriptMsgConv.fms:49238	712f7d60f947e3a6bb75b03d38839748698a26580a74fa0e6faf976f325cbdcd	I can't believe Gordon... no, Beaumont turned out to be a bad person...
@@ -475,6 +477,7 @@ UcScriptMsgConv.fms:156803	5a21fe9104dc2f3a53b4a63c3acd793d1e103458c93b9a2f81777
 UcScriptMsgConv.fms:156812	9ebb51a0c1969ac57014353ca83fea029d4c7ec1808121cd7f62da2c0b446f4e	Lord Jerome obeyed Zenoira to protect the people of his land...
 UcScriptMsgConv.fms:156814	6673310f13c9b274f7e2cb7d36828b408ce96e07f66016ccc0bdca38fd62bfd9	Lord Jerome acted at once and went to negotiate with them.
 UcScriptMsgConv.fms:157210	89276d34f13847a6f972cae94c3ed1d2a084eae641c4151f6613da6bf111f724	Prince Alain... If you don't want a fight, I'll pretend I never saw you this time.
+UcScriptMsgConv.fms:157212	6a2fc0ab859d9f421caaea2ddb2383b0f1fd28909eacc0b760289159e5a307e4	Prince Alain, the scout is back.
 UcScriptMsgConv.fms:157600	cd3dec24a7fecd1c9b9840bae832b16f98ed3669e9cf5c413d654572c717edd0	...Well fought, Prince Alain.
 UcScriptMsgConv.fms:157615	41e7f2103b79d15cc4fd00d18c8b3c53ec75fa0d49e65f531a35758864f3c786	Fodoquia... We met once, when I was little.
 UcScriptMsgConv.fms:157632	e145e7d7e1cc1858a697830d54f59120a65aaf234f80ff3edc8fc652caad7ac6	Fodoquia, it's too soon for you to die. ...Scarlett.
@@ -503,11 +506,12 @@ UcScriptMsgConv.fms:167208	32cd57b6c95a9e6dc9104758b5000a4e39226768c76ab84526442
 UcScriptMsgConv.fms:168003	9f2e2d84cbad4e28752489f043491d4eec8af8c566fcb6bf2c87cf9339a55e81	You're safe, Reimann!
 UcScriptMsgConv.fms:168804	99c5cd058a4f9656290b34b7965df901b3fee0f871f954c59e367c172ed50944	"Baltro gave me this power
 as part of his experiments with the spell..."
+UcScriptMsgConv.fms:170004	59e2c5097ffe6d051742ab81613781e53ee18bf78ae47ffeaa228a64935fcc6c	I-I'm doing this for my teacher! I won't lose to the likes of you...!
 UcScriptMsgConv.fms:170403	3f3c7c11b7dbdeaeeb06761cfb5c60a73328266b52b69f864ebb50b7f68a2994	Gordon, I have a report.
 UcScriptMsgConv.fms:170408	c241b2cf96392a7d9793843bdae9513472dbcac9c1cc1142fab88bc9d5057116	Gordon, a group has been prowling the area, asking about you...
 UcScriptMsgConv.fms:170800	82ae190dd8581ed344150547d39af021d03b896d5115b975bdc8f0736e7e2a11	Gordon!
 UcScriptMsgConv.fms:171213	cad051e0a26708539d1c2be3930e816f14e2508b4909fbea7cf80dc99b4a4640	Beaumont... Won't you give up now?
-UcScriptMsgConv.fms:171217	39fe01f3c97cc29f33646724fd2d196800d3e04e5aafdff329d0ba32b282e0ee	...All right. First, release Mutsin.
+UcScriptMsgConv.fms:171217	39fe01f3c97cc29f33646724fd2d196800d3e04e5aafdff329d0ba32b282e0ee	...All right. First, release Mr. Mutsin.
 UcScriptMsgConv.fms:171601	07d9bd86a3098f80c027c0532c4a23d863517f6d185dc0a6d07e7cbeacd9c2ff	Mr. Mutsin! I'm so glad you're safe...
 UcScriptMsgConv.fms:173221	b8a210a0e58893c0b115424d8285daac95a03ed15ea1f864fb3f760786c704d7	We've received word that Queen Ilenia's niece, Princess Virginia, has been seen there.
 UcScriptMsgConv.fms:173251	9a998ab6b1c3821cb7d17b18797430ecdd605e6c8f0eb36f8cc02f3961537d1c	Let's help Prince Gilbert retake Drakengard.
@@ -845,7 +849,7 @@ UcScriptMsgConv.fms:334002	da46bc5e007313a7d7224bb4e8904f337d53c99f387a2dfaf4f72
 UcScriptMsgConv.fms:334018	498a59b86332a1861dec116ee8e9c7d17f15b0a24be53410b4f520e1c1ee6ba5	I remember walking along this beach with Queen Ilenia.
 UcScriptMsgConv.fms:334022	052502178db46e228873b443ecfbf30a7b744930ecc87b217729b819b6a2593e	I see... Queen Ilenia was on this beach...
 UcScriptMsgConv.fms:334023	ef0d5f1f8f541d9d269c9aa98091166f985b6a0bff03507ea577242a9b5a1735	Queen Ilenia...?!
-UcScriptMsgConv.fms:334025	7f5e957139e7976ca74061d3966e5d807e1d3e9683180cd18224886301b7f97d	No, for a moment... #w(25)Princess Virginia looked like Queen Ilenia to me.
+UcScriptMsgConv.fms:334025	0ef16ad86c1e1fe2d883a54df33f00008640cb89843552366509cfeab57f19b7	No, Your Highness... #w(25)For a moment, you looked like Queen Ilenia.
 UcScriptMsgConv.fms:334026	9976d5e7439600ddea350eea1cf8e8f022695bfa5da9e254957582b7a81299e7	What? #iLike Queen Ilenia#/i?
 UcScriptMsgConv.fms:334041	f10c728d9bfbbea21e344b79a02875ebf80efa95577d29f1f4e475605ba2844c	Ilenia scolded both of us equally.
 UcScriptMsgConv.fms:334048	6f2a6206e79b64d12ffb7eb3815d81598c24749db23e3f82dbdb4e7709d4c5d5	Ilenia is someone I respect and admire.
@@ -878,7 +882,7 @@ UcScriptMsgConv.fms:341222	4a2b3fab80a802e80b34283046bb237ea9e033fc14172d6ffb8f6
 UcScriptMsgConv.fms:341225	e53ed00a6032be6dc5e55ba352c66f4b6b1c7a76dc3780ef65dc2b17f5a13b6c	Eltolinde can't handle alcohol at all!
 UcScriptMsgConv.fms:341229	59f675c900be57eeb5de3a47fc9adf3e6812eb974b8d3466c402299afae6ccc5	Mordon's heart is every bit as big as his belly!
 UcScriptMsgConv.fms:341231	a66937f081ebe794043ffe284430583eefa85dd27c95cdd3845330506729789b	No... I wasn't talking about Mordon...
-UcScriptMsgConv.fms:341602	d4b6aac356cfef73dde214d6fd2b7f7b4d3fc0d4b390151b662c62090f4a4a3c	Liza? What do you mean, you were overcharged?
+UcScriptMsgConv.fms:341602	e202f9535d24fe92edb5ff8b3ebae1a5c50345a0f43a7dd396b0bf35f0cd540a	"Liza? What do you mean by ""overcharged""?"
 UcScriptMsgConv.fms:342401	331e493a14fcad455ce49a19f1e06916e0cde6a410b778e611f37a688abb914f	Huh?! Liza?!
 UcScriptMsgConv.fms:342416	2fd0abc035d89c8cbf2103b9082067b52984f43ef1228eefd51d0b09fb90955a	Ugh... I can't believe I sacrificed Liza. #w(30)I'll have to go to confession again...
 UcScriptMsgConv.fms:343214	324345831cf905e11bbc67b5bb1db8b844242d92d8ea017aa98ff607c673b172	Ochlys? Where are you?
@@ -913,12 +917,14 @@ UcScriptMsgConv.fms:353603	1d53d6bc06ad9b83b54373447a46ebb37cfd81efd95ff0012940e
 UcScriptMsgConv.fms:354001	18e176acc48d6ee68cc3906442cfc0ec3d4915b8c7032bff1cd44489abf2c7df	Lady Rosalinde...
 UcScriptMsgConv.fms:354018	2b67aa1ed9811c168aa1d7566c5d3de96f9ff85170119fe101ba55f864d8837c	...Lady Rosalinde...
 UcScriptMsgConv.fms:354021	3e483b760580518ea49f8b64e767624130d227e64313205379f55fa258c14108	Lady Rosalinde... May I have a moment?
+UcScriptMsgConv.fms:354026	906212fc613c93cbf5f4062d4a56d701d68e5e5614ec1706f10cf0088b0d86df	Well, Lady Rosalinde...
 UcScriptMsgConv.fms:354040	f8b513761f1f6b4b81f6d2fb71e78505aa4d9bf44dd7f5d5a2393a83e397e7e5	...Lady Rosalinde.
 UcScriptMsgConv.fms:354403	f72f09395237d0a3eed3c73cec33d41fedf1468c3acfceb1495e43a9496e3c0e	I'm sorry, Lady Rosalinde... I left you alone for so long...
 UcScriptMsgConv.fms:354416	95d7642633e879c208a1f35bffd74ff39ec9086ee84108d3d1041d3c5da0a441	! Lady Rosalinde... I thought you'd gone to bed.
 UcScriptMsgConv.fms:354421	4613a93fa478c6ad7351a86b3d94699ea89be0a24cbc102ad2d3cdcd88d96a3e	There's no need to leave a thorn in your heart as well, Lady Rosalinde.
 UcScriptMsgConv.fms:354438	18e176acc48d6ee68cc3906442cfc0ec3d4915b8c7032bff1cd44489abf2c7df	Lady Rosalinde...
 UcScriptMsgConv.fms:354442	6d6484804e9ca5371ae8b565168bcb29390e9bc1ec88494cb99f624375018427	...#w(20)You're the one who's too serious, Lady Rosalinde...
+UcScriptMsgConv.fms:354445	18e176acc48d6ee68cc3906442cfc0ec3d4915b8c7032bff1cd44489abf2c7df	Lady Rosalinde...
 UcScriptMsgConv.fms:354810	7864ca5f4277f9f8a05256b317184bed5344b721a90a6d45e05b8453853175ab	If you had been there, Rosalinde, my apprentices would've been so nervous.
 UcScriptMsgConv.fms:355600	263cfdeca0d63000d70586b5d7d9259ff99cdc8a23c0409702344212a3498fe7	Josef...
 UcScriptMsgConv.fms:355602	268b3c22d11a0bc66d207dc812884dae7c19251e93b6d349398c5b1aec9d5013	Josef, you and the priest were friends for years, weren't you?
@@ -926,7 +932,7 @@ UcScriptMsgConv.fms:355605	2ea1e4744a5052e3fb4303e672f3d5140047c48ec189be44a614c
 UcScriptMsgConv.fms:355611	60cd886ec3cb724423202cb84aae6a147112c02e9b2b65e64eefec259e0c5b40	He told me lots of stories about you when you were young, Josef.
 UcScriptMsgConv.fms:355619	3ffc8b49d1358b922c4b8dace47ea98015129ceb4bb3481da686cef961ad042b	The priest always seemed so happy when he talked about you, Josef.
 UcScriptMsgConv.fms:356401	20889e644415fdd383e497dcda64d486e35c7b208c65c5ddf0ad199146e5b5fc	Scarlett.
-UcScriptMsgConv.fms:356409	b686c7b7596963ce1103d800e25160c78ac3601154844d8efc6942ab9be035fe	Hehe... Your hair is as lustrous as silk as ever, Scarlett...
+UcScriptMsgConv.fms:356409	0bfe808c00f8aa5feb5f7783a5d4ae76397256c00bcf35617c824c499416c5c3	Hehe... Your hair is still as lustrous as silk, Scarlett...
 UcScriptMsgConv.fms:356419	ccf1ed374bb9a2e1d85fd0fd21f2f7d3b35337af634b316ccdaa8d5b0bc1e631	Hehe... I'm happy you came too, Scarlett...
 UcScriptMsgConv.fms:356424	5a8e37630bee59c84d6800a3a4cdbe2c94c84cf563ad3839271ae5cebfbdc02c	You look lovely as you are, Scarlett, but I think makeup would suit you too.
 UcScriptMsgConv.fms:356828	429ef71984ed33d4a61f8a28bd1c34a32ea0156e74f6235703745c96f2e2cdc6	Scarlett...
@@ -1021,6 +1027,7 @@ UcScriptMsgConv.fms:373227	b9c1d2db19a4eba0ea87986727657904ba03e697fd576424b9770
 UcScriptMsgConv.fms:373231	78514d6dd8b8be5526b6ab9c0c62bb4365a21e5459c78e0e71aeca5fec1f5e3b	Sorry, I didn't mean to startle you. #w(30)I'm sure you'll be fine, Jerome.
 UcScriptMsgConv.fms:373235	10a0995f5bbdd99733084bad32ed473647ab5f78fab8f151333be8aedf08fc25	I told Alain about the letters, and he kindly arranged this...
 UcScriptMsgConv.fms:373237	8268aaca30bb95fcab8c8bdfe1c6c075e7e0ea04730a4c62963fd8ccaa0e71e9	I didn't mention it because I thought it would hurt you, Jerome, but...
+UcScriptMsgConv.fms:373243	21366f962d44f66e5f30b86817203c5f99a218a4b2d691dda9caa5bc503ed9d8	A-Alain... that's...
 UcScriptMsgConv.fms:373244	b8984e8e30908a880b55c5f42e6283ed46faecf1351ced099159e9975e6ea5c1	Heh, that's just like Jerome. I've received one too.
 UcScriptMsgConv.fms:373255	e3a8e5824df430c1519b81db7848735d6f74817db4c665d1aedc3f1bd712f8a9	Jerome.
 UcScriptMsgConv.fms:373609	a7dc230f6c54f7846e11d014b8d29029aabcec66e36138d9b05229027fab1a37	I'm speaking as your adoptive father, entrusted with your care by Ilenia.

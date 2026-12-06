@@ -255,7 +255,7 @@ UcArchiveList.fms:971	596b567e1b44	c3929988141f	"A knight of the fallen kingdom 
 ^2/Ilenia^. During ^3/Valmore's rebellion^, he
 fought beside ^4/Ilenia^ against ^5/Valmore^, but
 was defeated and taken prisoner."
-UcArchiveList.fms:972	9337972113ee	3d1a63bef517	"Under ^1/magick of control^, he served as a
+UcArchiveList.fms:972	9337972113ee	3d1a63bef517	"Under the ^1/magick of control^, he served as a
 knight of the ^2/Zenoiran Empire^ and led
 the secret ^3/attack on Palevia^. When
 ^4/Alain^ defeated him, ^5/Alain's ring^ broke
@@ -292,12 +292,11 @@ the ^1/battle for the capital^, Galerius tricked
 over his body. What happened to the ^4/world^
 afterward remains unknown."
 UcArchiveList.fms:981	9b61a1c12cf9	7bb0777346be	" — The Overlord, Defeated —
-Defeated by the ^2/Liberation Army^ in the
-^1/battle for the capital^, Galerius had ^3/Alain^
-strike the final blow and seized his body.
-But the prayers of those bound by the ^4/rite^ and
-the power of the ^5/ring^ thwarted him,
-and he vanished."
+After losing the ^1/battle for the capital^ to
+^2/Liberation Army^ forces, Galerius lets ^3/Alain^
+strike him down, then seizes his body.
+The prayers of those bound by the ^4/rite^ and
+power of the ^5/ring^ thwart him. He vanishes."
 UcArchiveList.fms:982	815704351016	8730ccd176b7	" — Unicorn Overlord —
 Defeated by the ^2/Liberation Army^ in the
 ^1/battle for the capital^, he tried and failed to
@@ -418,13 +417,12 @@ by the ^2/Palevian Orthodoxy^. It is the center
 of the ^3/Palevian Orthodoxy^, whose influence extends
 across the world. Even after surrendering to the
 ^4/Zenoiran Empire^, it retains nominal self-rule."
-UcArchiveList.fms:1007	a43ede710f49	01969332dc1d	"As the ^1/Liberation Army^ advanced, Albion's
-anti-Zenoiran resistance joined the
-^2/Liberation Army^. ^4/Nigel^ of the
-^3/Knights of the Sacred Heart^ also helped.
-The ^6/Liberation Army^ won the
-^5/battle for #FN(A6首都)^, returning sovereignty
-to the ^7/Orthodoxy^."
+UcArchiveList.fms:1007	a43ede710f49	01969332dc1d	"As the ^1/Liberation Army^ advances, Albion's
+resistance joins the ^2/Liberation Army^.
+^4/Nigel^ of the ^3/Knights of the Sacred Heart^
+lends aid. After the ^6/Liberation Army^ wins
+the ^5/battle for #FN(A6首都)^, sovereignty
+returns to the ^7/Orthodoxy^."
 UcArchiveList.fms:1008	3e73405a05f0	6633ab271df2	"A vast empire once said to have ruled most of
 ^1/Fevrith^. Its advanced technology, especially
 its magical arts, far surpassed anything
@@ -853,13 +851,12 @@ bodyguard and strategist. ^3/Hodrick^ and ^4/Clive^
 handle logistics and governance of liberated
 areas. ^5/Chloe^ helps them and also attends
 to ^6/Alain's^ personal needs."
-UcArchiveList.fms:1109	63d2cdcf6813	d713470edf55	"After the fall of the ^1/Zenoiran Empire^ and
-^2/Alain's^ coronation as king of ^3/Cornia^,
-^4/Clive^ reorganized the Liberation Army.
-Regional troops joined their own national armies,
-the core force became Cornia's army, and
-volunteers could return home. The Liberation
-disbanded."
+UcArchiveList.fms:1109	63d2cdcf6813	d713470edf55	"After the ^1/Zenoiran Empire^ falls, after ^2/Alain's^
+coronation in ^3/Cornia^, ^4/Clive^ reforms
+the Liberation. Local units join their own
+nations' armies; the core becomes Cornia's
+army. Others may return home, and the
+Liberation disbands."
 UcArchiveList.fms:1110	5995f7fadb98	b788c7159ac6	"Having overturned the ^1/Zenoiran Empire's^
 overwhelming advantage, the Liberation Army's
 name and emblem passed into legend. The story
@@ -1237,13 +1234,12 @@ welcomed apprentices from near and far.
 Aspiring witches study under a master and
 stay in the village until they are ready to
 practice independently."
-UcArchiveList.fms:1192	5ce30729d8ed	3085d4de7709	"A sorcerer in service of a royal family, also
-called a court mage. In many kingdoms, this
-minister-level post is the highest magical
-authority, overseeing all matters of magick
-and answering only to the monarch. In war,
-the court sorcerer fights beside the ruler
-to protect them."
+UcArchiveList.fms:1192	5ce30729d8ed	3085d4de7709	"A sorcerer serving a royal family, also called
+a court mage. In many kingdoms, this
+minister-level post has supreme authority
+over magick and answers only to the monarch.
+In wartime, the court sorcerer fights beside
+the ruler, wielding a staff to protect them."
 UcArchiveList.fms:1193	f0d94b7f6f62	1280c7e008b9	"A small fort near the ^2/Witches' Village^ in
 southwestern ^1/Cornia^. Young witches who
 had completed their training once gathered
@@ -2059,10 +2055,10 @@ his advice and marches through the ^6/desert^."
 UcArchiveList.fms:1378	70f575dadab7	129f955628f0	"Thanks to ^1/Aubin's^ connections, the ^3/Liberation^
 stays in ^2/#FN(D2前半オアシスの町)^ and hears that ^5/Magellan^,
 lord of ^4/#FN(D2中央の砦)^, has changed and is fighting
-other bandit groups. Suspecting ^6/magick of control^,
+other bandit groups. Suspecting the ^6/magick of control^,
 ^7/Alain^ advances into the ^8/desert^ ready for battle."
 UcArchiveList.fms:1379	cca4df9c2154	78c32ba2bdb9	"After ^1/Magellan's^ defeat, they learn an old man
-traveling with ^3/Gloucester^ had placed him under
+traveling with ^3/Gloucester^ had placed him under the
 ^2/magick of control^. Now himself again,
 ^4/Magellan^ offers to join the ^5/Liberation^ to
 repay them for saving him."
@@ -2072,7 +2068,7 @@ living raiding and working as a mercenary across
 ^4/Drakengard^, while maintaining good relations
 with other gangs. Since falling under the ^5/Zenoiran Army's^
 control, his behavior has changed drastically."
-UcArchiveList.fms:1381	9d64664d3147	bcf253eb8df7	"Freed by ^2/Alain^ from ^1/magick of control^, Magellan
+UcArchiveList.fms:1381	9d64664d3147	bcf253eb8df7	"Freed by ^2/Alain^ from the ^1/magick of control^, Magellan
 returns to himself. His harsh upbringing left him
 merciless toward enemies and careful with money,
 but he always repays kindness. He joins the
@@ -2130,7 +2126,7 @@ UcArchiveList.fms:1394	1b90c607f2fe	571be4f78ac8	"Ancient religious ruins in nor
 including underground areas, and sturdy walls
 make the site large enough to house an entire
 company of troops."
-UcArchiveList.fms:1395	154b61b9503a	cdf11d73a5c4	"Under ^1/magick of control^, ^2/Magellan^ committed
+UcArchiveList.fms:1395	154b61b9503a	cdf11d73a5c4	"Under the ^1/magick of control^, ^2/Magellan^ committed
 acts that cost him his younger sister ^3/Liza's^ trust.
 Hearing ^4/Gloucester^ had also changed and was
 attacking, ^5/Alain^ sets out with ^6/Liza^ to
@@ -2182,7 +2178,7 @@ his true self. ^2/Alain^ invited him to join the
 by his lord's command to protect it as a royal guard,
 even though his kingdom had fallen."
 UcArchiveList.fms:1405	6675336d8a2c	66cbcc9654c4	" — Convinced by the Sellsword —
-Freed from ^1/magick of control^, he regains himself
+Freed from the ^1/magick of control^, he regains himself
 but declines ^2/Alain^'s invitation to join the
 ^3/Liberation^. When ^4/Aramis^ asks him to reconsider,
 he agrees to join the ^5/Liberation^."
@@ -2641,13 +2637,12 @@ turn on his allies if the moment calls for it."
 UcArchiveList.fms:1499	ce6ec45a9f54	5e14e6721a9d	"Foreseeing the ^1/Three Poison Mercenaries'^ defeat,
 he decided to part ways with ^2/Jeremy^ and vanished
 from the battlefield."
-UcArchiveList.fms:1500	e9aae14ca072	f73b52ac5032	"A mercenary band active in ^1/Drakengard^,
-made up mainly of former criminals gathered
-by its leader ^2/Jeremy^. The 'three poisons'
-are desire, anger and ignorance. They sided
-with ^3/Zenoira^ early in the invasion of
-^4/Drakengard^ and fought for the ^5/Zenoiran Army^,
-earning fame on many battlefields."
+UcArchiveList.fms:1500	e9aae14ca072	f73b52ac5032	"A ^1/Drakengard^ mercenary band led by
+^2/Jeremy^, mostly former criminals.
+Its 'three poisons' are desire, anger
+and ignorance. It sided with ^3/Zenoira^
+during the invasion of ^4/Drakengard^ and
+gained fame fighting for the ^5/Zenoiran Army^."
 UcArchiveList.fms:1501	ea2ddafb5963	4cfc897506ff	"For their earlier service, the ^2/Zenoiran Army^
 entrusted them with ruling the ^3/Walled City of
 Adopti^ after ^1/Drakengard^ fell. But when the
@@ -2856,13 +2851,12 @@ from the ^3/spell^, she told ^4/Alain^ that texts in
 the ^6/Tower of Thorns^ might explain his ^5/ring^.
 She joined the ^8/Liberation^ with her
 ^7/older sister^."
-UcArchiveList.fms:1545	9057287f9350	4c2c5c476370	"She helps the ^1/Liberation^ drive the ^3/Zenoiran Army^
-from the ^2/Forest of Thorns^. Deciphering
-texts in the ^4/Tower of Thorns^, she tells ^6/Alain^
-about the ^5/rite of covenant^ and gives him the
-^7/Ring of the Maiden^. She and her older sister
-^9/Rosalinde^ stay with the ^10/Liberation^ to defeat
-^8/Zenoira^."
+UcArchiveList.fms:1545	9057287f9350	4c2c5c476370	"She helps ^1/Liberation^ drive the ^3/Zenoiran Army^
+from the ^2/Forest of Thorns^. She deciphers
+^4/Tower of Thorns^ texts, tells ^6/Alain^ of the
+^5/rite of covenant^ and gives him the
+^7/Ring of the Maiden^. With elder sister ^9/Rosalinde^,
+she joins ^10/Liberation^ against ^8/Zenoira^."
 UcArchiveList.fms:1546	f61fdd61245f	0743614aa461	"Commander-in-chief of the southern army of the
 ^1/Zenoiran Empire^ and a former prominent ^2/Cornian^ noble.
 He fought beside the ^4/queen^ in ^3/Valmore's rebellion^
@@ -3480,13 +3474,12 @@ UcArchiveList.fms:1678	7e8b138d3f94	d784f4755dd1	"After the ^1/Zenoiran Army^ at
 repelled them. Learning that nearly half her soldiers
 had been taken captive, she joined the ^4/Liberation^
 to rescue them."
-UcArchiveList.fms:1679	5b999b633988	29f15d937c1b	"A ^3/wolf bestral^ of the ^2/Whiteflower Squad^,
-a combat unit of the ^1/Frostblooms^. Posted to
-defend ^5/#FN(B2北西の町)^ after the
-^4/Whiteflower Squad^ retook it, he was seized
-in a surprise ^6/Zenoiran Army^ attack and nearly
-taken away as a ^7/bestral^ captive before the
-^8/Liberation^ rescued him."
+UcArchiveList.fms:1679	5b999b633988	29f15d937c1b	"A ^3/wolf bestral^ in the ^2/Whiteflower Squad^
+of the ^1/Frostblooms^. After the
+^4/Whiteflower Squad^ retakes ^5/#FN(B2北西の町)^,
+he guards it. A surprise ^6/Zenoiran Army^ attack
+captures him as a ^7/bestral^, but the
+^8/Liberation^ saves him before he is taken away."
 UcArchiveList.fms:1680	e92b9a754a4b	d5a64cb39c40	"Fighting alongside ^2/Dinah^ and the ^1/Liberation^,
 he repels the ^3/Zenoiran Army^. Many ^5/bestrals^
 from the ^4/town^ were abducted by the
@@ -3915,13 +3908,12 @@ The capital, ^2/#FN(A6首都)^, lies nearby but is
 separated by steep mountains.
 The only road to
 the ^3/cathedral^ passes through two gates."
-UcArchiveList.fms:1786	80a0e881e134	728332d879af	"The defenses across ^1/Albion^ against the
-^2/Liberation^ are supposedly ordered by the
-^4/pontifex^ in the ^3/cathedral^. Yet ^5/Galerius^
-previously ^6/said the pontifex was dead^.
-^7/Alain^ reveals that ^8/Scarlett^ is the ^9/pontifex's^
-daughter, and resolves to learn whether the
-^10/pontifex^ still lives."
+UcArchiveList.fms:1786	80a0e881e134	728332d879af	"^1/Albion^'s defenses against the ^2/Liberation^
+are reportedly ordered by the ^4/pontifex^
+in the ^3/cathedral^. But ^5/Galerius^
+^6/said the pontifex was dead^.
+^7/Alain^ reveals ^8/Scarlett^ is the ^9/pontifex's^
+daughter and seeks proof the ^10/pontifex^ lives."
 UcArchiveList.fms:1787	1863cf3835ab	8be75e229712	"The ^1/pontifex^ is rarely seen, citing illness.
 Though his fate is uncertain, conflict with
 ^2/Zenoira^'s subject state of ^3/Albion^ seems
@@ -4281,12 +4273,11 @@ a group of ruins from the Zenoiran era.
 ^3/Alain^ asks the ^4/great sage^ about ^5/Galerius^. The
 ^6/great sage^ describes ^7/Galerius^ and a key
 event involving the ^8/ancient Zenoiran Empire^."
-UcArchiveList.fms:1863	f27b038a54a9	546aaaf431f9	"A staff inherited by each ^2/pontifex^ of the
-^1/Palevian Orthodoxy^. It embodies the traditions and
-status of
-the hereditary ^3/pontifex^, but also
-bears magick that can restore the ^4/sanctuaries'^
-power. Only someone of the ^5/pontifex's^ bloodline
+UcArchiveList.fms:1863	f27b038a54a9	546aaaf431f9	"A staff passed down by each ^2/pontifex^ of
+the ^1/Palevian Orthodoxy^. A symbol of the
+hereditary ^3/pontifex^'s rank, it is also
+enchanted to restore the ^4/sanctuaries'^ power.
+Only those of ^5/pontifex's^ bloodline
 can wield it."
 UcArchiveList.fms:1864	cc859adcce32	ef5280f53e22	" — Without the Maiden —
 With ^1/Scarlett^ still missing, the time has come
@@ -4367,13 +4358,12 @@ Mortally wounded, the ^3/emperor^ begs to be
 finished off. ^4/Alain^ must decide what to do,
 and ^5/Galerius's^ unexpected true identity
 comes to light."
-UcArchiveList.fms:1879	8c5389a4197c	53214ca1c395	"^2/Alain^ finally defeats ^1/Baltro^, but ^3/Baltro^
-sneers that he cannot lose while the souls of the
-Zenoiran people remain. When ^4/Alain^ speaks
-to them, the souls depart through the gate,
-and the voices of the ^5/Six Sages^ ring out.
-The two who performed the ^6/rite^ raise
-their rings."
+UcArchiveList.fms:1879	8c5389a4197c	53214ca1c395	"^2/Alain^ defeats ^1/Baltro^, but ^3/Baltro^
+scoffs that he cannot lose while Zenoira's
+souls remain. ^4/Alain^ speaks to those souls,
+which depart through the gate. The voices
+of the ^5/Six Sages^ ring out as the two
+partners in the ^6/rite^ raise their rings."
 UcArchiveList.fms:1880	c52c772dad72	2df2651363e1	"A ^2/Zenoiran Army^ commander leading the slaughter in
 the ^1/capital^. She looks exactly like ^3/Scarlett^, but
 has a different name and personality. Records
@@ -12168,8 +12158,7 @@ UcScriptMsgConv.fms:101671	4d9b2be5d1aa	d7dfc6245f8a	...Even so, I don't want th
 UcScriptMsgConv.fms:101672	53b2f7fa52dc	ab43057137c7	A priestess turning against the Orthodoxy...? Repent.
 UcScriptMsgConv.fms:101673	89cc574c0590	643924e50330	Sanatio... He doesn't seem willing to hear us out.
 UcScriptMsgConv.fms:101674	f36857a758ff	25f2c15d63d4	Nigel-dono, there's nothing more to discuss.
-UcScriptMsgConv.fms:101675	9cf58c2ad4b4	46cf202b85cc	"I do.
-If that's how it has to be, I'll force you to listen!"
+UcScriptMsgConv.fms:101675	9cf58c2ad4b4	46cf202b85cc	I still have something to say. If you won't listen, I'll make you!
 UcScriptMsgConv.fms:101676	aa61a092d242	d3905c4668f5	Just a moment. Give me a chance to speak.
 UcScriptMsgConv.fms:101677	e34424d1940a	4a41cd25571c	I'll go and persuade them. Leave it to me.
 UcScriptMsgConv.fms:101678	f7987e14d8e2	f74784bce2ca	Good, the way is clear! Let's press the attack!
@@ -15403,7 +15392,7 @@ UcScriptMsgConv.fms:173615	9a209c31d79d	1b709306eb0b	As heir to the throne, I ha
 UcScriptMsgConv.fms:173616	b8574261b5ce	c135a6bc876e	You're right. I guess I was losing my nerve.
 UcScriptMsgConv.fms:173617	697047721934	9dad5851db5b	Thank you. I'm truly counting on you.
 UcScriptMsgConv.fms:173618	5e9a057cb5aa	93aa5c92b6b8	You're unusually straightforward today. You're making me blush.
-UcScriptMsgConv.fms:173619	69e24bca05d2	1020e5877fce	Oh, that's right.
+UcScriptMsgConv.fms:173619	69e24bca05d2	1020e5877fce	Yes, that's right.
 UcScriptMsgConv.fms:173620	ebbedaa4ae58	10989f3392a7	That's enough training for today. Let's get back before noon.
 UcScriptMsgConv.fms:173621	e8773ce201ed	321c0e19a86a	Is it that time already...?
 UcScriptMsgConv.fms:173623	51e1de0db21e	c0774fadd75e	What's wrong?
@@ -15916,8 +15905,8 @@ UcScriptMsgConv.fms:182417	ad48b1a8a6d7	31c1136bad3a	But those mercenaries are t
 UcScriptMsgConv.fms:182418	3a9ae86bb2bc	0f909f568183	Your Highness, I understand how anxious you are... But to save Scarlett...
 UcScriptMsgConv.fms:182419	a7b1ec1e5293	314f4505654d	We should first defeat the enemy in front of us.
 UcScriptMsgConv.fms:182421	7e481b2f9e8f	d7bd7d03be6d	To think this happened before I could welcome you all...
-UcScriptMsgConv.fms:182422	b4de42e0ca7c	5ed4627a0c68	Your Highness... This is Clive, a member of the Liberation Army he mentioned earlier.
-UcScriptMsgConv.fms:182423	94d23a37b9eb	dbba856d9858	Ah...
+UcScriptMsgConv.fms:182422	b4de42e0ca7c	5ed4627a0c68	Your Highness... This is Clive, the member of the Liberation Army I mentioned earlier.
+UcScriptMsgConv.fms:182423	94d23a37b9eb	dbba856d9858	I see...
 UcScriptMsgConv.fms:182424	0e7c298941e1	c4894487ce24	However...
 UcScriptMsgConv.fms:182801	1ace166717f5	4891aef84cc5	You're alone?
 UcScriptMsgConv.fms:182803	395e039cd8f0	f289d24cd6fa	Thanks to all of you coming after me,
@@ -16948,7 +16937,7 @@ UcScriptMsgConv.fms:205613	4abd11a6e2fe	31933dff5a1e	Yes, sir!
 UcScriptMsgConv.fms:206001	5fc68492208e	55c080510ee6	Prince Gilbert, the Liberation Army has begun advancing on the castle.
 UcScriptMsgConv.fms:206003	09a374f44931	27c7377a6f40	We march as well!
 UcScriptMsgConv.fms:206004	4abd11a6e2fe	31933dff5a1e	Yes, sir!
-UcScriptMsgConv.fms:206401	c283ca748519	712a739ff4ea	I wonder what he wants to talk about.
+UcScriptMsgConv.fms:206401	c283ca748519	712a739ff4ea	I wonder what she wants to talk about.
 UcScriptMsgConv.fms:206402	3399ad66c1c0	69c3697221c1	I'm sorry for calling you here just before the battle.
 UcScriptMsgConv.fms:206403	657bcf7645b9	02165d54e8bc	There's something I absolutely had to discuss with you in private...
 UcScriptMsgConv.fms:206404	24a657b9f610	e9a16118bef0	That swordsman... Prince Ludwig, huh.
@@ -22061,7 +22050,7 @@ UcScriptMsgConv.fms:334020	7888a2cddab7	a595bb11a7c0	...must have been a brief c
 UcScriptMsgConv.fms:334021	7d67f9988f70	aac49ac6c747	Even her usually dignified expression would soften into a smile.
 UcScriptMsgConv.fms:334022	baad093c7040	fb9800fec8c5	I see... Ilenia-sama was on this beach...
 UcScriptMsgConv.fms:334023	e4eeb28e7868	5473e6788651	Ilenia-sama...?!
-UcScriptMsgConv.fms:334025	33ae352a39fa	4fdcf43c8933	No, for a moment... #w(25)Princess Virginia looked like Ilenia-sama to me.
+UcScriptMsgConv.fms:334025	33ae352a39fa	4fdcf43c8933	No, Your Highness... #w(25)For a moment, you looked like Ilenia-sama.
 UcScriptMsgConv.fms:334026	1585ffc5cbc0	2aac0393c1f3	What? #iLike Ilenia-sama#/i?
 UcScriptMsgConv.fms:334027	1a79c39eaa82	33cbce32b0e3	Yes. That dignified, graceful bearing she had in her youth...
 UcScriptMsgConv.fms:334028	0f79a0beee95	56294750cfbf	Princess, you look so very much like her.
@@ -22110,11 +22099,11 @@ UcScriptMsgConv.fms:334804	49093c231ffa	9f9fd0b7c231	It reflects badly on the Li
 UcScriptMsgConv.fms:334805	837ce7d02273	1d6ee9bfd396	You need to start speaking and behaving more like a lady...
 UcScriptMsgConv.fms:334806	e9d5b3b26596	52e065cf355b	No, no, no. That's all in the past.
 UcScriptMsgConv.fms:334807	038b839939c7	e31870dd5b86	Zenoira took our lands, #w(20)and both my parents died.
-UcScriptMsgConv.fms:334808	c4f3efe3f700	cb6e00931004	Neither Fran nor I are nobles anymore. Not in any way that matters.
+UcScriptMsgConv.fms:334808	c4f3efe3f700	cb6e00931004	It's not just me, Fran. You're not a noble anymore either.
 UcScriptMsgConv.fms:334809	f746af344ce7	15e6692a80a5	But once Prince Alain becomes king, we'll be nobles again.
 UcScriptMsgConv.fms:334810	75df210ea8ad	7d6e20a5fda1	Just because the prince becomes king doesn't mean that's guaranteed...
 UcScriptMsgConv.fms:334811	435f5e8c61d1	73f75ec8c59a	...Prince Alain would never treat us badly. I'm sure of it...
-UcScriptMsgConv.fms:334812	e45c182ddf65	615253d35a06	Besides, Fran was born refined, and I simply #iwasn't#/i.
+UcScriptMsgConv.fms:334812	e45c182ddf65	615253d35a06	Besides, you were born refined, and I simply #iwasn't#/i.
 UcScriptMsgConv.fms:334813	d86ac0d891b4	468bb2916814	You can't change something like that.
 UcScriptMsgConv.fms:334814	fb49843ef838	cadea2573059	But...
 UcScriptMsgConv.fms:334815	ed94bda9b8aa	a790048f263a	Sorry, I went too far. #w(30)And I know the prince is a good man.
@@ -22370,7 +22359,7 @@ UcScriptMsgConv.fms:338020	9b7cc2bb5a31	46d9eec2824c	Shouldn't you have an escor
 UcScriptMsgConv.fms:338021	c9abac812ce1	bd93da4d5ad2	R-really? Then... I'll take you up on that.
 UcScriptMsgConv.fms:338022	7fd2c78edf47	48fa024b2db1	Sure! Just tell me what you discover along the way!
 UcScriptMsgConv.fms:338400	6605b012e5f4	6039107341ee	Tatiana! #w(30)Are you really planning to kill Alain?
-UcScriptMsgConv.fms:338401	461156c01ace	8981546f7237	I do... Once I've seen his ideals fall apart.
+UcScriptMsgConv.fms:338401	461156c01ace	8981546f7237	I am... But only after I've seen his ideals crumble.
 UcScriptMsgConv.fms:338403	f106bcbbb1f9	50d0538bb771	That's...! Look out! #w(30)
 UcScriptMsgConv.fms:338404	dbe44b1ec9b4	57a25aa5fbf3	Tch...
 UcScriptMsgConv.fms:338405	31cf3876d34f	518c8de0a21d	...!
@@ -22564,7 +22553,7 @@ UcScriptMsgConv.fms:341237	8cad75d49814	d8e5faef2713	Somebody... Somebody help m
 UcScriptMsgConv.fms:341600	2ea01f1a8cc5	6e5c871b8def	"Hmm... #w(20)I bought everything I needed,
 but it cost more than usual..."
 UcScriptMsgConv.fms:341601	8bfccb3827e7	094ac0d3e55c	You got overcharged.
-UcScriptMsgConv.fms:341602	92008ec59050	557136c1d656	Liza-dono? What do you mean, you were overcharged?
+UcScriptMsgConv.fms:341602	92008ec59050	557136c1d656	"Liza-dono? What do you mean by ""overcharged""?"
 UcScriptMsgConv.fms:341604	4112eb7f9b11	843fb2203180	Some merchants claim things are rare in the desert just to charge outrageous prices.
 UcScriptMsgConv.fms:341605	6d1c6ccf8145	3da2e1cf82ca	It's crooked business. But that shopkeeper back there was an amateur.
 UcScriptMsgConv.fms:341606	0cb9169bdb90	23f5b9a723f1	And you! Who pays over five times the usual price for polishing supplies?
@@ -23382,7 +23371,7 @@ UcScriptMsgConv.fms:354021	c1f9c52fe3b7	ed54dd665bb6	Rosalinde-sama... May I hav
 UcScriptMsgConv.fms:354022	84f3811e81ca	4471436501ec	Oh? It's unusual for you to start a conversation with me.
 UcScriptMsgConv.fms:354024	4ffdfe4167a8	0b81263cd2a1	N-no, nothing like that.
 UcScriptMsgConv.fms:354025	8bf8aaf32a23	b179eb3224f1	Oh, too bad... #w(30)Well?
-UcScriptMsgConv.fms:354026	cf901c386668	71d3bcb6cd9e	Yes, Rosalinde-sama...
+UcScriptMsgConv.fms:354026	cf901c386668	71d3bcb6cd9e	Well, Rosalinde-sama...
 UcScriptMsgConv.fms:354027	1377045d37c8	c47b9c7142ef	When I was a child, you often told me about your travels outside the city.
 UcScriptMsgConv.fms:354028	26441f7e0f65	5302789b8db0	Yes, I remember.
 UcScriptMsgConv.fms:354030	5b8326609243	4ea8cccb7a1a	So you noticed... #w(15)
@@ -23459,6 +23448,7 @@ UcScriptMsgConv.fms:354816	760148d8dc03	15eb2619f347	I'd love to spend time with
 UcScriptMsgConv.fms:354817	c7249f59f3a5	591e0202605a	I'd like that very much.
 UcScriptMsgConv.fms:354818	09453da1c506	7f8e28dc9813	Come visit our village whenever you like. My apprentices and I will give you a grand welcome.
 UcScriptMsgConv.fms:355200	94df9f1be7a0	667aa2ad563e	What a beautiful lake... Looking at that clear water makes the weariness of battle fade away.
+UcScriptMsgConv.fms:355201	3218c6994c56	ab29856cf238	...Yeah.
 UcScriptMsgConv.fms:355202	fbbf5442cf87	d63a14fe9fa9	When was the last time we relaxed like this?
 UcScriptMsgConv.fms:355203	99c4ce75fc28	5878165b65af	...Yeah.
 UcScriptMsgConv.fms:355204	c323d9a9c2b2	cfe0006a21dc	#w(30)You actually invited the prince, didn't you?
@@ -23544,7 +23534,7 @@ UcScriptMsgConv.fms:356404	02d4d7a606d8	0e242a713bcc	You can use it on hair, too
 UcScriptMsgConv.fms:356405	34566f6d9416	8ab74f719efe	Yeah! It made my hair so pretty, and I loved having you put it on for me, Raenys.
 UcScriptMsgConv.fms:356406	99d4167f3378	015e3e2d4a15	Really...? #w(30)If you'd like, shall I put it on for you again?
 UcScriptMsgConv.fms:356407	d18f8a6854d6	af8999aac808	Really? Then I might just take you up on that...
-UcScriptMsgConv.fms:356409	9de5d048e08b	73968306c6be	Hehe... Your hair is as lustrous as silk as ever, Scarlett-sama...
+UcScriptMsgConv.fms:356409	9de5d048e08b	73968306c6be	Hehe... Your hair is still as lustrous as silk, Scarlett-sama...
 UcScriptMsgConv.fms:356410	9893f7495751	717d8954d512	To think I can wear the same scent as someone I admire so much...
 UcScriptMsgConv.fms:356411	f78b7240cd9c	fe66a03af17d	Grooming one's feathers isn't really something to show other people, though.
 UcScriptMsgConv.fms:356412	2c97910c0d42	e0a5076dc29c	Still, I secretly hoped you might find me here...
@@ -23768,7 +23758,7 @@ UcScriptMsgConv.fms:358833	508dc27f7292	83c8fbc777ee	I'm such a fool... I was so
 UcScriptMsgConv.fms:358834	3cc2e3bab47f	1cf5908518f3	I didn't even notice how much you cared about me...
 UcScriptMsgConv.fms:358835	9d5fb4222fef	fddf52747740	Ochlys-sama?
 UcScriptMsgConv.fms:358836	5c7895e206c8	b539dd45067a	Sharon... aren't you tired right now?
-UcScriptMsgConv.fms:358837	bc1bceeb3053	c141cc985342	Yes. I get plenty of rest every day, so I'm feeling great!
+UcScriptMsgConv.fms:358837	bc1bceeb3053	c141cc985342	No, I get plenty of rest every day, so I'm feeling great!
 UcScriptMsgConv.fms:358838	59f8ac7cbcae	1e8b80778121	...Then I'd like you to massage my shoulders and wings...
 UcScriptMsgConv.fms:358839	b6641f8d10f2	80c6c5fb3f36	Just as I thought... You know exactly how much pressure to use. That feels wonderful.
 UcScriptMsgConv.fms:358840	7a9849d9b955	d2963d72711b	Your lap is comfortable, too.
@@ -24280,7 +24270,7 @@ UcScriptMsgConv.fms:366013	49cf31309d30	d5ac096138c7	Even if she can't understan
 UcScriptMsgConv.fms:366014	35df105f9588	b5460cdb8df5	That's why I keep speaking kindly to her.
 UcScriptMsgConv.fms:366015	227be7c14029	fa1f564baf8c	I see...
 UcScriptMsgConv.fms:366016	7e37eba69dec	1d32d2e1d560	Hmm... #w(20)I wonder if talking to ruins would have a similar effect...
-UcScriptMsgConv.fms:366017	ab5b280b1b7d	f101de18c8eb	It'd be wonderful if it slowed their decay, or let me dig up artifacts without damaging them.
+UcScriptMsgConv.fms:366017	ab5b280b1b7d	f101de18c8eb	It'd be wonderful if it slowed their decay, or let you dig up artifacts without damaging them.
 UcScriptMsgConv.fms:366018	09b0869358d3	611c364a6be8	Yes... I'll try it next time I'm doing research.
 UcScriptMsgConv.fms:366401	c53ac813bc1e	2715d68204bc	Fran... It's already past noon. Have you been checking your bags since morning?
 UcScriptMsgConv.fms:366402	139f51d088f8	a294ee379a53	Princess! I've been sorting through my things to lighten my load before our next march, but...
@@ -24395,6 +24385,7 @@ UcScriptMsgConv.fms:368403	edcbf0bba7eb	a48ffea499ea	It's hard not to notice whe
 UcScriptMsgConv.fms:368404	bc66c55305c2	13b860ae0279	It's not that I need anything... If something happens to our savior, the future of the Orthodoxy and the world will be lost.
 UcScriptMsgConv.fms:368405	3ab2cfa441c8	ad8cc16fdddc	I have to watch over you whenever Scarlett-sama can't.
 UcScriptMsgConv.fms:368406	d4ed240c64ef	69a4cb8c0a99	...And if I can't do that...
+UcScriptMsgConv.fms:368407	a5b53358c94b	eabe5f0d3345	...I couldn't face Nigel, who trusted me enough to stay here in Albion.
 UcScriptMsgConv.fms:368408	c159e0ca27fa	4f2dbef04740	Ah... #w(30)You regretted not telling Nigel, didn't you?
 UcScriptMsgConv.fms:368409	f75aa2225f6a	2d230582e08f	I think you two could have been good friends if you'd approached things the same way.
 UcScriptMsgConv.fms:368411	02dad13bd14e	a64901be0b89	For his sake, I won't lose my way again.
@@ -24435,7 +24426,7 @@ UcScriptMsgConv.fms:368802	5c67c21b0d1f	fe55c25b411d	Wasn't it hard, going from 
 UcScriptMsgConv.fms:368803	ce0a55bdbb91	e99485f76ec5	Hard...? Well, not as hard as things are for Gilbert now.
 UcScriptMsgConv.fms:368805	91f31211f1dd	88a6a3e6ae27	I'd been drilled in royal swordsmanship since I was a child.
 UcScriptMsgConv.fms:368806	b9355dfffb1d	67aa9e377334	To hide that training, I set it aside and learned to copy how other mercenaries fought.
-UcScriptMsgConv.fms:368807	f42f321d0fce	ec44f906fabc	And then there was...
+UcScriptMsgConv.fms:368807	f42f321d0fce	ec44f906fabc	Let's see, what else...
 UcScriptMsgConv.fms:368808	8a209c0035c9	0223a79face7	Cheap swords were awkward to handle at first. But eventually, they felt right in my hand.
 UcScriptMsgConv.fms:368809	a8a007d549ba	a045fddf5ccf	That feeling made me think I didn't have to be king.
 UcScriptMsgConv.fms:368810	6edf71fd1f9e	97130113a90b	Aramis...
@@ -24977,8 +24968,7 @@ UcScriptMsgConv.fms:373620	5e9b2ab1c40f	0c84f5c1fa96	Having trouble sleeping?
 UcScriptMsgConv.fms:373621	d2ea5733a9ef	3a14cfe7f7f8	Your Highness...
 UcScriptMsgConv.fms:373622	9c67923c3462	4a62d463bb57	I was remembering when I came here with Her Majesty the Queen.
 UcScriptMsgConv.fms:373623	f14a0292de07	eaa1ca368cb5	But this is Elheim territory, isn't it? Why did you come here with Mother?
-UcScriptMsgConv.fms:373624	8b5b4926f39a	795480a0349c	"That's an interesting story.
-I'd like to hear it."
+UcScriptMsgConv.fms:373624	8b5b4926f39a	795480a0349c	Now I'm curious. Please tell me more.
 UcScriptMsgConv.fms:373625	cf0183ccdbe4	4260d1d4e78b	...It happened over twenty years ago, in southern Cornia.
 UcScriptMsgConv.fms:373626	5007030a2b29	c55c3f7a0858	Bestrals crossed the border from Elheim into Cornia...
 UcScriptMsgConv.fms:373627	14cc339a82b4	d05557274e37	Yet at the time, the northern border was closed to bestrals from Bastorias.
@@ -25612,7 +25602,7 @@ UcScriptMsgConv.fms:378410	e8d6eba1e830	bb4b2df8008c	...thought Alain was rather
 UcScriptMsgConv.fms:378412	8951006f3bf7	a7c1b5822c9c	I thought I'd read it again. Perhaps I could find something useful for him.
 UcScriptMsgConv.fms:378413	9a25eba0b360	20c31a38b7a3	Huh. Learning from fairy tales? That's interesting.
 UcScriptMsgConv.fms:378414	378b748b7e04	f7d88e649009	...Oh, that reminds me.
-UcScriptMsgConv.fms:378415	0a4315baa691	3f4780368875	Oh, that fairy tale had a character named Aramis too, didn't it?
+UcScriptMsgConv.fms:378415	0a4315baa691	3f4780368875	Wasn't there a character named Aramis in that fairy tale too?
 UcScriptMsgConv.fms:378416	a3ea0277fd02	c7c4a3e82d44	A relative of the hero. He committed a crime to protect his family and #w(15)was burned at the stake.
 UcScriptMsgConv.fms:378418	947125e90fa2	66df2de13c72	He seemed like a good man who cared for his family... but what an awful end.
 UcScriptMsgConv.fms:378419	e254531b9a3b	e5700ae9d69a	Your parents must have been odd to give you that name in Drakengard.
@@ -25677,6 +25667,7 @@ UcScriptMsgConv.fms:379235	239c3ba3db2e	2a9259f0f7c4	Really!? #w(20)Can... Can I
 UcScriptMsgConv.fms:379236	d84b352dca77	4285df90e39d	Of course. That's why I bought them.
 UcScriptMsgConv.fms:379237	3ffa879a618b	3b9427a4f5d3	But... since we have the chance, why don't we have tea together?
 UcScriptMsgConv.fms:379238	f3c944be90ab	ade201dc17f6	...Are you sure, Monica?
+UcScriptMsgConv.fms:379239	128b1f61ae1f	d5261d96fd4f	Would I have suggested it if I weren't sure?
 UcScriptMsgConv.fms:379240	020584380546	500e24a58562	That's true...
 UcScriptMsgConv.fms:379241	65cb22e1962f	1075f9110853	"Sorry for all that.
 I'll get things ready right away."
@@ -26223,7 +26214,7 @@ UcScriptMsgConv.fms:384069	2eabb91d9ccc	26d1f5c19561	It seems someone far more c
 UcScriptMsgConv.fms:384070	42a08761633c	8072c4e09ab4	Whoa! Don't draw your sword!
 UcScriptMsgConv.fms:384071	d5a57093897c	96670e551d47	I-I was wrong! So please stop trying to cut me down!
 UcScriptMsgConv.fms:384072	a1082d1b161e	716b23cb5fb9	I won't be satisfied until I land a blow! #w(20)You'll regret getting so carried away!
-UcScriptMsgConv.fms:384400	f547d757e654	911be3b986a5	Primm and Hilda are sisters, aren't they? Do you two get along?
+UcScriptMsgConv.fms:384400	f547d757e654	911be3b986a5	You and Hilda are sisters, aren't you? Do you two get along?
 UcScriptMsgConv.fms:384401	48f2b789c6fd	f1c3b8e96cf6	Well, let's see...
 UcScriptMsgConv.fms:384402	8b2a110785b4	4398fb54b289	My older sister has always been talented, but compared with her I’ve always been rather shy...
 UcScriptMsgConv.fms:384403	00116929d03c	fa2fbbe7b247	...#w(20)I was rather chubby back then, so I worried the wyverns might see me as a tasty meal.
@@ -26235,7 +26226,7 @@ UcScriptMsgConv.fms:384408	b0e3f0b8f75a	a866f2e354fd	...Wait, do wyverns eat peo
 UcScriptMsgConv.fms:384409	b51bd38521d7	75608997e16d	Oh, no! They don't really. I was just frightened of them as a child.
 UcScriptMsgConv.fms:384410	5977ddca340e	66db8e4b88ed	Then one day...
 UcScriptMsgConv.fms:384411	0708ba072351	a31f7d73f78d	Yes. A young wyvern that was friends with my older sister helped me.
-UcScriptMsgConv.fms:384412	6706b8d1e9a7	28c1fe2afaa5	I'd actually wanted to befriend them, so I often sneaked up to the hill to watch.
+UcScriptMsgConv.fms:384412	6706b8d1e9a7	28c1fe2afaa5	I really wanted to be closer to my sister, so I kept sneaking up to the hill to watch.
 UcScriptMsgConv.fms:384413	520880183312	0e8108f7e662	After that, we spent a lot of time together on Wyvern Hill.
 UcScriptMsgConv.fms:384414	4c49a18e2cd7	9407d49c327a	Looking back, I feel there was some distance between my older sister and me for as long as I can remember.
 UcScriptMsgConv.fms:384415	c6a74ec576ec	e232013627d7	I'm glad. So that's what brought you, Hilda and the wyvern closer together.
@@ -26525,7 +26516,7 @@ I bet humans and elves can build a good relationship!"
 UcScriptMsgConv.fms:387229	0387e61f465c	3776fb930002	Hehe... Yes. Let's do our best together in the Liberation Army to make that happen.
 UcScriptMsgConv.fms:387230	25dc28a6ccf2	9030afbe7d54	Father apparently fell in love with Mother at first sight.
 UcScriptMsgConv.fms:387600	115871391451	a28780cdfbbf	Leah, has anything been troubling you lately?
-UcScriptMsgConv.fms:387601	78ad7d30f440	0d25c3dc8db9	Yes. Things have been going well with the princess.
+UcScriptMsgConv.fms:387601	78ad7d30f440	0d25c3dc8db9	No. Things have been going well with the princess.
 UcScriptMsgConv.fms:387602	ed22c83f493a	d8c0ce920505	No... I didn't phrase that well.
 UcScriptMsgConv.fms:387603	8b330e060824	30b968480587	Do you have any wishes, complaints... or dreams?
 UcScriptMsgConv.fms:387604	57e5ecb1f146	af057dac51c9	My wishes, my frustrations... my dreams?
@@ -26659,7 +26650,7 @@ UcScriptMsgConv.fms:388811	fbf4dde030cb	871190779334	I cast aside my heart long 
 UcScriptMsgConv.fms:388812	400a73989ba3	ba613523b5d3	Even my own life would not be enough to pay for what I've done.
 UcScriptMsgConv.fms:388813	354d5c5c4663	4888afb0eea6	I made my people suffer, and yet here I am, shamefully still alive...
 UcScriptMsgConv.fms:388814	ef8447184edc	12363648e640	All I can do is spend my life fighting for my people, my country, #w(30)and His Highness.
-UcScriptMsgConv.fms:388815	595dd3974990	382f2c37d1aa	Then what you need to do is strike at the root of all evil.
+UcScriptMsgConv.fms:388815	595dd3974990	382f2c37d1aa	Then I must strike at the root of all evil.
 UcScriptMsgConv.fms:388816	fcc576777a23	37d22fe1789f	...#w(20)I chose to live with this burden myself, but I'm grateful to everyone who gave me the chance.
 UcScriptMsgConv.fms:388817	b3af99b09716	fd64cb84fefb	Renault...
 UcScriptMsgConv.fms:388818	5ad1dc8736f8	d6e9646a18ad	Why, isn't that Renault-sama?
@@ -26675,7 +26666,7 @@ UcScriptMsgConv.fms:388827	d64ec445cb2e	da7a3f80bfb5	Judging by how he spoke, he
 UcScriptMsgConv.fms:388828	ebf653c58958	b83d78cafd52	I considered questioning him, but a common foot soldier like that probably wouldn't be much help.
 UcScriptMsgConv.fms:388829	0cb3afeb9f37	c4ca805a0d8b	The Renault you knew isn't the man standing before you... Now leave!
 UcScriptMsgConv.fms:388830	e5f4131cdfb1	0bc03f655364	And more than anything...
-UcScriptMsgConv.fms:388831	cb5348cc728c	bffaf259d5dc	...I could barely contain my anger.
+UcScriptMsgConv.fms:388831	cb5348cc728c	bffaf259d5dc	...You could barely contain your anger.
 UcScriptMsgConv.fms:388832	504ba2284228	dea80772b045	I've had an experience like that myself. An enemy soldier once spoke to me on the battlefield.
 UcScriptMsgConv.fms:388833	515a9c5e01d8	c145b07410c1	He was friendly, with no ill intent... But I had no memory of him, and it unsettled me terribly.
 UcScriptMsgConv.fms:388834	d6c3f81ac002	5a286d5f2085	...When I saw you again, Renault, it was the opposite. I had known you for years, yet...
@@ -26861,7 +26852,7 @@ UcScriptMsgConv.fms:391236	d8ac843847f5	6de310b6a29a	Damn it, you brat! Come on,
 UcScriptMsgConv.fms:391237	801eb5d91757	cf07cb95b276	!
 UcScriptMsgConv.fms:391238	e320eff04333	8c313ea44611	Stop right there!
 UcScriptMsgConv.fms:391239	4fd00be32403	d1a887033d5a	Ugh...
-UcScriptMsgConv.fms:391240	78b9e70d6184	d8cabc22982c	Th-Thank you, Sir Knight!
+UcScriptMsgConv.fms:391240	78b9e70d6184	d8cabc22982c	Th-thank you, brave knight!
 UcScriptMsgConv.fms:391241	12b40fe40e94	fe80c230a8ed	Ah... I'm...
 UcScriptMsgConv.fms:391243	eae5f797fa1b	e30998056dba	I chased after a man who looked like he was kidnapping a child, but...
 UcScriptMsgConv.fms:391244	89bc7ee4f167	ab68d9e61246	Seems you already dealt with him.
@@ -26944,7 +26935,7 @@ UcScriptMsgConv.fms:392008	5367a3e448d8	0b05f44f2c4c	They must really admire you
 UcScriptMsgConv.fms:392009	06d8ae748b4d	c58fc24f34c4	I see... #w(20)I feel a little bad for you, Bryce, but I'm glad to hear it.
 UcScriptMsgConv.fms:392010	52ab26780f59	9a4d162d6519	With everyone talking like that, I thought it was only a matter of time before you got conceited.
 UcScriptMsgConv.fms:392011	094ffdc45319	d406ab82ec67	But you haven't changed... What keeps you that way?
-UcScriptMsgConv.fms:392012	98fc801086bd	058d8de84739	Why haven't all this fame and status gone to your head?
+UcScriptMsgConv.fms:392012	98fc801086bd	058d8de84739	How have you kept all that fame and status from going to your head?
 UcScriptMsgConv.fms:392013	faf22d3b11cf	682c07fa7a23	I just want to reclaim my home, not earn fame. That's all.
 UcScriptMsgConv.fms:392014	2446d1d9f201	fea01a624379	No amount of fame will bring Mother back.
 UcScriptMsgConv.fms:392015	1d15131a8644	5e9b188948ef	But I should still be able to reclaim the home I shared with Mother and everyone dear to me.
@@ -27066,7 +27057,7 @@ UcScriptMsgConv.fms:393619	c249650e72cb	a4d86dc48d0e	Thanks as always, Sharon! #
 UcScriptMsgConv.fms:393620	d05a70de6d5e	23d6748fc049	...Lex? Come on!
 UcScriptMsgConv.fms:393621	c59dc487dcb3	745bf134696d	...Huh!? O-Okay...
 UcScriptMsgConv.fms:393623	e1cd9b3968de	bb5820f8fc70	I-I'm not an ordinary guy, after all! #w(20)Of course I can take something like that in stride.
-UcScriptMsgConv.fms:393625	12fa9469bc08	3a38f2013d4f	He managed to protect so many people in no time at all.
+UcScriptMsgConv.fms:393625	12fa9469bc08	3a38f2013d4f	You managed to protect so many people in no time at all.
 UcScriptMsgConv.fms:394000	2ab330bde965	bb66db4bb9c1	It's an honor to walk beside you once more.
 UcScriptMsgConv.fms:394001	908248d04014	c098e7763d87	...#w(20)Aramis-dono.
 UcScriptMsgConv.fms:394002	7bceb9405b92	511f56202086	Gloucester... Stop making such a bitter face every time you say my name.
@@ -27546,7 +27537,7 @@ UcScriptMsgConv.fms:401212	d0b405bb01cb	404903d71ef4	All I could do was see off 
 UcScriptMsgConv.fms:401213	3d1d4dd7cde2	a3f4ad97b4da	Back then... our captain said something to me.
 UcScriptMsgConv.fms:401214	67430637e051	fd56c1c72eaa	"""The hearts of the Knights of the Rose will always be with the princess, whatever happens."""
 UcScriptMsgConv.fms:401215	9e426a3555b9	b3b186fe0ab3	I understood at once when I saw the captain's face...
-UcScriptMsgConv.fms:401216	72cda8b14f87	8bf85d5f1ccc	He was prepared to lose his life on that mission.
+UcScriptMsgConv.fms:401216	72cda8b14f87	8bf85d5f1ccc	She was prepared to lose her life on that mission.
 UcScriptMsgConv.fms:401217	2cccd4789311	2965a6ccb39c	...#w(20)You know what happened after that.
 UcScriptMsgConv.fms:401218	803681d7f759	6fbbfba8cae1	The captain and the others are surely still with Virginia-sama in spirit.
 UcScriptMsgConv.fms:401219	e4e1b55da02a	fea206f287fe	That's why... deep down, I feel relieved.
@@ -30826,12 +30817,634 @@ UcStaffRoll.fms:40	9c6851b8a3d2	d2cd3d31f89b	"<1>#s(0.8)Tuning Support#/s<2>Saru
 UcStaffRoll.fms:41	ed01a89c9571	f6ba93d18f5c	"<1>#s(0.8)Producer#/s<2>Yamamoto Akiyasu<br>
 <br><br>
 <1>#s(0.8)Executive Producer#/s<2>Hiraoka Naoto<br>"
-UcStaffRoll.fms:43	f33bb08336c4	f33bb08336c4	<1>#s(0.8)#bUNBURGER - JP/EN TEXT REVISION#/s<br><br><1>#s(0.75)An unofficial English text revision.#/s<br><1>#s(0.75)The Japanese script guides the meaning.#/s<br><1>#s(0.75)Natural English, not word-for-word text.#/s<br><1>#s(0.75)Accurate official translations stay.#/s<br><1>#s(0.75)Two editions: Honorifics / No Honorifics.#/s<br><1>#s(0.75)Examples of restored details follow.#/s<br><br>
-UcStaffRoll.fms:44	f1eafa3ba774	f1eafa3ba774	<1>#s(0.8)#bRESTORED TERMS#/s<br><br><1>#s(0.75)Ervélda / Divine Tree#/s<br><1>#s(0.75)Turenós / priestess#/s<br><1>#s(0.75)Nasthírion / Tower of Thorns#/s<br><1>#s(0.75)These are ordinary terms in Japanese,#/s<br><1>#s(0.75)not invented names for the same things.#/s<br><1>#s(0.75)Terms are checked across game menus.#/s<br><br>
-UcStaffRoll.fms:45	300d675385ab	300d675385ab	<1>#s(0.8)#bPEOPLE AND THEIR MOTIVES#/s<br><br><1>#s(0.75)Rosalinde is Eltolinde's older sister.#/s<br><1>#s(0.75)Gaston: A king must let no one go hungry.#/s<br><1>#s(0.75)Berenice awaits a worthy successor.#/s<br><1>#s(0.75)Unknown fates remain unknown.#/s<br><1>#s(0.75)The characters' motives and choices#/s<br><1>#s(0.75)are restored where English changed them.#/s<br><br>
-UcStaffRoll.fms:46	4715c92a39ff	4715c92a39ff	"<1>#s(0.8)#bBATTLES AND DAILY LIFE#/s<br><br><1>#s(0.75)""Muscles solve everything!"" is back.#/s<br><1>#s(0.75)Warnings retain their tactical meaning.#/s<br><1>#s(0.75)Orders remain orders, not invented jokes.#/s<br><1>#s(0.75)Omurice is omurice. Doria is doria.#/s<br><1>#s(0.75)Even short battle lines matter.#/s<br><br>"
-UcStaffRoll.fms:47	1d56bfae4793	1d56bfae4793	<1>#s(0.8)#bTWO ENGLISH EDITIONS#/s<br><br><1>#s(0.75)Honorifics keeps attested Japanese#/s<br><1>#s(0.75)-san, -chan, -kun, -sama, -sensei, -dono.#/s<br><1>#s(0.75)Kinship terms follow real relationships.#/s<br><1>#s(0.75)No Honorifics adapts forms of address.#/s<br><1>#s(0.75)Both retain the same story corrections.#/s<br><br>
-UcStaffRoll.fms:48	166e622c4bfa	166e622c4bfa	<1>#s(0.8)#bWHAT UNBURGER CHANGES#/s<br><br><1>#s(0.75)Restores missing lines and conditions.#/s<br><1>#s(0.75)Corrects who acted, who spoke, and why.#/s<br><1>#s(0.75)Removes unsupported invented details.#/s<br><1>#s(0.75)Keeps distinctive character voices.#/s<br><1>#s(0.75)Quest titles reflect their Japanese names.#/s<br><br>
+UcStaffRoll.fms:43	f33bb08336c4	f33bb08336c4	"<1>#s(0.75)#s(0.8)#bLOCALIZATION STAFF
+<br>
+<br>
+<br>
+<br>
+<1>#s(0.75)#s(0.8)#bSEGA OF AMERICA
+<br>
+<1>#s(0.75)Production
+<br>
+<1>#s(0.75)Producer<2>#s(0.8)#bAndrew Davis
+<br>
+<1>#s(0.75)Localization Manager<2>#s(0.8)#bMai Castellanos-Hernandez
+<br>
+<1>#s(0.75)Localization Coordination & Tools<2>#s(0.8)#bLuke Holland<3>#s(0.8)#bJames Arbogast
+<br>
+<1>#s(0.75)Development Services<2>#s(0.8)#bJohnny Hyunh<3>#s(0.8)#bLance Nguyen<4>#s(0.8)#bBryant Green
+<br>
+<br>
+<1>#s(0.75)Quality Assurance
+<br>
+<1>#s(0.75)Burst Team Lead<2>#s(0.8)#bLucas Amutan
+<br>
+<1>#s(0.75)QA Burst Team<2>#s(0.8)#bDanny Le<3>#s(0.8)#bIsaac Aquino Men<4>#s(0.8)#bVee Hien Nguyen
+<2>#s(0.8)#bGerald Rempis<3>#s(0.8)#bWinry Winters
+<br>
+<1>#s(0.75)Bug Translators<2>#s(0.8)#bShane Lamoreaux<3>#s(0.8)#bAkira Tokutsu<4>#s(0.8)#bSteven Gerads
+<br>
+<1>#s(0.75)Technical Requirements Group Lead<2>#s(0.8)#bSing Tang
+<br>
+<1>#s(0.75)Technical Requirements Group Specialists<2>#s(0.8)#bMatthew Cain<3>#s(0.8)#bBryan Dang<4>#s(0.8)#bDerrick Gutierrez
+<2>#s(0.8)#bJoe MinhHoang Nguyen<3>#s(0.8)#bFelipe Souza
+<br>
+<1>#s(0.75)PD Operations and Submissions<2>#s(0.8)#bAlvin Lo<3>#s(0.8)#bSteven Kawafuchi<4>#s(0.8)#bShelley Chen
+<br>
+<1>#s(0.75)Assistant QA Managers<2>#s(0.8)#bScott Borakove<3>#s(0.8)#bScott Williams
+<br>
+<1>#s(0.75)Sr. Manager – Quality Assurance<2>#s(0.8)#bDan Fehskens
+<br>
+<1>#s(0.75)Sr. Operations Manager<2>#s(0.8)#bRafi Gabriel
+<br>
+<1>#s(0.75)Associate Director of Operations<2>#s(0.8)#bCarl Chen
+<br>
+<1>#s(0.75)Release Director<2>#s(0.8)#bStuart Massie
+<br>
+<1>#s(0.75)Director of Production<2>#s(0.8)#bBrian Glazebrook
+<2>#s(0.8)#bSamuel G. Mullen
+<br>
+<1>#s(0.75)VP of Product Development<2>#s(0.8)#bBill Alexander
+<br>
+<1>#s(0.75)SVP of Product Development<2>#s(0.8)#bHiroshi Kadowaki
+<br>
+<br>
+<br>
+<br>
+<1>#s(0.75)#s(0.8)#bLOCALIZATION
+<br>
+<1>#s(0.75)#s(0.8)#b8-4, LTD.
+<br>
+<1>#s(0.75)Localization Producer<2>#s(0.8)#bJon Riesenbach
+<br>
+<1>#s(0.75)Translation<2>#s(0.8)#bSamuel J. Allen<3>#s(0.8)#bJustin Morris<4>#s(0.8)#bAlissa Staples
+<2>#s(0.8)#bRob Tunstall
+<br>
+<1>#s(0.75)Localization Editing<2>#s(0.8)#bAlan Averill<3>#s(0.8)#bGerald Hiltz
+<br>
+<1>#s(0.75)Localization Support<2>#s(0.8)#bGraeme Howard<3>#s(0.8)#bD. Scott Miller<4>#s(0.8)#bHiroko Minamoto
+<2>#s(0.8)#bSami Ragone<3>#s(0.8)#bJohn Ricciardi<4>#s(0.8)#bJP Wentz
+<br>
+<br>
+<br>
+<br>
+<1>#s(0.75)#s(0.8)#bENGLISH VOICE RECORDING
+<br>
+<1>#s(0.75)#s(0.8)#bCUP OF TEA PRODUCTIONS, INC.
+<br>
+<1>#s(0.75)Casting<2>#s(0.8)#bCup of Tea Productions, Inc.
+<br>
+<1>#s(0.75)Director<2>#s(0.8)#bChristian La Monte
+<br>
+<1>#s(0.75)Editor<2>#s(0.8)#bJean-Luc Dub
+<br>
+<1>#s(0.75)Engineers<2>#s(0.8)#bJonathan Abarca<3>#s(0.8)#bDaniel Bushey
+<br>
+<1>#s(0.75)Project Manager<2>#s(0.8)#bDanni Hunt
+<br>
+<1>#s(0.75)Talent Coordinator<2>#s(0.8)#bLainie Bushey
+<br>
+<br>
+<br>
+<br>
+"
+UcStaffRoll.fms:44	f1eafa3ba774	f1eafa3ba774	"<1>#s(0.75)#s(0.8)#bSEGA BLACK SEA LTD.
+<br>
+<1>#s(0.75)Director Development Services<2>#s(0.8)#bIulian Bajan
+<br>
+<1>#s(0.75)Resource Manager<2>#s(0.8)#bYasser Ramirez
+<br>
+<1>#s(0.75)Manager Technical Standards Department<2>#s(0.8)#bLyuboslav Karmidzhanov 
+<br>
+<1>#s(0.75)QA Manager<2>#s(0.8)#bCatalin Balan
+<br>
+<1>#s(0.75)QA Lead<2>#s(0.8)#bGaisneau Pugin
+<br>
+<1>#s(0.75)Compliance QA Associate Lead<2>#s(0.8)#bViktor Yordanov
+<br>
+<1>#s(0.75)Senior QA Tester<2>#s(0.8)#bGeorgi Georgiev
+<br>
+<1>#s(0.75)QA Testers<2>#s(0.8)#bSavely Ragozin<3>#s(0.8)#bAnamaria Dimitrova<4>#s(0.8)#bGeorgi C. Dimitrov
+<2>#s(0.8)#bPetar Vasilev<3>#s(0.8)#bVladislav Varbanov<4>#s(0.8)#bAngel Grantcharov
+<2>#s(0.8)#bKostadin Viktorov<3>#s(0.8)#bPavel Todorov<4>#s(0.8)#bYasen Kolev
+<2>#s(0.8)#bValentin Shopov<3>#s(0.8)#bAnton Spasov<4>#s(0.8)#bGergana Slavcheva
+<br>
+<1>#s(0.75)Compliance QA Senior Technician<2>#s(0.8)#bConstantine Chotov
+<br>
+<1>#s(0.75)Compliance QA Technicians<2>#s(0.8)#bYordan Chipev<3>#s(0.8)#bDrumi Nachev<4>#s(0.8)#bAlexandar Popov
+<2>#s(0.8)#bKonstantin Kirov<3>#s(0.8)#bLazarin Hristov
+<br>
+<br>
+<br>
+<br>
+<1>#s(0.75)#s(0.8)#bSEGA EUROPE LTD.
+<br>
+<1>#s(0.75)SVP, Studio Operations<2>#s(0.8)#bMarta Lois Gonzalez
+<br>
+<1>#s(0.75)Finance Manager, Studio Operations<2>#s(0.8)#bRicky Dhaliwal
+<br>
+<1>#s(0.75)Submissions Manager<2>#s(0.8)#bMichael Veness
+<br>
+<1>#s(0.75)Submissions Engineer<2>#s(0.8)#bAnthony Langan
+<br>
+<br>
+<1>#s(0.75)Production
+<br>
+<1>#s(0.75)Director of SOE Production<2>#s(0.8)#bMichael Ress
+<br>
+<1>#s(0.75)Technical Director<2>#s(0.8)#bSteven Sharp
+<br>
+<1>#s(0.75)Executive Producer<2>#s(0.8)#bRowan Tafler
+<br>
+<1>#s(0.75)Senior Producer<2>#s(0.8)#bCharlotte Harris-Adams
+<br>
+<1>#s(0.75)Head of Co-development<2>#s(0.8)#bArun Gowda
+<br>
+<1>#s(0.75)Creative Director<2>#s(0.8)#bBen Smedstad
+<br>
+<br>
+<1>#s(0.75)Technical Services
+<br>
+<1>#s(0.75)Head of Technical Services<2>#s(0.8)#bJulie Metior
+<br>
+<1>#s(0.75)Assistant Database Administrator<2>#s(0.8)#bElla Johnston
+<br>
+<1>#s(0.75)QA Data Analyst<2>#s(0.8)#bAntoine Gaigier
+<br>
+<1>#s(0.75)Senior Software Engineer<2>#s(0.8)#bGordon McKendrick
+<br>
+<1>#s(0.75)Software Engineer<2>#s(0.8)#bAjay Modasiya
+<br>
+<br>
+<1>#s(0.75)Customer Service
+<br>
+<1>#s(0.75)Head of Customer Support<2>#s(0.8)#bJohn White
+<br>
+<1>#s(0.75)Customer Support Manager<2>#s(0.8)#bMitchell Ranklin
+<br>
+<br>
+<1>#s(0.75)Localisation & LQA
+<br>
+<1>#s(0.75)Head of Localisation<2>#s(0.8)#bVanessa Shallcross
+<br>
+<1>#s(0.75)Localisation Project Manager<2>#s(0.8)#bAlicia Porras Linares
+<br>
+<1>#s(0.75)Senior Localisation Project Manager<2>#s(0.8)#bMiguel Lerma Garcia
+<br>
+<1>#s(0.75)Senior Manager Localisation QA<2>#s(0.8)#bAlessandro Irranca
+<br>
+<1>#s(0.75)Senior Localisation QA Project Manager<2>#s(0.8)#bJose Torres
+<br>
+<1>#s(0.75)Localisation QA Project Manager<2>#s(0.8)#bBrunella Angela Pontillo
+<br>
+<1>#s(0.75)Localisation QA Language Specialists<2>#s(0.8)#bCarlos Lopez ""Vlaisnut""<3>#s(0.8)#bChiara Cavaliere
+<2>#s(0.8)#bLucile Minard<3>#s(0.8)#bMelanie Fuchs
+<br>
+<br>
+<br>
+<br>
+<1>#s(0.75)#s(0.8)#bTRANSLATIONS BY PXLHRT
+<br>
+<1>#s(0.75)Translation<2>#s(0.8)#bGeoffrey Ruaux<3>#s(0.8)#bAlexis Barroso<4>#s(0.8)#bMarc Eybert-Guillon
+<2>#s(0.8)#bRonan Salon<3>#s(0.8)#bCarlo De Rensis<4>#s(0.8)#bFabio Bortolotti
+<2>#s(0.8)#bBeatrice Ceruti<3>#s(0.8)#bAntonio Matrone<4>#s(0.8)#bAlexia Trensch
+<2>#s(0.8)#bNicole Thomer<3>#s(0.8)#bLuis J. Paredes<4>#s(0.8)#bIzia G. Lombardero
+<2>#s(0.8)#bCarolina Vidal Fimia<3>#s(0.8)#bConcha Fernández Álvarez
+<br>
+<br>
+<br>
+<br>
+<1>#s(0.75)#s(0.8)#bKEYWORDS STUDIOS PLC
+<br>
+<1>#s(0.75)Localisation QA Manager<2>#s(0.8)#bRiccardo Fumagalli
+<br>
+<1>#s(0.75)Localisation QA Project Manager<2>#s(0.8)#bAlex Karpouski
+<br>
+<1>#s(0.75)Localisation QA Test Leads<2>#s(0.8)#bDomenico Marsico<3>#s(0.8)#bElisa Armari
+<br>
+<1>#s(0.75)Localisation QA Testers<2>#s(0.8)#bAdrian Frieder Stein<3>#s(0.8)#bAdrien Dunnion<4>#s(0.8)#bAlina Petica
+<2>#s(0.8)#bAnja Bastian<3>#s(0.8)#bErica Zambianchi<4>#s(0.8)#bGiulia Castellano
+<2>#s(0.8)#bKristof Schadek<3>#s(0.8)#bLaureen Schwarz<4>#s(0.8)#bLorena Dazzani
+<2>#s(0.8)#bManthana Muerner<3>#s(0.8)#bManuel Rey Nieto<4>#s(0.8)#bMarco Lucidi
+<2>#s(0.6,0.8)#bMelina Gonzalez Vasquez de Diaz<3>#s(0.8)#bOussama Belghazi<4>#s(0.8)#bPhil Sowa
+<2>#s(0.8)#bRuben Abadia Santillana<3>#s(0.8)#bSabrina Chen Chin Han<4>#s(0.8)#bValeria Karina Orquera
+<br>
+<br>
+<br>
+<br>
+"
+UcStaffRoll.fms:45	300d675385ab	300d675385ab	"<1>#s(0.75)#s(0.8)#bPTW Japan Co., Ltd. | entalize
+<br>
+<1>#s(0.75)Localization Division Manager<2>#s(0.8)#bYiFang Liu
+<br>
+<1>#s(0.75)Localization Coordinator<2>#s(0.8)#bChiWen Huang
+<br>
+<br>
+<br>
+<br>
+<1>#s(0.75)#s(0.8)#bPTW Korea Co., Ltd.
+<br>
+<1>#s(0.75)Localization Team Manager<2>#s(0.8)#bHwayeon Jeong
+<br>
+<1>#s(0.75)Translator<2>#s(0.8)#bHyunsuk Kim<3>#s(0.8)#bMir Kim
+<2>#s(0.8)#bSungyup Chung<3>#s(0.8)#bYeonbin Yang
+<br>
+<1>#s(0.75)LQA Lead<2>#s(0.8)#bHansol Lee 
+<br>
+<1>#s(0.75)LQA Tester<2>#s(0.8)#bMiYeong Choi<3>#s(0.8)#bSora Kim
+<2>#s(0.8)#bYaeeun Lee<3>#s(0.8)#bHaeun Shin 
+<br>
+<1>#s(0.75)LQA Japanese Support<2>#s(0.8)#bJuMan Na 
+<br>
+<br>
+<br>
+<br>
+<1>#s(0.75)#s(0.8)#bPTW (Singapore) Pte. Ltd., Taiwan Branch
+<br>
+<1>#s(0.75)Localization Manager<2>#s(0.8)#bYa Yun Tan
+<br>
+<1>#s(0.75)Project Manager<2>#s(0.8)#bYi Hung Kao<3>#s(0.8)#bShih Chieh Yang
+<br>
+<1>#s(0.75)Lead Translator<2>#s(0.8)#bWei Ren Zheng
+<br>
+<1>#s(0.75)Translator<2>#s(0.8)#bMugi Wang<3>#s(0.8)#bYu Ju Lin<4>#s(0.8)#bFu Lin Chen
+<2>#s(0.8)#bYung An Chen<3>#s(0.8)#bPing He<4>#s(0.8)#bSoul Tseng
+<2>#s(0.8)#bChin Chih Hsu<3>#s(0.8)#bSzu Chen Liu<4>#s(0.8)#bTing Syuan Chen
+<2>#s(0.8)#bWan Chi Lo<3>#s(0.8)#bTi Wei Wu<4>#s(0.8)#bChen-Yang Chiu
+<2>#s(0.8)#bHui Hsuan Mao
+<br>
+<1>#s(0.75)LQA Project Coordinator<2>#s(0.8)#bBo Yan Chen
+<br>
+<1>#s(0.75)LQA Japanese Support<2>#s(0.8)#bNorman Huang
+<br>
+<br>
+<br>
+<br>
+<1>#s(0.75)#s(0.8)#bPTW Shanghai Co., Ltd.
+<br>
+<1>#s(0.75)Localization Dept Head<2>#s(0.8)#bMinjun Wu
+<br>
+<1>#s(0.75)Lead Translator<2>#s(0.8)#bZihe Liu
+<br>
+<1>#s(0.75)Translator<2>#s(0.8)#bBajiu Qi<3>#s(0.8)#bYuxin Yan
+<br>
+<1>#s(0.75)LT Manager<2>#s(0.8)#bXing Zhang
+<br>
+<1>#s(0.75)LT Lead<2>#s(0.8)#bJiaqian Zhang
+<br>
+<1>#s(0.75)LT Japanese Support<2>#s(0.8)#bZihe Liu
+<br>
+<br>
+<br>
+<br>
+<1>#s(0.75)#s(0.8)#bSEGA (SHANGHAI) SOFTWARE CO., LTD.
+<br>
+<1>#s(0.75)Localization Department<2>#s(0.8)#bMakoto Uchida<3>#s(0.8)#bZhu EnHua<4>#s(0.8)#bWang Yun
+<2>#s(0.8)#bYang Jun
+<br>
+<br>
+<br>
+<br>
+<1>#s(0.75)#s(0.8)#bSEGA Taiwan Ltd.
+<br>
+<1>#s(0.75)Product Department<2>#s(0.8)#bChihyu Chang<3>#s(0.8)#bYihui Chien<4>#s(0.8)#bJianchih Liou
+<2>#s(0.8)#bLili Lee<3>#s(0.8)#bMike Wang<4>#s(0.8)#bChiawen Tsai
+<2>#s(0.8)#bJessie Huang<3>#s(0.8)#bYangyu Ou
+<br>
+<br>
+<br>
+<br>
+"
+UcStaffRoll.fms:46	4715c92a39ff	4715c92a39ff	"<1>#s(0.75)#s(0.8)#bSEGA OF AMERICA
+<br>
+<1>#s(0.75)Brand Marketing
+<br>
+<1>#s(0.75)Associate Brand Managers<2>#s(0.8)#bTaylor Lim<3>#s(0.8)#bRebecca Chang
+<br>
+<1>#s(0.75)Brand Managers<2>#s(0.8)#bJulie Tran<3>#s(0.8)#bSummer Nguyen
+<br>
+<1>#s(0.75)Senior Brand Manager<2>#s(0.8)#bIsabella Weiss
+<br>
+<1>#s(0.75)Community Specialist<2>#s(0.8)#bLauren Finney
+<br>
+<1>#s(0.75)Project Communications Manager<2>#s(0.8)#bKenichi Morita
+<br>
+<1>#s(0.75)Licensing<2>#s(0.8)#bMax Coovert<3>#s(0.8)#bKris Kojima
+<br>
+<1>#s(0.75)Sr. Manager of Communications<2>#s(0.8)#bMichael Cerven
+<br>
+<1>#s(0.75)Sr. Director of Communications<2>#s(0.8)#bRichard George
+<br>
+<1>#s(0.75)Director of Community Management<2>#s(0.8)#bCullen Sweet
+<br>
+<1>#s(0.75)Brand Directors<2>#s(0.8)#bFernando Bustamante<3>#s(0.8)#bIrvin Ducournau
+<br>
+<1>#s(0.75)VP of Brand Marketing<2>#s(0.8)#bRyan Lacina
+<br>
+<1>#s(0.75)VP of Marketing Services<2>#s(0.8)#bJason Fisher
+<br>
+<br>
+<1>#s(0.75)Creative Services
+<br>
+<1>#s(0.75)Graphic Designers<2>#s(0.8)#bJohnny Miscevich<3>#s(0.8)#bDiana Nguyen<4>#s(0.8)#bJaimie Kim
+<br>
+<1>#s(0.75)Digital Media Designer<2>#s(0.8)#bRod Raymundo
+<br>
+<1>#s(0.75)Sr. Graphic Design Project Manager<2>#s(0.8)#bRachel Da Silva
+<br>
+<1>#s(0.75)Web Development<2>#s(0.8)#bKenny Chao<3>#s(0.8)#bJames Kaneshiro
+<br>
+<1>#s(0.75)Web Manager<2>#s(0.8)#bErik Nuber
+<br>
+<1>#s(0.75)Media Producers<2>#s(0.8)#bGriffin Anderson<3>#s(0.8)#bAlex Limon<4>#s(0.8)#bMelissa Nieroski
+<br>
+<1>#s(0.75)Media Production Manager<2>#s(0.8)#bJohn Tubera
+<br>
+<1>#s(0.75)Creative Services Project Manager <2>#s(0.8)#bSean Hern
+<br>
+<1>#s(0.75)Sr. Creative Services Manager<2>#s(0.8)#bBethany Maddock
+<br>
+<1>#s(0.75)First Party and Events Coordinator<2>#s(0.8)#bSophie Scheuerle
+<br>
+<1>#s(0.75)First Party and Events Manager<2>#s(0.8)#bSamantha Speed
+<br>
+<1>#s(0.75)Directors of First Party and Events<2>#s(0.8)#bAngela Bateman
+<2>#s(0.8)#bGenna Hardeman
+<br>
+<1>#s(0.75)Digital Media Manager<2>#s(0.8)#bTevin Rutledge
+<br>
+<1>#s(0.75)Senior Digital Media Manager<2>#s(0.8)#bKai Huang
+<br>
+<1>#s(0.75)Director of Digital Media<2>#s(0.8)#bIssei Shimizu
+<br>
+<1>#s(0.75)Manager BI and Analytics<2>#s(0.8)#bLee Tang
+<br>
+<1>#s(0.75)Data Analyst<2>#s(0.8)#bKevin Ayala<3>#s(0.8)#bDavid Cheung
+<br>
+<1>#s(0.75)Ad Monetization Manager<2>#s(0.8)#bJay Shah
+<br>
+<1>#s(0.75)Director of Ad Monetization<2>#s(0.8)#bEd Gonzalez
+<br>
+<1>#s(0.75)Research Communications Specialist<2>#s(0.8)#bSean Mceniry
+<br>
+<1>#s(0.75)Data Analyst, Consumer & Competitor Insights<2>#s(0.8)#bNathan Rodriguez
+<br>
+<1>#s(0.75)Researcher, Consumer & Competitor Insights<2>#s(0.8)#bLauren Tuch
+<br>
+<1>#s(0.75)Sr. Researchers, Consumer & Competitor Insights<2>#s(0.8)#bVictor Sungkhasettee<3>#s(0.8)#bGeorgia Ferraro
+<br>
+<1>#s(0.75)Sr. Manager of  Consumer & Competitor Insights<2>#s(0.8)#bFrank Montana
+<br>
+<1>#s(0.75)CRM Manager<2>#s(0.8)#bJason Tom
+<br>
+<1>#s(0.75)CRM Director<2>#s(0.8)#bJoe De La Torre
+<br>
+<1>#s(0.75)SVP, Mobile & Digital Strategy & Marketing Services<2>#s(0.8)#bMike Evans
+<br>
+<br>
+<1>#s(0.75)Sales and Operations
+<br>
+<1>#s(0.75)Sales Administrator<2>#s(0.8)#bMadison Carlos
+<br>
+<1>#s(0.75)Sr. Sales & Ops Administrator<2>#s(0.8)#bBryce Dunbar
+<br>
+<1>#s(0.75)Associate Sales Support Manager<2>#s(0.8)#bKirk Whang
+<br>
+<1>#s(0.75)Associate Director of Sales<2>#s(0.8)#bDanny Miscevich
+<br>
+<1>#s(0.75)Digital Promotions Planner<2>#s(0.8)#bKerry Madden-Potts
+<br>
+<1>#s(0.75)Digital Promotions Manager<2>#s(0.8)#bAlbert Jung
+<br>
+<1>#s(0.75)Digital Operations Administrator<2>#s(0.8)#bMegan Pham
+<br>
+<1>#s(0.75)Digital Operations Coordinators<2>#s(0.8)#bCarlos Vega Jr
+<2>#s(0.8)#bKurumi Ando
+<br>
+<1>#s(0.75)Digital Operations Manager<2>#s(0.8)#bRain Gregorio
+<br>
+<1>#s(0.75)Sales Operations Specialist<2>#s(0.8)#bKelly Nighan
+<br>
+<1>#s(0.75)Sales Operations Manager<2>#s(0.8)#bTina Noda
+<br>
+<1>#s(0.75)Director, Commercial Operations<2>#s(0.8)#bNate Harris
+<br>
+<1>#s(0.75)VP of Sales and Digital Strategy<2>#s(0.8)#bAlaine C. de Leon
+<br>
+<br>
+<br>
+<br>
+"
+UcStaffRoll.fms:47	1d56bfae4793	1d56bfae4793	"<1>#s(0.75)#s(0.8)#bEMEA Publishing Team
+<br>
+<1>#s(0.75)Marketing
+<br>
+<1>#s(0.75)Director of Marketing<2>#s(0.8)#bThach Quach
+<br>
+<1>#s(0.75)Junior Product Marketing Manager<2>#s(0.8)#bMina Nguyen
+<br>
+<1>#s(0.75)Product Marketing Manager<2>#s(0.8)#bMathieu Desgurse
+<br>
+<1>#s(0.75)Senior PR Manager<2>#s(0.8)#bPoppy Byron
+<br>
+<1>#s(0.75)International PR Manager<2>#s(0.8)#bAsh Harvey
+<br>
+<1>#s(0.75)Senior Commercial Manager Physical<2>#s(0.8)#bBen Chitty
+<br>
+<1>#s(0.75)Junior Commercial Manager Digital<2>#s(0.8)#bJasmine Callaghan
+<br>
+<1>#s(0.75)Commercial Manager Digital<2>#s(0.8)#bJames McNerney
+<br>
+<1>#s(0.75)Commercial Analyst<2>#s(0.8)#bJoshua Feakes
+<br>
+<1>#s(0.75)Commercial Administrator<2>#s(0.8)#bSam Lewis
+<br>
+<1>#s(0.75)Central Operations<2>#s(0.8)#bDaniel Clarke<3>#s(0.8)#bAshar Dubois<4>#s(0.8)#bPeter Mattinson
+<2>#s(0.8)#bZamir Bandali<3>#s(0.8)#bJo-Yu Feng<4>#s(0.8)#bJacob Nixon
+<2>#s(0.8)#bBen Dixon<3>#s(0.8)#bNicolas Harris<4>#s(0.8)#bLinda Smith
+<2>#s(0.8)#bLinda Kershaw<3>#s(0.8)#bJonathan Nevill
+<br>
+<1>#s(0.75)VP, Operations<2>#s(0.8)#bNatalie Cooke
+<br>
+<1>#s(0.75)Excectutive Assistant<2>#s(0.8)#bKelly Aguilar
+<br>
+<1>#s(0.75)EVP of Publishing<2>#s(0.8)#bRyan Okum
+<br>
+<br>
+<1>#s(0.75)Business Planning
+<br>
+<1>#s(0.75)Business Planning<2>#s(0.8)#bJillian Ma<3>#s(0.8)#bKarin Miyata<4>#s(0.8)#bAlex Pham
+<br>
+<1>#s(0.75)Manager of Business Planning<2>#s(0.8)#bKanta Yamaguchi
+<br>
+<1>#s(0.75)Associate Director of Business Planning<2>#s(0.8)#bYuko Shimura
+<br>
+<1>#s(0.75)Forecasting & Research<2>#s(0.8)#bDaniil Loza<3>#s(0.8)#bChris Perez
+<br>
+<1>#s(0.75)Data Analyst<2>#s(0.8)#bDavid Cheung
+<br>
+<1>#s(0.75)Manager of Commercial Strategy<2>#s(0.8)#bDavid Chan
+<br>
+<1>#s(0.75)Director of Commercial Strategy<2>#s(0.8)#bJiyang Xie
+<br>
+<1>#s(0.75)Accounting Data Analyst<2>#s(0.8)#bAkiko Takahashi
+<br>
+<1>#s(0.75)Finance Manager<2>#s(0.8)#bJames Jun
+<br>
+<1>#s(0.75)Senior Finance Manager<2>#s(0.8)#bJeremy Swain
+<br>
+<1>#s(0.75)VP of Corporate Planning<2>#s(0.8)#bKenya Numata
+<br>
+<br>
+<1>#s(0.75)Business Strategy
+<br>
+<1>#s(0.75)Business Strategy<2>#s(0.8)#bMinoru Iwasaki<3>#s(0.8)#bKanako Makino<4>#s(0.8)#bKumiko Torres
+<br>
+<1>#s(0.75)SVP of Business Strategy<2>#s(0.8)#bNoboru Nagashima
+<br>
+<br>
+<1>#s(0.75)Finance & Accounting
+<br>
+<1>#s(0.75)Accounting<2>#s(0.8)#bJunko Fukaya<3>#s(0.8)#bNaoko Kogawa<4>#s(0.8)#bVivian Nguyen
+<2>#s(0.8)#bNoriko Watanabe<3>#s(0.8)#bYuhei Okugawa<4>#s(0.8)#bAlice Amano
+<2>#s(0.8)#bSamantha Nasab<3>#s(0.8)#bNatasha De La Torre
+<br>
+<1>#s(0.75)Senior Accounting Manager<2>#s(0.8)#bKeisuke Gomi
+<br>
+<1>#s(0.75)Director of Accounting & Finance<2>#s(0.8)#bDaisuke Miyawaki
+<br>
+<1>#s(0.75)VP, Accounting<2>#s(0.8)#bTimothy Turner
+<br>
+<br>
+<1>#s(0.75)Human Resources
+<br>
+<1>#s(0.75)Human Resources & Payroll<2>#s(0.8)#bNicole Carrasco<3>#s(0.8)#bMakiko Hoogerbrugge<4>#s(0.8)#bSamantha Lim
+<2>#s(0.8)#bDaniel Collins<3>#s(0.8)#bJennifer Hwang<4>#s(0.8)#bYoko Makino
+<2>#s(0.8)#bJessica Frausto<3>#s(0.8)#bAlex Killeen<4>#s(0.8)#bFrida Martinez
+<2>#s(0.8)#bNicole Hall<3>#s(0.8)#bBenjamin Kimler<4>#s(0.8)#bAkiko Okihara
+<br>
+<1>#s(0.75)Senior Director of HR<2>#s(0.8)#bWill Meek
+<br>
+<1>#s(0.75)VP of Human Resources<2>#s(0.8)#bMisaki Gertz
+<br>
+<1>#s(0.75)VP of Business Development<2>#s(0.8)#bDai Kudo
+<br>
+<1>#s(0.75)Legal Counsel and Coordination<2>#s(0.8)#bJillena Acala<3>#s(0.8)#bMaria Eleni Pasia<4>#s(0.8)#bJason Wong
+<2>#s(0.8)#bSamantha Munoz<3>#s(0.8)#bAttiya Riasat<4>#s(0.8)#bKatherine Zhang
+<2>#s(0.8)#bAaron Crimmins
+<br>
+<1>#s(0.75)EVP, Legal & Business Affairs<2>#s(0.8)#bJeffrey Shieh
+<br>
+<1>#s(0.75)IT<2>#s(0.8)#bRichard Adams<3>#s(0.8)#bBianca Galvan<4>#s(0.8)#bGordon Sung
+<2>#s(0.8)#bTrever Finnigan<3>#s(0.8)#bErik Gomez-Leon <4>#s(0.8)#bJonathan Ubovich
+<br>
+<1>#s(0.75)Director of IT<2>#s(0.8)#bMichael Morrison
+<br>
+<1>#s(0.75)Executive Assistants<2>#s(0.8)#bNaomi Toyama
+<2>#s(0.8)#bKumi Nakaoka
+<br>
+<1>#s(0.75)CFO & SVP of Production<2>#s(0.8)#bMitsuhiro Tanaka
+<br>
+<1>#s(0.75)EVP, Executive Officer<2>#s(0.8)#bHitoshi Okuno
+<br>
+<1>#s(0.75)President & COO<2>#s(0.8)#bIan Curran
+<br>
+<1>#s(0.75)CEO<2>#s(0.8)#bShuji Utsumi
+<br>
+<br>
+<br>
+<br>
+"
+UcStaffRoll.fms:48	166e622c4bfa	166e622c4bfa	"<1>#s(0.75)#s(0.8)#bSEGA Publishing Korea Ltd.
+<br>
+<1>#s(0.75)Management Department<2>#s(0.8)#bHyunju Kim<3>#s(0.8)#bKyusang Kim<4>#s(0.8)#bHwa Jin Lee
+<2>#s(0.8)#bEunchae Cho
+<br>
+<1>#s(0.75)Sales Department<2>#s(0.8)#bHaechang Song<3>#s(0.8)#bChiwoo Nam
+<br>
+<1>#s(0.75)Marketing Department<2>#s(0.8)#bBidam Jang<3>#s(0.8)#bCheong Lee<4>#s(0.8)#bJihyeon Mun
+<2>#s(0.8)#bDoyeong Kim<3>#s(0.8)#bHyejin Oh
+<br>
+<1>#s(0.75)Product Department<2>#s(0.8)#bNahyun Sim
+<br>
+<1>#s(0.75)Gaas<2>#s(0.8)#bChangkyun Choi
+<br>
+<1>#s(0.75)Localization Department<2>#s(0.8)#bMinjee Kim<3>#s(0.8)#bYunji Lee<4>#s(0.8)#bInhye Kim
+<2>#s(0.8)#bJuyeon Ha
+<br>
+<br>
+<br>
+<br>
+<1>#s(0.75)#s(0.8)#bSEGA Taiwan Ltd.
+<br>
+<1>#s(0.75)Supervisor<2>#s(0.8)#bShintaro Tanioka
+<br>
+<1>#s(0.75)CS  Promotion Department<2>#s(0.8)#bNick Tseng<3>#s(0.8)#bNina Lin<4>#s(0.8)#bIke Chen
+<2>#s(0.8)#bMickey Chiou<3>#s(0.8)#bMatoba Yuta
+<br>
+<1>#s(0.75)CS Sales Department<2>#s(0.8)#bMax Hsu<3>#s(0.8)#bWayne Li<4>#s(0.8)#bYui Wang
+<2>#s(0.8)#bChihiro Lin
+<br>
+<1>#s(0.75)CS  Management Team<2>#s(0.8)#bYijin Tsai
+<br>
+<br>
+<br>
+<br>
+<1>#s(0.75)#s(0.8)#bSEGA Singapore Pte. Ltd.
+<br>
+<1>#s(0.75)Marketing Department<2>#s(0.8)#bLance Teo<3>#s(0.8)#bCrystal Lai<4>#s(0.8)#bJacqueline Tan
+<2>#s(0.8)#bJacqueline Hong<3>#s(0.8)#bSawami Inoue
+<br>
+<br>
+<br>
+<br>
+<1>#s(0.75)#s(0.8)#bSEGA CORPORATION
+<br>
+<1>#s(0.75)Supervisor<2>#s(0.8)#bTakayoshi Ohuchi<3>#s(0.8)#bSatoshi Tamaki
+<br>
+<1>#s(0.75)Asia Marketing<2>#s(0.8)#bHiroko Karube<3>#s(0.8)#bKo Yamawaki<4>#s(0.8)#bKaito Nishimura
+<br>
+<1>#s(0.75)Asia Promotion<2>#s(0.8)#bRei Kawasaki
+<br>
+<1>#s(0.75)Asia PR ・ Publicity<2>#s(0.8)#bTeruyuki Kaida<3>#s(0.8)#bAnudari Ganbold<4>#s(0.8)#bYinuo Huang
+<2>#s(0.8)#bSiyi Xiang
+<br>
+<1>#s(0.75)Asia Community<2>#s(0.8)#bSeiji Takanezawa<3>#s(0.8)#bMamoru Kodama<4>#s(0.8)#bWenjing Hou
+<br>
+<1>#s(0.75)Asia Sales<2>#s(0.8)#bYoshinori Akiyama<3>#s(0.8)#bTakeyuki Iso<4>#s(0.8)#bYuichiro Shimada
+<2>#s(0.8)#bRey Irie<3>#s(0.8)#bYuta Tamagami<4>#s(0.8)#bYaoxuan Bai
+<2>#s(0.8)#bMelody Law Qiu-Yi
+<br>
+<1>#s(0.75)Quality Assurance<2>#s(0.8)#bTomoki Kaji<3>#s(0.8)#bYasuyuki Hattori
+<br>
+<1>#s(0.75)Localization Department<2>#s(0.8)#bMao Mitani<3>#s(0.8)#bRobert Best<4>#s(0.8)#bShusaku Itaya
+<2>#s(0.8)#bNatsuki Nakao<3>#s(0.8)#bKoji Maeshima<4>#s(0.8)#bNaruki Okada
+<2>#s(0.8)#bHyekyoung Kim<3>#s(0.8)#bYing Chen<4>#s(0.8)#bXiaoyun Chen
+<2>#s(0.8)#bTrace Yu
+<br>
+<1>#s(0.75)Package & Manual Production<2>#s(0.8)#bYoshihiro Sakuta<3>#s(0.8)#bHiroki Osawa<4>#s(0.8)#bKazuki Ishizu
+<2>#s(0.8)#bToshiki Yamaguchi<3>#s(0.8)#bIljun Kang<4>#s(0.8)#bYoshitake Ohta
+<2>#s(0.8)#bTakenori Terauchi<3>#s(0.8)#bSunao Murayama
+<br>
+<1>#s(0.75)Project Administration Department<2>#s(0.8)#bAkira Nishikawa<3>#s(0.8)#bToyota Tokoro
+<br>
+<1>#s(0.75)Software Quality Control Team<2>#s(0.8)#bIsao Akiyama<3>#s(0.8)#bYutaka Kawasaki<4>#s(0.8)#bKeisuke Sato
+<br>
+<1>#s(0.75)Software Quality Support Team<2>#s(0.8)#bTeruo Yabumoto
+<br>
+<1>#s(0.75)Project Support Department<2>#s(0.8)#bMasanori Ohe<3>#s(0.8)#bTakashi Shoji
+<br>
+<1>#s(0.75)Release Support Team<2>#s(0.8)#bMiho Moriya<3>#s(0.8)#bAtsushi Hirano<4>#s(0.8)#bJunichi Miyaki
+<2>#s(0.8)#bMakoto Takano
+<br>
+<1>#s(0.75)Solution Support Team<2>#s(0.8)#bKazuhiko Yoshida <3>#s(0.8)#bMasateru Numasawa 
+<br>
+<1>#s(0.75)Product Team<2>#s(0.8)#bMakoto Ito<3>#s(0.8)#bSatoshi Kuwano<4>#s(0.8)#bSusumu Ookoshi
+<2>#s(0.8)#bYoko Fukada<3>#s(0.8)#bAmi Oomori<4>#s(0.8)#bChiaki Fukai
+<2>#s(0.8)#bShimpei Omae<3>#s(0.8)#bYoshiaki Yamazaki<4>#s(0.8)#bKohei Sumida
+<2>#s(0.8)#bYuki Sumida<3>#s(0.8)#bRyuta Sakamoto
+<br>
+<1>#s(0.75)Exective Producer<2>#s(0.8)#bHaruki Satomi<3>#s(0.8)#bYukio Sugino<4>#s(0.8)#bGo Saito<2>#s(0.8)#bTatsuya Shikata"
 UcStaffRoll.fms:50	19d0cc0fc4c3	19d0cc0fc4c3	"<C>#s(1.0)JAPANESE CAST#/s<br>
 <br><br><br>
 <1>#s(0.8)#bGalerius#/s<2>#s(0.8)Genda Tessyo<br>
@@ -31180,27 +31793,165 @@ UcStaffRoll.fms:75	a004921cd059	a004921cd059	"<1>#s(0.8)Galerius#/s<2>Genda Tess
 UcStaffRoll.fms:76	5681baefabcd	5681baefabcd	"<1>#s(0.8)Ilenia#/s<2>Kaida Yuhko<br>
 <1>#s(0.8)Young Alain#/s<2>Nagase Anna<br>
 <br><br><br><1>#s(0.8)Narration#/s<2>Hayami Show<br>"
-UcStaffRoll.fms:77	d1c5f24a4aab	d1c5f24a4aab	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 01#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Ervélda's Talisman<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Divine Tree Talisman<br><br><1>UcItemList:1115<br>
-UcStaffRoll.fms:78	271b8321a3ac	271b8321a3ac	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 02#/s<br><br><1>#s(0.8)Original English:#/s<br><2>On my honor as Turenós.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>As a priestess, I swear...<br><br><1>UcStageVoice:475<br>
-UcStaffRoll.fms:79	40cba56d0ccd	40cba56d0ccd	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 03#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Nasthírion<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Tower of Thorns<br><br><1>Archive:612<br>
-UcStaffRoll.fms:80	3dc8846dc3f7	3dc8846dc3f7	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 01#/s<br><br><1>#s(0.8)Original English:#/s<br><2>As though it were made by the royal chef.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Thanks for the meal.<br><br><1>UcStageVoice:5136<br>
-UcStaffRoll.fms:81	e599dde54a6a	e599dde54a6a	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 05#/s<br><br><1>#s(0.8)Original English:#/s<br><2>A lady with long blonde hair saved me from those<br><2>scary soldiers!<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>A lady with long hair rescued me from those<br><2>scary soldiers!<br><br><1>Script:58452<br>
-UcStaffRoll.fms:82	75c91e028c84	75c91e028c84	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 06#/s<br><br><1>#s(0.8)Original English:#/s<br><2>You've done a kind thing here, kid. If only<br><2>fixing my back was as easy as this bridge.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Thanks to you, we can use the bridge again.<br><2>Thank you!<br><br><1>Script:60010<br>
-UcStaffRoll.fms:83	5ffa80573504	5ffa80573504	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 02#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Anyone want to carry me home? No?<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Phew, I really ate a lot.<br><br><1>UcStageVoice:5148<br>
-UcStaffRoll.fms:84	f10be759bc2a	f10be759bc2a	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 08#/s<br><br><1>#s(0.8)Original English:#/s<br><2>It would appear so. All that remains now is to<br><2>walk it.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Prim? There's nothing left to discuss. I won't<br><2>show you mercy, even if you are my younger<br><2>sister.<br><br><1>Script:114050<br>
-UcStaffRoll.fms:85	b8d0bb4ae6ec	b8d0bb4ae6ec	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 09#/s<br><br><1>#s(0.8)Original English:#/s<br><2>But should my grandfather wish it, I've no place<br><2>to disagree.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>If that's Grandfather's intention, then I'll<br><2>have to think of something myself.<br><br><1>Script:179635<br>
-UcStaffRoll.fms:86	4b0240b482ac	4b0240b482ac	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 10#/s<br><br><1>#s(0.8)Original English:#/s<br><2>What are you doing still in town, Adel? Our<br><2>mother is worried sick about you!<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Hey, Onii-chan! What are you doing? We're going<br><2>home!<br><br><1>Script:309203<br>
-UcStaffRoll.fms:87	ea5de661f54d	ea5de661f54d	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 03#/s<br><br><1>#s(0.8)Original English:#/s<br><2>They mean to strike from afar.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Prepare for ranged attacks!<br><br><1>UcStageVoice:5352<br>
-UcStaffRoll.fms:88	5577b9e72bd3	5577b9e72bd3	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 04#/s<br><br><1>#s(0.8)Original English:#/s<br><2>There is time yet to claim victory.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Half our time is gone. Keep at it, everyone!<br><br><1>UcStageVoice:5360<br>
-UcStaffRoll.fms:89	fae1b4317962	fae1b4317962	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 05#/s<br><br><1>#s(0.8)Original English:#/s<br><2>The world abounds with culinary delights...<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Heh, now I can fight again.<br><br><1>UcStageVoice:5178<br>
-UcStaffRoll.fms:90	e2900284521e	e2900284521e	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 06#/s<br><br><1>#s(0.8)Original English:#/s<br><2>If only my son could have been here.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>That was delicious. I feel better!<br><br><1>UcStageVoice:5193<br>
-UcStaffRoll.fms:91	73f442396b96	73f442396b96	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 15#/s<br><br><1>#s(0.8)Original English:#/s<br><2>...Right. I'll hold off on any further<br><2>negotiations until then.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>...Right. I'll keep trying to negotiate in the<br><2>meantime.<br><br><1>Script:390013<br>
-UcStaffRoll.fms:92	c3ac79be6183	c3ac79be6183	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 16#/s<br><br><1>#s(0.8)Original English:#/s<br><2>In that case... pray for me, friends. I do this<br><2>in the name of knowledge.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Gulp... Gulp... Gulp... Gulp!<br><br><1>Script:395216<br>
-UcStaffRoll.fms:93	2114adf906ac	2114adf906ac	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 17#/s<br><br><1>#s(0.8)Original English:#/s<br><2>...Thank you, Dinah. You're the best friend a<br><2>girl could ever ask for.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>...! Thank you, Dinah! I love you!<br><br><1>Script:396458<br>
-UcStaffRoll.fms:94	79cc0872a3bc	79cc0872a3bc	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 18#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Why aid him in his cruelty, rather than convince<br><2>him to amend his ways?<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>If you were really his friend... wouldn't you<br><2>tell him to stop being a bandit?<br><br><1>Script:398406<br>
-UcStaffRoll.fms:95	12b5124e5dfc	12b5124e5dfc	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 07#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Go on, have some.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Hey, this is delicious!<br><br><1>UcStageVoice:4936<br>
-UcStaffRoll.fms:96	2db556fd758d	2db556fd758d	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 08#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Damn, that's good!<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>It's so good, I can't stop!<br><br><1>UcStageVoice:4824<br>
-UcStaffRoll.fms:97	9a032bc1ab73	9a032bc1ab73	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 09#/s<br><br><1>#s(0.8)Original English:#/s<br><2>The Tormented Helm<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>The Wandering Helm<br><br><1>UcArchiveList:382<br>
+UcStaffRoll.fms:77	d1c5f24a4aab	d1c5f24a4aab	"<C>#s(0.8)#bCAST#/s
+<br><br>
+<1>#s(0.8)Alain#/s<2>Ura Kazuki<br>
+<1>#s(0.8)Scarlett#/s<2>Suguta Hina<br>
+<1>#s(0.8)Josef#/s<2>Yamaji Kazuhiro<br>
+<1>#s(0.8)Lex#/s<2>Irino Miyu<br>
+<1>#s(0.8)Chloe#/s<2>Touyama Nao<br>
+<br><br><br>
+<1>#s(0.8)Hodrick#/s<2>Miyake Kenta<br>
+<1>#s(0.8)Clive#/s<2>Eguchi Takuya<br>
+<1>#s(0.8)Travis#/s<2>Yamashita Daiki<br>
+<1>#s(0.8)Aubin#/s<2>Kijima Ryuichi<br>"
+UcStaffRoll.fms:78	271b8321a3ac	271b8321a3ac	"<1>#s(0.8)Rolf#/s<2>Takeuchi Shunsuke<br>
+<1>#s(0.8)Gammel#/s<2>Kawanishi Kengo<br>
+<1>#s(0.8)Mandrin#/s<2>Yanagita Junichi<br>
+<1>#s(0.8)Bruno#/s<2>Imaruoka Atsushi<br>
+<br><br><br>
+<1>#s(0.8)Ochlys#/s<2>Hasegawa Ikumi<br>
+<1>#s(0.8)Sharon#/s<2>Mano Ayumi<br>
+<1>#s(0.8)Mordon#/s<2>Ugaki Hidenari<br>
+<1>#s(0.8)Auch#/s<2>Nagatsuka Takuma<br>"
+UcStaffRoll.fms:79	40cba56d0ccd	40cba56d0ccd	"<1>#s(0.8)Yahna#/s<2>Yuki Aoi<br>
+<1>#s(0.8)Beaumont#/s<2>Tone Kentaro<br>
+<1>#s(0.8)Berenice#/s<2>Satou Miyuki<br>
+<1>#s(0.8)Adel#/s<2>Okamoto Nobuhiko<br>
+<1>#s(0.8)Gaston#/s<2>Kobatake Masafumi<br>
+<br><br><br>
+<1>#s(0.8)Nina#/s<2>Hondo Kaede<br>
+<1>#s(0.8)Millé#/s<2>Nagase Anna<br>
+<1>#s(0.8)Bryce#/s<2>Matsuda Kenichirou<br>"
+UcStaffRoll.fms:80	3dc8846dc3f7	3dc8846dc3f7	"<1>#s(0.8)Selvie#/s<2>Honnizumi Rina<br>
+<br><br><br>
+<1>#s(0.8)Miriam#/s<2>Takada Yuuki<br>
+<1>#s(0.8)Kitra#/s<2>Suzushiro Sayumi<br>
+<1>#s(0.8)Fran#/s<2>Suzaki Aya<br>
+<br><br><br>
+<1>#s(0.8)Renault#/s<2>Yusen Isamu<br>"
+UcStaffRoll.fms:81	e599dde54a6a	e599dde54a6a	"<1>#s(0.8)Melisandre#/s<2>Fairouz Ai<br>
+<1>#s(0.8)Colm#/s<2>Hamada Kenji<br>
+<br><br><br>
+<1>#s(0.8)Monica#/s<2>Matsuoka Misato<br>
+<br><br><br>
+<1>#s(0.8)Tatiana#/s<2>Sasahara Yu<br>
+<1>#s(0.8)Ghislain#/s<2>Kyan Kazuki<br>"
+UcStaffRoll.fms:82	75c91e028c84	75c91e028c84	"<1>#s(0.8)Virginia#/s<2>Endo Aya<br>
+<1>#s(0.8)Leah#/s<2>Kakuma Ai<br>
+<1>#s(0.8)Berengaria#/s<2>Seto Asami<br>
+<br><br><br>
+<1>#s(0.8)Aramis#/s<2>Okiayu Ryotaro<br>
+<1>#s(0.8)Primm#/s<2>Shirasu Saho<br>
+<1>#s(0.8)Hilda#/s<2>Lynn<br>"
+UcStaffRoll.fms:83	5ffa80573504	5ffa80573504	"<1>#s(0.8)Magellan#/s<2>Hamano Daiki<br>
+<1>#s(0.8)Liza#/s<2>Natsuyoshi Yuko<br>
+<1>#s(0.8)Gloucester#/s<2>Nakajima Yoshiki<br>
+<br><br><br>
+<1>#s(0.8)Jeremy#/s<2>Otomari Takaki<br>"
+UcStaffRoll.fms:84	f10be759bc2a	f10be759bc2a	"<1>#s(0.8)Gilbert#/s<2>Saiga Mitsuki<br>
+<1>#s(0.8)Amalia#/s<2>Sugiyama Riho<br>
+<1>#s(0.8)Anton#/s<2>Kyan Kazuki<br>
+<br><br><br>
+<1>#s(0.8)Hermann#/s<2>Sugisaki Ryo<br>
+<1>#s(0.8)Lothar#/s<2>Soungdok<br>
+<1>#s(0.8)Elma#/s<2>Kazama Mayuko<br>
+<1>#s(0.8)Giethe#/s<2>Yamane Masashi<br>"
+UcStaffRoll.fms:85	b8d0bb4ae6ec	b8d0bb4ae6ec	"<1>#s(0.8)Eltolinde / Rosalinde#/s<2>Ueda Reina<br>
+<1>#s(0.8)Gailey#/s<2>Terasoma Masaki<br>
+<1>#s(0.8)Alcina#/s<2>Noto Mamiko<br>
+<br><br><br>
+<1>#s(0.8)Lhinalagos#/s<2>Horie Shun<br>
+<1>#s(0.8)Galadmir#/s<2>Toda Megumi<br>"
+UcStaffRoll.fms:86	4b0240b482ac	4b0240b482ac	"<1>#s(0.8)Ridiel#/s<2>Yahagi Sayuri<br>
+<br><br><br>
+<1>#s(0.8)Celeste#/s<2>Akao Hikaru<br>
+<1>#s(0.8)Cesar#/s<2>Inomata Satoshi<br>
+<br><br><br>
+<1>#s(0.8)Ithilion#/s<2>Shingaki Tarusuke<br>
+<1>#s(0.8)Railanor#/s<2>Suyama Emiri<br>"
+UcStaffRoll.fms:87	ea5de661f54d	ea5de661f54d	"<1>#s(0.8)Yunifi#/s<2>Kanemoto Hisako<br>
+<1>#s(0.8)Morard#/s<2>Shimura Tomoyuki<br>
+<1>#s(0.8)Ramona#/s<2>Mori Nanako<br>
+<br><br><br>
+<1>#s(0.8)Reimann#/s<2>Mamiya Yasuhiro<br>
+<1>#s(0.8)Elgor#/s<2>Chiba Shigeru<br>"
+UcStaffRoll.fms:88	5577b9e72bd3	5577b9e72bd3	"<1>#s(0.8)Dinah#/s<2>Sembongi Sayaka<br>
+<1>#s(0.8)Rui#/s<2>Kobatake Masafumi<br>
+<br><br><br>
+<1>#s(0.8)Bertrand#/s<2>Hirabayashi Takeshi<br>
+<1>#s(0.8)Govil#/s<2>Takahashi Hidenori<br>
+<br><br><br>
+<1>#s(0.8)Conrad#/s<2>Tsujii Kengo<br>
+<1>#s(0.8)Deborah#/s<2>Murai Misato<br>"
+UcStaffRoll.fms:89	fae1b4317962	fae1b4317962	"<1>#s(0.8)Nigel#/s<2>Ishii Takayuki<br>
+<1>#s(0.8)Sanatio#/s<2>Tamura Mutsumi<br>
+<br><br><br>
+<1>#s(0.8)Raenys#/s<2>Hara Yumi<br>
+<1>#s(0.8)Bradley#/s<2>Tanzawa Teruyuki<br>"
+UcStaffRoll.fms:90	e2900284521e	e2900284521e	"<1>#s(0.8)Umerus#/s<2>Iwami Manaka<br>
+<1>#s(0.8)Hodel#/s<2>Kikuchi Michitake<br>
+<br><br><br>
+<1>#s(0.8)Jerome#/s<2>Aoyama Yutaka<br>
+<1>#s(0.8)Lotti#/s<2>Tanaka Tomomi<br>
+<1>#s(0.8)Fodoquia#/s<2>Ito Kentaro<br>"
+UcStaffRoll.fms:91	73f442396b96	73f442396b96	"<1>#s(0.8)Mercenary (TYPE A) / NPC#/s<2>Nagaoka Ryuho<br>
+<2>Kobatake Masafumi<br>
+<2>Tanzawa Teruyuki<br>
+<2>Tanaka Tomomi<br>
+<2>Oi Marie<br>
+<2>Ishii Misa<br>
+<br><br><br>
+<1>#s(0.8)Mercenary (TYPE B) / NPC#/s<2>Takahashi Shinya<br>
+<2>Soungdok<br>
+<2>Yamane Masashi<br>
+<2>Sato Haruka<br>
+<2>Kumagai Mirei<br>
+<2>Sakamoto Yuuri<br>"
+UcStaffRoll.fms:92	c3ac79be6183	c3ac79be6183	"<1>#s(0.8)Mercenary (TYPE C) / NPC#/s<2>Horikane Souhei<br>
+<2>Kyan Kazuki<br>
+<2>Tsujii Kengo<br>
+<2>Yoshino Robin<br>
+<2>Komatsu Naoko<br>
+<2>Natsutani Miki<br>
+<br><br><br>
+<1>#s(0.8)Mercenary (TYPE D) / NPC#/s<2>Ishii Kazutaka<br>
+<2>Wakabayashi Yu<br>
+<2>Kikuchi Michitake<br>
+<2>Kazama Mayuko<br>
+<2>Takeuchi Emiko<br>
+<2>Okada Sachiko<br>"
+UcStaffRoll.fms:93	2114adf906ac	2114adf906ac	"<1>#s(0.8)Mercenary (TYPE E) / NPC#/s<2>Inomata Satoshi<br>
+<2>Yanagi Kouhei<br>
+<2>Sugisaki Ryo<br>
+<2>Nagase Anna<br>
+<2>Mori Chiaki<br>
+<2>Honma Sachiko<br>
+<br><br><br>
+<1>#s(0.8)Mercenary (TYPE F) / NPC#/s<2>Yoshino Takahiro<br>
+<2>En Shitan<br>
+<2>Tamai Yuki<br>
+<2>Inagaki Konomi<br>
+<2>Murai Misato<br>
+<2>Nakane Kumiko<br>"
+UcStaffRoll.fms:94	79cc0872a3bc	79cc0872a3bc	"<1>#s(0.8)Great Sage (Cornia)#/s<2>Kikuchi Michitake<br>
+<1>#s(0.8)Great Sage (Drakengard)#/s<2>Natsutani Miki<br>
+<1>#s(0.8)Great Sage (Elheim)#/s<2>Sato Haruka<br>
+<1>#s(0.8)Great Sage (Bastorias)#/s<2>Sugisaki Ryo<br>
+<1>#s(0.8)Great Sage (Albion)#/s<2>Yoshino Takahiro<br>
+<1>#s(0.8)Great Sage (Zenoira)#/s<2>Tamai Yuki<br>"
+UcStaffRoll.fms:95	12b5124e5dfc	12b5124e5dfc	"<1>#s(0.8)Narcesse#/s<2>Sakamoto Yuuri<br>
+<1>#s(0.8)Theodora#/s<2>Komatsu Naoko<br>
+<1>#s(0.8)Holonius#/s<2>En Shitan<br>
+<1>#s(0.8)Belisarios#/s<2>Tamai Yuki<br>
+<br><br><br>
+<1>#s(0.8)Norbelle#/s<2>Suguta Hina<br>
+<1>#s(0.8)Gerard#/s<2>Ura Kazuki<br>"
+UcStaffRoll.fms:96	2db556fd758d	2db556fd758d	"<1>#s(0.8)Galerius#/s<2>Genda Tessyo<br>
+<br><br><br><1>#s(0.8)Baltro#/s<2>Naka Hiroshi<br>"
+UcStaffRoll.fms:97	9a032bc1ab73	9a032bc1ab73	"<1>#s(0.8)Ilenia#/s<2>Kaida Yuhko<br>
+<1>#s(0.8)Young Alain#/s<2>Nagase Anna<br>
+<br><br><br><1>#s(0.8)Narration#/s<2>Hayami Show<br>"
 UcStaffRoll.fms:98	75817dcd5e1e	75817dcd5e1e	"<C>#s(0.8)#bJAPANESE CAST#/s
 <br><br>
 <1>#s(0.8)Alain#/s<2>Ura Kazuki<br>
@@ -31370,27 +32121,165 @@ UcStaffRoll.fms:118	a004921cd059	a004921cd059	"<1>#s(0.8)Galerius#/s<2>Genda Tes
 UcStaffRoll.fms:119	5681baefabcd	5681baefabcd	"<1>#s(0.8)Ilenia#/s<2>Kaida Yuhko<br>
 <1>#s(0.8)Young Alain#/s<2>Nagase Anna<br>
 <br><br><br><1>#s(0.8)Narration#/s<2>Hayami Show<br>"
-UcStaffRoll.fms:120	22aceca5fa06	22aceca5fa06	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 22#/s<br><br><1>#s(0.8)Original English:#/s<br><2>It's strange, though. Ever since we came to this<br><2>town, all our fish have started disappearing...<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>But since we got to this town, the fish are the<br><2>only things whose numbers don't add up... I<br><2>wonder why.<br><br><1>Script:48092<br>
-UcStaffRoll.fms:121	271b8321a3ac	271b8321a3ac	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 23#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Not to mention they make for a gallant sight<br><2>indeed. Oh, just the thought of a man on a<br><2>horse...<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Watching cavalry move at high speed is a<br><2>beautiful sight, isn't it?<br><br><1>Script:54505<br>
-UcStaffRoll.fms:122	40cba56d0ccd	40cba56d0ccd	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 24#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Emperor Galerius's domain lies beyond this<br><2>point. Turn around, or die where you stand.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Beyond here lies Galerius-sama's castle. No one<br><2>is allowed through.<br><br><1>Script:70407<br>
-UcStaffRoll.fms:123	3dc8846dc3f7	3dc8846dc3f7	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 25#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Tatiana was able to summarize her work for us.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Tatiana-sama instructed us to summarize the work<br><2>done so far.<br><br><1>Script:52443<br>
-UcStaffRoll.fms:124	e599dde54a6a	e599dde54a6a	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 10#/s<br><br><1>#s(0.8)Original English:#/s<br><2>The Maniacal Swordsman<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Master Swordsman<br><br><1>UcArchiveList:508<br>
-UcStaffRoll.fms:125	75c91e028c84	75c91e028c84	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 27#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Grave news, my lady! Our scouts report the path<br><2>from the ruins is barred!<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Melisandre-sama, terrible news! Part of our<br><2>detached force has signaled it cannot deploy!<br><br><1>Script:106823<br>
-UcStaffRoll.fms:126	5ffa80573504	5ffa80573504	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 11#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Ferocious Loyalty<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>The Beasts' Path<br><br><1>UcArchiveList:732<br>
-UcStaffRoll.fms:127	f10be759bc2a	f10be759bc2a	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 29#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Can I ask you something, Josef? Why'd you ever<br><2>agree to start teaching me, all those years ago?<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Hey, Josef-sama. Why'd you make me a knight?<br><br><1>Script:336827<br>
-UcStaffRoll.fms:128	b8d0bb4ae6ec	b8d0bb4ae6ec	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 30#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Rosewater sharbat, with extra honey... Just like<br><2>I had with my mom all those years ago.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Phew, finally got one... That frozen treat Mom<br><2>used to buy me...<br><br><1>Script:340000<br>
-UcStaffRoll.fms:129	4b0240b482ac	4b0240b482ac	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 31#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Oh, I... Right, of course not.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Oh... Did you not want to talk to me,<br><2>Aramis-sama?<br><br><1>Script:351223<br>
-UcStaffRoll.fms:130	ea5de661f54d	ea5de661f54d	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 12#/s<br><br><1>#s(0.8)Original English:#/s<br><2>A Task Yet Incomplete<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Return to the Sanctuaries<br><br><1>UcArchiveList:906<br>
-UcStaffRoll.fms:131	5577b9e72bd3	5577b9e72bd3	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 33#/s<br><br><1>#s(0.8)Original English:#/s<br><2>I've always felt you were my better, from the<br><2>day we first met.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>When I'm with you... I can't afford to lose.<br><br><1>Script:380035<br>
-UcStaffRoll.fms:132	fae1b4317962	fae1b4317962	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 13#/s<br><br><1>#s(0.8)Original English:#/s<br><2>To the Sanctuaries<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Six Sages of the Sanctuaries<br><br><1>UcArchiveList:912<br>
-UcStaffRoll.fms:133	e2900284521e	e2900284521e	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 35#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Guy was real nice about sharing his recipes,<br><2>though.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>So he came up with something simple enough even<br><2>guys like us could make.<br><br><1>Script:391230<br>
-UcStaffRoll.fms:134	73f442396b96	73f442396b96	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 36#/s<br><br><1>#s(0.8)Original English:#/s<br><2>I'm sorry, Yunifi. I wish I could promise that,<br><2>but the real world's not as pretty as we'd like.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>...I'm sorry, Yunifi. I want us to be together<br><2>too. I really do.<br><br><1>Script:396453<br>
-UcStaffRoll.fms:135	c3ac79be6183	c3ac79be6183	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 37#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Not until we ourselves have passed on to the<br><2>great beyond.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>That's what losing a life means... Conversation<br><2>with the dead must never happen.<br><br><1>Script:397217<br>
-UcStaffRoll.fms:136	2114adf906ac	2114adf906ac	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 38#/s<br><br><1>#s(0.8)Original English:#/s<br><2>I... can't help but wonder if one of them may<br><2>deliver my son from the heavens he now calls<br><2>home.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>I... can't help looking to see if one of them is<br><2>flying with my son, holding his hand.<br><br><1>Script:401602<br>
-UcStaffRoll.fms:137	79cc0872a3bc	79cc0872a3bc	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 39#/s<br><br><1>#s(0.8)Original English:#/s<br><2>As though I could possibly do such a thing.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Oh... That's an idea. Maybe I should cut this<br><2>long hair of mine...<br><br><1>Script:402418<br>
-UcStaffRoll.fms:138	12b5124e5dfc	12b5124e5dfc	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 40#/s<br><br><1>#s(0.8)Original English:#/s<br><2>At times I forget you were the same as him,<br><2>once.<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>...You do seem to know right from wrong.<br><br><1>Script:403211<br>
-UcStaffRoll.fms:139	2db556fd758d	2db556fd758d	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 14#/s<br><br><1>#s(0.8)Original English:#/s<br><2>The Resistance Lives On<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>The First Counterattack<br><br><1>UcQuestList:22<br>
-UcStaffRoll.fms:140	9a032bc1ab73	9a032bc1ab73	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 15#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Armaments of the Anemoi<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Armaments of the Wind God<br><br><1>UcQuestList:125<br>
+UcStaffRoll.fms:120	22aceca5fa06	22aceca5fa06	"<C>#s(0.8)#bJAPANESE CAST#/s
+<br><br>
+<1>#s(0.8)Alain#/s<2>Ura Kazuki<br>
+<1>#s(0.8)Scarlett#/s<2>Suguta Hina<br>
+<1>#s(0.8)Josef#/s<2>Yamaji Kazuhiro<br>
+<1>#s(0.8)Lex#/s<2>Irino Miyu<br>
+<1>#s(0.8)Chloe#/s<2>Touyama Nao<br>
+<br><br><br>
+<1>#s(0.8)Hodrick#/s<2>Miyake Kenta<br>
+<1>#s(0.8)Clive#/s<2>Eguchi Takuya<br>
+<1>#s(0.8)Travis#/s<2>Yamashita Daiki<br>
+<1>#s(0.8)Aubin#/s<2>Kijima Ryuichi<br>"
+UcStaffRoll.fms:121	271b8321a3ac	271b8321a3ac	"<1>#s(0.8)Rolf#/s<2>Takeuchi Shunsuke<br>
+<1>#s(0.8)Gammel#/s<2>Kawanishi Kengo<br>
+<1>#s(0.8)Mandrin#/s<2>Yanagita Junichi<br>
+<1>#s(0.8)Bruno#/s<2>Imaruoka Atsushi<br>
+<br><br><br>
+<1>#s(0.8)Ochlys#/s<2>Hasegawa Ikumi<br>
+<1>#s(0.8)Sharon#/s<2>Mano Ayumi<br>
+<1>#s(0.8)Mordon#/s<2>Ugaki Hidenari<br>
+<1>#s(0.8)Auch#/s<2>Nagatsuka Takuma<br>"
+UcStaffRoll.fms:122	40cba56d0ccd	40cba56d0ccd	"<1>#s(0.8)Yahna#/s<2>Yuki Aoi<br>
+<1>#s(0.8)Beaumont#/s<2>Tone Kentaro<br>
+<1>#s(0.8)Berenice#/s<2>Satou Miyuki<br>
+<1>#s(0.8)Adel#/s<2>Okamoto Nobuhiko<br>
+<1>#s(0.8)Gaston#/s<2>Kobatake Masafumi<br>
+<br><br><br>
+<1>#s(0.8)Nina#/s<2>Hondo Kaede<br>
+<1>#s(0.8)Millé#/s<2>Nagase Anna<br>
+<1>#s(0.8)Bryce#/s<2>Matsuda Kenichirou<br>"
+UcStaffRoll.fms:123	3dc8846dc3f7	3dc8846dc3f7	"<1>#s(0.8)Selvie#/s<2>Honnizumi Rina<br>
+<br><br><br>
+<1>#s(0.8)Miriam#/s<2>Takada Yuuki<br>
+<1>#s(0.8)Kitra#/s<2>Suzushiro Sayumi<br>
+<1>#s(0.8)Fran#/s<2>Suzaki Aya<br>
+<br><br><br>
+<1>#s(0.8)Renault#/s<2>Yusen Isamu<br>"
+UcStaffRoll.fms:124	e599dde54a6a	e599dde54a6a	"<1>#s(0.8)Melisandre#/s<2>Fairouz Ai<br>
+<1>#s(0.8)Colm#/s<2>Hamada Kenji<br>
+<br><br><br>
+<1>#s(0.8)Monica#/s<2>Matsuoka Misato<br>
+<br><br><br>
+<1>#s(0.8)Tatiana#/s<2>Sasahara Yu<br>
+<1>#s(0.8)Ghislain#/s<2>Kyan Kazuki<br>"
+UcStaffRoll.fms:125	75c91e028c84	75c91e028c84	"<1>#s(0.8)Virginia#/s<2>Endo Aya<br>
+<1>#s(0.8)Leah#/s<2>Kakuma Ai<br>
+<1>#s(0.8)Berengaria#/s<2>Seto Asami<br>
+<br><br><br>
+<1>#s(0.8)Aramis#/s<2>Okiayu Ryotaro<br>
+<1>#s(0.8)Primm#/s<2>Shirasu Saho<br>
+<1>#s(0.8)Hilda#/s<2>Lynn<br>"
+UcStaffRoll.fms:126	5ffa80573504	5ffa80573504	"<1>#s(0.8)Magellan#/s<2>Hamano Daiki<br>
+<1>#s(0.8)Liza#/s<2>Natsuyoshi Yuko<br>
+<1>#s(0.8)Gloucester#/s<2>Nakajima Yoshiki<br>
+<br><br><br>
+<1>#s(0.8)Jeremy#/s<2>Otomari Takaki<br>"
+UcStaffRoll.fms:127	f10be759bc2a	f10be759bc2a	"<1>#s(0.8)Gilbert#/s<2>Saiga Mitsuki<br>
+<1>#s(0.8)Amalia#/s<2>Sugiyama Riho<br>
+<1>#s(0.8)Anton#/s<2>Kyan Kazuki<br>
+<br><br><br>
+<1>#s(0.8)Hermann#/s<2>Sugisaki Ryo<br>
+<1>#s(0.8)Lothar#/s<2>Soungdok<br>
+<1>#s(0.8)Elma#/s<2>Kazama Mayuko<br>
+<1>#s(0.8)Giethe#/s<2>Yamane Masashi<br>"
+UcStaffRoll.fms:128	b8d0bb4ae6ec	b8d0bb4ae6ec	"<1>#s(0.8)Eltolinde / Rosalinde#/s<2>Ueda Reina<br>
+<1>#s(0.8)Gailey#/s<2>Terasoma Masaki<br>
+<1>#s(0.8)Alcina#/s<2>Noto Mamiko<br>
+<br><br><br>
+<1>#s(0.8)Lhinalagos#/s<2>Horie Shun<br>
+<1>#s(0.8)Galadmir#/s<2>Toda Megumi<br>"
+UcStaffRoll.fms:129	4b0240b482ac	4b0240b482ac	"<1>#s(0.8)Ridiel#/s<2>Yahagi Sayuri<br>
+<br><br><br>
+<1>#s(0.8)Celeste#/s<2>Akao Hikaru<br>
+<1>#s(0.8)Cesar#/s<2>Inomata Satoshi<br>
+<br><br><br>
+<1>#s(0.8)Ithilion#/s<2>Shingaki Tarusuke<br>
+<1>#s(0.8)Railanor#/s<2>Suyama Emiri<br>"
+UcStaffRoll.fms:130	ea5de661f54d	ea5de661f54d	"<1>#s(0.8)Yunifi#/s<2>Kanemoto Hisako<br>
+<1>#s(0.8)Morard#/s<2>Shimura Tomoyuki<br>
+<1>#s(0.8)Ramona#/s<2>Mori Nanako<br>
+<br><br><br>
+<1>#s(0.8)Reimann#/s<2>Mamiya Yasuhiro<br>
+<1>#s(0.8)Elgor#/s<2>Chiba Shigeru<br>"
+UcStaffRoll.fms:131	5577b9e72bd3	5577b9e72bd3	"<1>#s(0.8)Dinah#/s<2>Sembongi Sayaka<br>
+<1>#s(0.8)Rui#/s<2>Kobatake Masafumi<br>
+<br><br><br>
+<1>#s(0.8)Bertrand#/s<2>Hirabayashi Takeshi<br>
+<1>#s(0.8)Govil#/s<2>Takahashi Hidenori<br>
+<br><br><br>
+<1>#s(0.8)Conrad#/s<2>Tsujii Kengo<br>
+<1>#s(0.8)Deborah#/s<2>Murai Misato<br>"
+UcStaffRoll.fms:132	fae1b4317962	fae1b4317962	"<1>#s(0.8)Nigel#/s<2>Ishii Takayuki<br>
+<1>#s(0.8)Sanatio#/s<2>Tamura Mutsumi<br>
+<br><br><br>
+<1>#s(0.8)Raenys#/s<2>Hara Yumi<br>
+<1>#s(0.8)Bradley#/s<2>Tanzawa Teruyuki<br>"
+UcStaffRoll.fms:133	e2900284521e	e2900284521e	"<1>#s(0.8)Umerus#/s<2>Iwami Manaka<br>
+<1>#s(0.8)Hodel#/s<2>Kikuchi Michitake<br>
+<br><br><br>
+<1>#s(0.8)Jerome#/s<2>Aoyama Yutaka<br>
+<1>#s(0.8)Lotti#/s<2>Tanaka Tomomi<br>
+<1>#s(0.8)Fodoquia#/s<2>Ito Kentaro<br>"
+UcStaffRoll.fms:134	73f442396b96	73f442396b96	"<1>#s(0.8)Mercenary (TYPE A) / NPC#/s<2>Nagaoka Ryuho<br>
+<2>Kobatake Masafumi<br>
+<2>Tanzawa Teruyuki<br>
+<2>Tanaka Tomomi<br>
+<2>Oi Marie<br>
+<2>Ishii Misa<br>
+<br><br><br>
+<1>#s(0.8)Mercenary (TYPE B) / NPC#/s<2>Takahashi Shinya<br>
+<2>Soungdok<br>
+<2>Yamane Masashi<br>
+<2>Sato Haruka<br>
+<2>Kumagai Mirei<br>
+<2>Sakamoto Yuuri<br>"
+UcStaffRoll.fms:135	c3ac79be6183	c3ac79be6183	"<1>#s(0.8)Mercenary (TYPE C) / NPC#/s<2>Horikane Souhei<br>
+<2>Kyan Kazuki<br>
+<2>Tsujii Kengo<br>
+<2>Yoshino Robin<br>
+<2>Komatsu Naoko<br>
+<2>Natsutani Miki<br>
+<br><br><br>
+<1>#s(0.8)Mercenary (TYPE D) / NPC#/s<2>Ishii Kazutaka<br>
+<2>Wakabayashi Yu<br>
+<2>Kikuchi Michitake<br>
+<2>Kazama Mayuko<br>
+<2>Takeuchi Emiko<br>
+<2>Okada Sachiko<br>"
+UcStaffRoll.fms:136	2114adf906ac	2114adf906ac	"<1>#s(0.8)Mercenary (TYPE E) / NPC#/s<2>Inomata Satoshi<br>
+<2>Yanagi Kouhei<br>
+<2>Sugisaki Ryo<br>
+<2>Nagase Anna<br>
+<2>Mori Chiaki<br>
+<2>Honma Sachiko<br>
+<br><br><br>
+<1>#s(0.8)Mercenary (TYPE F) / NPC#/s<2>Yoshino Takahiro<br>
+<2>En Shitan<br>
+<2>Tamai Yuki<br>
+<2>Inagaki Konomi<br>
+<2>Murai Misato<br>
+<2>Nakane Kumiko<br>"
+UcStaffRoll.fms:137	79cc0872a3bc	79cc0872a3bc	"<1>#s(0.8)Great Sage (Cornia)#/s<2>Kikuchi Michitake<br>
+<1>#s(0.8)Great Sage (Drakengard)#/s<2>Natsutani Miki<br>
+<1>#s(0.8)Great Sage (Elheim)#/s<2>Sato Haruka<br>
+<1>#s(0.8)Great Sage (Bastorias)#/s<2>Sugisaki Ryo<br>
+<1>#s(0.8)Great Sage (Albion)#/s<2>Yoshino Takahiro<br>
+<1>#s(0.8)Great Sage (Zenoira)#/s<2>Tamai Yuki<br>"
+UcStaffRoll.fms:138	12b5124e5dfc	12b5124e5dfc	"<1>#s(0.8)Narcesse#/s<2>Sakamoto Yuuri<br>
+<1>#s(0.8)Theodora#/s<2>Komatsu Naoko<br>
+<1>#s(0.8)Holonius#/s<2>En Shitan<br>
+<1>#s(0.8)Belisarios#/s<2>Tamai Yuki<br>
+<br><br><br>
+<1>#s(0.8)Norbelle#/s<2>Suguta Hina<br>
+<1>#s(0.8)Gerard#/s<2>Ura Kazuki<br>"
+UcStaffRoll.fms:139	2db556fd758d	2db556fd758d	"<1>#s(0.8)Galerius#/s<2>Genda Tessyo<br>
+<br><br><br><1>#s(0.8)Baltro#/s<2>Naka Hiroshi<br>"
+UcStaffRoll.fms:140	9a032bc1ab73	9a032bc1ab73	"<1>#s(0.8)Ilenia#/s<2>Kaida Yuhko<br>
+<1>#s(0.8)Young Alain#/s<2>Nagase Anna<br>
+<br><br><br><1>#s(0.8)Narration#/s<2>Hayami Show<br>"
 UcStaffRoll.fms:141	20963646718d	20963646718d	"<1>#s(0.8)Development#/s<2>VANILLAWARE Ltd.<br>
 <br><br>
 <1>#s(0.8)Director#/s<2>Noma Takafumi<br>
@@ -31678,7 +32567,95 @@ UcStaffRoll.fms:162	188a9b778d04	188a9b778d04	"<1>#s(0.75)JAPANESE CAST<2>#s(0.8
 <2>#s(0.8)#bGenda Tessyo<3>#s(0.8)#bNaka Hiroshi
 <br>
 <2>#s(0.8)#bKaida Yuhko<3>#s(0.8)#bHayami Show"
-UcStaffRoll.fms:163	69d2759d2ac5	69d2759d2ac5	<1>#s(0.8)#bUNBURGER - WHAT CHANGED IN THE TRANSLATION#/s<br><br><1>Real examples of restored meaning:<br><br><1>Meal: royal-chef invention -> thanks for the meal.<br><2>UcStageVoice:5136<br><br><1>Battle: vague encouragement -> half the time remaining.<br><2>UcStageVoice:5360<br><br><1>Title: maniacal swordsman -> master swordsman.<br><2>UcArchiveList:508<br><br><1>Quest: resistance lives on -> first counterattack.<br><2>UcQuestList:22<br><br><1>Coliseum: invented proverb -> muscles solve everything.<br><2>UcArenaDataList:34<br><br><1>All examples are compared with Japanese source text.<br>
+UcStaffRoll.fms:163	69d2759d2ac5	69d2759d2ac5	"<1>#s(0.75)JAPANESE CAST<2>#s(0.8)#bUra Kazuki
+<2>#s(0.8)#bSuguta Hina<3>#s(0.8)#bYamaji Kazuhiro
+<2>#s(0.8)#bIrino Miyu<3>#s(0.8)#bTouyama Nao
+<2>#s(0.8)#bMiyake Kenta<3>#s(0.8)#bEguchi Takuya
+<2>#s(0.8)#bYamashita Daiki<3>#s(0.8)#bKijima Ryuichi
+<br>
+<2>#s(0.8)#bTakeuchi Shunsuke<3>#s(0.8)#bKawanishi Kengo
+<2>#s(0.8)#bYanagita Junichi<3>#s(0.8)#bImaruoka Atsushi
+<2>#s(0.8)#bHasegawa Ikumi<3>#s(0.8)#bMano Ayumi
+<2>#s(0.8)#bUgaki Hidenari<3>#s(0.8)#bNagatsuka Takuma
+<br>
+<2>#s(0.8)#bYuki Aoi<3>#s(0.8)#bTone Kentaro
+<2>#s(0.8)#bSatou Miyuki<3>#s(0.8)#bOkamoto Nobuhiko
+<2>#s(0.8)#bHondo Kaede<3>#s(0.8)#bMatsuda Kenichirou
+<br>
+<2>#s(0.8)#bHonnizumi Rina<3>#s(0.8)#bTakada Yuuki
+<2>#s(0.8)#bSuzushiro Sayumi<3>#s(0.8)#bSuzaki Aya
+<2>#s(0.8)#bYusen Isamu
+<br>
+<2>#s(0.8)#bFairouz Ai<3>#s(0.8)#bHamada Kenji
+<2>#s(0.8)#bMatsuoka Misato<3>#s(0.8)#bSasahara Yu
+<br>
+<br>
+<br>
+<2>#s(0.8)#bEndo Aya<3>#s(0.8)#bKakuma Ai
+<2>#s(0.8)#bSeto Asami<3>#s(0.8)#bOkiayu Ryotaro
+<2>#s(0.8)#bShirasu Saho<3>#s(0.8)#bLynn
+<br>
+<2>#s(0.8)#bHamano Daiki<3>#s(0.8)#bNatsuyoshi Yuko
+<2>#s(0.8)#bNakajima Yoshiki<3>#s(0.8)#bOtomari Takaki
+<br>
+<2>#s(0.8)#bSaiga Mitsuki<3>#s(0.8)#bSugiyama Riho
+<br>
+<br>
+<br>
+<2>#s(0.8)#bUeda Reina
+<2>#s(0.8)#bTerasoma Masaki<3>#s(0.8)#bNoto Mamiko
+<br>
+<2>#s(0.8)#bHorie Shun<3>#s(0.8)#bToda Megumi
+<2>#s(0.8)#bYahagi Sayuri<3>#s(0.8)#bAkao Hikaru
+<2>#s(0.8)#bShingaki Tarusuke<3>#s(0.8)#bSuyama Emiri
+<br>
+<br>
+<br>
+<2>#s(0.8)#bKanemoto Hisako
+<2>#s(0.8)#bShimura Tomoyuki<3>#s(0.8)#bMori Nanako
+<2>#s(0.8)#bMamiya Yasuhiro<3>#s(0.8)#bChiba Shigeru
+<br>
+<2>#s(0.8)#bSembongi Sayaka<3>#s(0.8)#bHirabayashi Takeshi
+<2>#s(0.8)#bTakahashi Hidenori
+<br>
+<br>
+<br>
+<2>#s(0.8)#bIshii Takayuki<3>#s(0.8)#bTamura Mutsumi
+<2>#s(0.8)#bHara Yumi<3>#s(0.8)#bIwami Manaka
+<2>#s(0.8)#bAoyama Yutaka<3>#s(0.8)#bIto Kentaro
+<br>
+<br>
+<br>
+<2>#s(0.8)#bNagaoka Ryuho<3>#s(0.8)#bKobatake Masafumi<4>#s(0.8)#bTanzawa Teruyuki
+<2>#s(0.8)#bTanaka Tomomi<3>#s(0.8)#bOi Marie<4>#s(0.8)#bIshii Misa
+<br>
+<2>#s(0.8)#bTakahashi Shinya<3>#s(0.8)#bSoungdok<4>#s(0.8)#bYamane Masashi
+<2>#s(0.8)#bSato Haruka<3>#s(0.8)#bKumagai Mirei<4>#s(0.8)#bSakamoto Yuuri
+<br>
+<2>#s(0.8)#bHorikane Souhei<3>#s(0.8)#bKyan Kazuki<4>#s(0.8)#bTsujii Kengo
+<2>#s(0.8)#bYoshino Robin<3>#s(0.8)#bKomatsu Naoko<4>#s(0.8)#bNatsutani Miki
+<br>
+<2>#s(0.8)#bIshii Kazutaka<3>#s(0.8)#bWakabayashi Yu<4>#s(0.8)#bKikuchi Michitake
+<2>#s(0.8)#bKazama Mayuko<3>#s(0.8)#bTakeuchi Emiko<4>#s(0.8)#bOkada Sachiko
+<br>
+<2>#s(0.8)#bInomata Satoshi<3>#s(0.8)#bYanagi Kouhei<4>#s(0.8)#bSugisaki Ryo
+<2>#s(0.8)#bNagase Anna<3>#s(0.8)#bMori Chiaki<4>#s(0.8)#bHonma Sachiko
+<br>
+<2>#s(0.8)#bYoshino Takahiro<3>#s(0.8)#bEn Shitan<4>#s(0.8)#bTamai Yuki
+<2>#s(0.8)#bInagaki Konomi<3>#s(0.8)#bMurai Misato<4>#s(0.8)#bNakane Kumiko
+<br>
+<br>
+<br>
+<2>#s(0.8)#bKoyama Toshiya<3>#s(0.8)#bSanuki Kouichi<4>#s(0.8)#bSekishita Youhei
+<2>#s(0.8)#bHara Hiroto<3>#s(0.8)#bFujiwara Kengo<4>#s(0.8)#bMurayama Hirokazu
+<2>#s(0.8)#bYasunishi Tasuku<3>#s(0.8)#bUenishi Rina<4>#s(0.8)#bSuzuki Hina
+<2>#s(0.8)#bMurata Ayaka
+<br>
+<br>
+<br>
+<2>#s(0.8)#bGenda Tessyo<3>#s(0.8)#bNaka Hiroshi
+<br>
+<2>#s(0.8)#bKaida Yuhko<3>#s(0.8)#bHayami Show"
 UcStaffRoll.fms:164	f06338238d7e	f06338238d7e	"<1>#s(0.75)Development<2>#s(0.8)#bVANILLAWARE Ltd.
 <br>
 <1>#s(0.75)Director<2>#s(0.8)#bNoma Takafumi
@@ -32097,11 +33074,183 @@ UcStaffRoll.fms:173	c8820c698410	c8820c698410	"<1>#s(0.8)Great Sage (Cornia)#/s<
 <1>#s(0.8)Ilenia#/s<2>Kaida Yuhko<br>
 <1>#s(0.8)Young Alain#/s<2>Nagase Anna<br>
 <1>#s(0.8)Narration#/s<2>Hayami Show<br>"
-UcStaffRoll.fms:174	bd409b4dca5f	bd409b4dca5f	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 44#/s<br><br><1>#s(0.8)Original English:#/s<br><2>History is written by the victors... and I am<br><2>the one who holds the pen!<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Muscles solve everything! Might makes right!<br><br><1>UcArenaDataList:34<br>
-UcStaffRoll.fms:175	bdc9ea9ccaf1	bdc9ea9ccaf1	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 45#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Velvety Omelette and Rice Stew<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Fluffy Egg Omurice<br><br><1>UcCookList:3<br>
-UcStaffRoll.fms:176	ff99caf09460	ff99caf09460	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 46#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Decadent Rice Pilaf<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Rich Pot-Baked Doria<br><br><1>UcCookList:2<br>
-UcStaffRoll.fms:177	91ea2211512d	91ea2211512d	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 47#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Our blades shall dance 'neath the Father's<br><2>watchful eye!<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>I've been waiting to cross swords with you. Now,<br><2>let's have a fair fight!<br><br><1>UcArenaDataList:41<br>
-UcStaffRoll.fms:178	9c602cf1bc95	9c602cf1bc95	<C>#s(0.8)#bUNBURGER / REALTL EXAMPLE 48#/s<br><br><1>#s(0.8)Original English:#/s<br><2>Province of Famine<br><br><1>#s(0.8)UNBURGER English:#/s<br><2>Retaking the Knights' Domain<br><br><1>UcQuestList:4<br>
+UcStaffRoll.fms:174	bd409b4dca5f	bd409b4dca5f	"<C>#s(0.8)CAST#/s<br>
+<br><br><br>
+<1>#s(0.8)Galerius#/s<2>Genda Tessyo<br>
+<1>#s(0.8)Baltro#/s<2>Naka Hiroshi<br>
+<br><br><br>
+<1>#s(0.8)Narcesse#/s<2>Sakamoto Yuuri<br>
+<1>#s(0.8)Theodora#/s<2>Komatsu Naoko<br>
+<1>#s(0.8)Holonius#/s<2>En Shitan<br>
+<1>#s(0.8)Belisarios#/s<2>Tamai Yuki<br>
+<br><br><br>
+<1>#s(0.8)Renault#/s<2>Yusen Isamu<br>
+<1>#s(0.8)Beaumont#/s<2>Tone Kentaro<br>
+<1>#s(0.8)Gaston#/s<2>Kobatake Masafumi<br>
+<br><br><br>
+<1>#s(0.8)Anton#/s<2>Kyan Kazuki<br>
+<1>#s(0.8)Giethe#/s<2>Yamane Masashi<br>
+<br><br><br>
+<1>#s(0.8)Gailey#/s<2>Terasoma Masaki<br>
+<1>#s(0.8)Alcina#/s<2>Noto Mamiko<br>
+<br><br><br>
+<1>#s(0.8)Reimann#/s<2>Mamiya Yasuhiro<br>
+<1>#s(0.8)Elgor#/s<2>Chiba Shigeru<br>
+<br><br><br>
+<1>#s(0.8)Conrad#/s<2>Tsujii Kengo<br>
+<1>#s(0.8)Deborah#/s<2>Murai Misato<br>
+<br><br><br>
+<1>#s(0.8)Bradley#/s<2>Tanzawa Teruyuki<br>
+<1>#s(0.8)Hodel#/s<2>Kikuchi Michitake<br>
+<br><br><br>
+<1>#s(0.8)Norbelle#/s<2>Suguta Hina<br>
+<br><br><br>
+<br><br><br>"
+UcStaffRoll.fms:175	bdc9ea9ccaf1	bdc9ea9ccaf1	"<1>#s(0.8)Alain#/s<2>Ura Kazuki<br>
+<1>#s(0.8)Scarlett#/s<2>Suguta Hina<br>
+<1>#s(0.8)Josef#/s<2>Yamaji Kazuhiro<br>
+<1>#s(0.8)Lex#/s<2>Irino Miyu<br>
+<1>#s(0.8)Chloe#/s<2>Touyama Nao<br>
+<1>#s(0.8)Hodrick#/s<2>Miyake Kenta<br>
+<1>#s(0.8)Clive#/s<2>Eguchi Takuya<br>
+<1>#s(0.8)Travis#/s<2>Yamashita Daiki<br>
+<1>#s(0.8)Aubin#/s<2>Kijima Ryuichi<br>
+<br><br><br>
+<1>#s(0.8)Rolf#/s<2>Takeuchi Shunsuke<br>
+<1>#s(0.8)Gammel#/s<2>Kawanishi Kengo<br>
+<1>#s(0.8)Mandrin#/s<2>Yanagita Junichi<br>
+<1>#s(0.8)Bruno#/s<2>Imaruoka Atsushi<br>
+<1>#s(0.8)Ochlys#/s<2>Hasegawa Ikumi<br>
+<1>#s(0.8)Sharon#/s<2>Mano Ayumi<br>
+<1>#s(0.8)Mordon#/s<2>Ugaki Hidenari<br>
+<1>#s(0.8)Auch#/s<2>Nagatsuka Takuma<br>
+<br><br><br>
+<1>#s(0.8)Yahna#/s<2>Yuki Aoi<br>
+<1>#s(0.8)Berenice#/s<2>Satou Miyuki<br>
+<1>#s(0.8)Adel#/s<2>Okamoto Nobuhiko<br>
+<1>#s(0.8)Nina#/s<2>Hondo Kaede<br>
+<1>#s(0.8)Millé#/s<2>Nagase Anna<br>
+<1>#s(0.8)Bryce#/s<2>Matsuda Kenichirou<br>
+<1>#s(0.8)Selvie#/s<2>Honnizumi Rina<br>
+<br><br><br>
+<1>#s(0.8)Miriam#/s<2>Takada Yuuki<br>
+<1>#s(0.8)Kitra#/s<2>Suzushiro Sayumi<br>
+<1>#s(0.8)Fran#/s<2>Suzaki Aya<br>
+<1>#s(0.8)Melisandre#/s<2>Fairouz Ai<br>
+<1>#s(0.8)Colm#/s<2>Hamada Kenji<br>
+<1>#s(0.8)Monica#/s<2>Matsuoka Misato<br>
+<1>#s(0.8)Tatiana#/s<2>Sasahara Yu<br>
+<1>#s(0.8)Ghislain#/s<2>Kyan Kazuki<br>
+<br><br><br>"
+UcStaffRoll.fms:176	ff99caf09460	ff99caf09460	"<1>#s(0.8)Virginia#/s<2>Endo Aya<br>
+<1>#s(0.8)Leah#/s<2>Kakuma Ai<br>
+<1>#s(0.8)Berengaria#/s<2>Seto Asami<br>
+<br><br><br>
+<1>#s(0.8)Aramis#/s<2>Okiayu Ryotaro<br>
+<1>#s(0.8)Primm#/s<2>Shirasu Saho<br>
+<1>#s(0.8)Hilda#/s<2>Lynn<br>
+<1>#s(0.8)Magellan#/s<2>Hamano Daiki<br>
+<1>#s(0.8)Liza#/s<2>Natsuyoshi Yuko<br>
+<1>#s(0.8)Gloucester#/s<2>Nakajima Yoshiki<br>
+<1>#s(0.8)Jeremy#/s<2>Otomari Takaki<br>
+<br><br><br>
+<1>#s(0.8)Gilbert#/s<2>Saiga Mitsuki<br>
+<1>#s(0.8)Amalia#/s<2>Sugiyama Riho<br>
+<1>#s(0.8)Hermann#/s<2>Sugisaki Ryo<br>
+<1>#s(0.8)Lothar#/s<2>Soungdok<br>
+<1>#s(0.8)Elma#/s<2>Kobatake Masafumi<br>
+<br><br><br>
+<1>#s(0.8)Eltolinde#/s<2>Ueda Reina<br>
+<1>#s(0.8)Rosalinde#/s<2>Ueda Reina<br>
+<1>#s(0.8)Lhinalagos#/s<2>Horie Shun<br>
+<1>#s(0.8)Galadmir#/s<2>Toda Megumi<br>
+<1>#s(0.8)Ridiel#/s<2>Yahagi Sayuri<br>
+<1>#s(0.8)Celeste#/s<2>Akao Hikaru<br>
+<1>#s(0.8)Cesar#/s<2>Inomata Satoshi<br>
+<1>#s(0.8)Ithilion#/s<2>Shingaki Tarusuke<br>
+<1>#s(0.8)Railanor#/s<2>Suyama Emiri<br>
+<br><br><br>
+<1>#s(0.8)Yunifi#/s<2>Kanemoto Hisako<br>
+<1>#s(0.8)Morard#/s<2>Shimura Tomoyuki<br>
+<1>#s(0.8)Ramona#/s<2>Mori Nanako<br>
+<1>#s(0.8)Dinah#/s<2>Sembongi Sayaka<br>
+<1>#s(0.8)Bertrand#/s<2>Hirabayashi Takeshi<br>
+<1>#s(0.8)Govil#/s<2>Takahashi Hidenori<br>
+<br><br><br>
+<1>#s(0.8)Nigel#/s<2>Ishii Takayuki<br>
+<1>#s(0.8)Sanatio#/s<2>Tamura Mutsumi<br>
+<1>#s(0.8)Raenys#/s<2>Hara Yumi<br>
+<1>#s(0.8)Umerus#/s<2>Iwami Manaka<br>
+<1>#s(0.8)Jerome#/s<2>Aoyama Yutaka<br>
+<1>#s(0.8)Fodoquia#/s<2>Ito Kentaro<br>
+<br><br><br>
+<br><br><br>"
+UcStaffRoll.fms:177	91ea2211512d	91ea2211512d	"<1>#s(0.8)Mercenary (TYPE A) / NPC#/s<2>Nagaoka Ryuho<br>
+<2>Kobatake Masafumi<br>
+<2>Tanzawa Teruyuki<br>
+<2>Tanaka Tomomi<br>
+<2>Oi Marie<br>
+<2>Ishii Misa<br>
+<br><br><br>
+<1>#s(0.8)Mercenary (TYPE B) / NPC#/s<2>Takahashi Shinya<br>
+<2>Soungdok<br>
+<2>Yamane Masashi<br>
+<2>Sato Haruka<br>
+<2>Kumagai Mirei<br>
+<2>Sakamoto Yuuri<br>
+<br><br><br>
+<1>#s(0.8)Mercenary (TYPE C) / NPC#/s<2>Horikane Souhei<br>
+<2>Kyan Kazuki<br>
+<2>Tsujii Kengo<br>
+<2>Yoshino Robin<br>
+<2>Komatsu Naoko<br>
+<2>Natsutani Miki<br>
+<br><br><br>
+<1>#s(0.8)Mercenary (TYPE D) / NPC#/s<2>Ishii Kazutaka<br>
+<2>Wakabayashi Yu<br>
+<2>Kikuchi Michitake<br>
+<2>Kobatake Masafumi<br>
+<2>Takeuchi Emiko<br>
+<2>Okada Sachiko<br>
+<br><br><br>
+<1>#s(0.8)Mercenary (TYPE E) / NPC#/s<2>Inomata Satoshi<br>
+<2>Yanagi Kouhei<br>
+<2>Sugisaki Ryo<br>
+<2>Nagase Anna<br>
+<2>Mori Chiaki<br>
+<2>Honma Sachiko<br>
+<br><br><br>
+<1>#s(0.8)Mercenary (TYPE F) / NPC#/s<2>Yoshino Takahiro<br>
+<2>En Shitan<br>
+<2>Tamai Yuki<br>
+<2>Inagaki Konomi<br>
+<2>Murai Misato<br>
+<2>Nakane Kumiko<br>
+<br><br><br>
+<1>#s(0.8)Additional Voices#/s<2>Koyama Toshiya<br>
+<2>Sanuki Kouichi<br>
+<2>Sekishita Youhei<br>
+<2>Hara Hiroto<br>
+<2>Fujiwara Kengo<br>
+<2>Murayama Hirokazu<br>
+<2>Yasunishi Tasuku<br>
+<2>Uenishi Rina<br>
+<2>Suzuki Hina<br>
+<2>Murata Ayaka<br>
+<br><br><br>
+<br><br><br>"
+UcStaffRoll.fms:178	9c602cf1bc95	9c602cf1bc95	"<1>#s(0.8)Great Sage (Cornia)#/s<2>Kikuchi Michitake<br>
+<1>#s(0.8)Great Sage (Drakengard)#/s<2>Natsutani Miki<br>
+<1>#s(0.8)Great Sage (Elheim)#/s<2>Sato Haruka<br>
+<1>#s(0.8)Great Sage (Bastorias)#/s<2>Sugisaki Ryo<br>
+<1>#s(0.8)Great Sage (Albion)#/s<2>Yoshino Takahiro<br>
+<1>#s(0.8)Great Sage (Zenoira)#/s<2>Tamai Yuki<br>
+<br><br><br>
+<1>#s(0.8)Gerard#/s<2>Ura Kazuki<br>
+<br><br><br>
+<1>#s(0.8)Ilenia#/s<2>Kaida Yuhko<br>
+<1>#s(0.8)Young Alain#/s<2>Nagase Anna<br>
+<1>#s(0.8)Narration#/s<2>Hayami Show<br>"
 UcStageResultParam.fms:5	bf8fa6e292d2	1e075ef4eaa4	Defeat Bonus
 UcStageVoice.fms:0	2b8a1714cd86	0ff5e5b80306	Let's go.
 UcStageVoice.fms:1	f14adbaa6414	8961336ab291	Moving out.
