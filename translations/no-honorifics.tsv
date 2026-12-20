@@ -100,7 +100,7 @@ UcScriptMsgConv.fms:54477	f09bc4a02a02677f6cd8a4411861d7d6783119c502e5bf0cd96de6
 UcScriptMsgConv.fms:54483	160c7a17426eec4df63ee2a27724079327b426970c8fa4e58ea1385bcb69c7ed	Renault really worked us hard. At last, we're free of him.
 UcScriptMsgConv.fms:54486	9b022d945a0166cd084e858c887fb419f2925a727d93593b875d4bc70d61f987	The property Renault seized from the village probably won't ever be returned.
 UcScriptMsgConv.fms:54490	5bbe32b4a105b157cf4ae6692e2609d83d2b11d6974600a3ae787d7657ce93da	Renault was a knight of both wisdom and courage, and everyone used to look up to him.
-UcScriptMsgConv.fms:54501	581e57251e176584f7329748fd7974cd0f55e5d4ecc66325381744008bb31083	Life was easier back in Ilenia's reign.
+UcScriptMsgConv.fms:54501	a612dd393ec5586186f818aaa18fd4e5485f6afb474614953bb2e3c1b73a1b12	But life was easier back in Ilenia's reign.
 UcScriptMsgConv.fms:54506	35f7ea67782d8fd8e18a3dab2fa657c5f423f110680cd36479f1cba33970aa71	Grandma says she once saw Ilenia!
 UcScriptMsgConv.fms:54808	79085a90bdcb53c5bd38578622d9d96aa40d762822a1ef5d6ad7baa8e9f75361	Alain, I look forward to working with you.
 UcScriptMsgConv.fms:55252	01d16ddc60d602785f253f988b34c1513a92f7186ba6ddec46f70089b875c88f	Life has only grown harder since Galerius took power.
@@ -861,7 +861,7 @@ UcScriptMsgConv.fms:336405	f6d3438daf478bdc191333a7f9b229d33d78a6cb1eb88cc116bf9
 UcScriptMsgConv.fms:336812	38288528495ab40c243a722e32ae385859d730d890ac56ab561d993269042219	More than #iyou#/i, Josef? No way!
 UcScriptMsgConv.fms:336820	4d32f66b04c736ee15e58aef869b8dcabb1ba355569a3e4865d950168039986b	What's with you, Josef? You're creeping me out.
 UcScriptMsgConv.fms:336827	d5608122bf765dc1a720b16228c0dc71b8533c1d212cfddeb04008dfdd9f49f7	#w(20)Hey, Josef. Why'd you make me a knight?
-UcScriptMsgConv.fms:336832	950c8b43df683c7629647b18fd91800e430cf6a2c51eca83408aeb7c2e8fe60b	Yeah... Josef. Actually, I was wondering how Mom's doing.
+UcScriptMsgConv.fms:336832	40d8c68dad06b7cc1faad71fb0b9c39c5a3bbed1f3498242c12bbeee4d07bc13	Ah... Josef. Actually, I was wondering how Mom's doing.
 UcScriptMsgConv.fms:336838	27cd16011fb7b3ee8c998cdf4ca22ab1f2ee4222d8209a6f35d170945a884a1a	No way! Cut it out, Josef!
 UcScriptMsgConv.fms:336850	7a51aa65ec6216aa79e27ddb82e45b7cdf622343e958c1533daae732d68416a6	Thanks, Josef.
 UcScriptMsgConv.fms:337200	1a50efa69186b1def6f374601d413375fd4ead5aa91870646d9c1442c2f230aa	Hey, Railanor.
@@ -1107,7 +1107,7 @@ UcScriptMsgConv.fms:385221	8ac5c13fd980d31057d751d4451ebb8461534e96c5bed00944db4
 UcScriptMsgConv.fms:385235	f29f47230322b6f9d21271ebb2c86adfb1d1b63db387a97ecad20cc0dfceb323	Look up, Alain! #w(20)There are birds I’ve never seen before!
 UcScriptMsgConv.fms:385244	6257173afd2566fdde03333b57a12fa49318a4d7852760134926e8d5c2dc7eca	Alain?
 UcScriptMsgConv.fms:385256	843b64c1a68f4c501b3c46999f03673f6ea991baab81a38dea305e8dadb0a498	Hehe... #w(20)If you find something interesting too, Alain, please tell me.
-UcScriptMsgConv.fms:386030	8eb4f5037256d9f2ff0b8d2b2ad3862874674779140abfe5094b3f9d97db8ecb	I don’t want to lose any of them. #w(20)Not Alain, Lex, Chloe, or Josef.
+UcScriptMsgConv.fms:386030	b9ca2e7aec9ce6242403e538f4f193d0d752a35b8421feaba5e59f0759b3efb6	I don't want to lose anyone. #w(20)Not you, Lex, Chloe, or Josef.
 UcScriptMsgConv.fms:386800	7a8e8e5fab5df4e7fe1fa499733077ed881322332b31f0a4622d9764def29f09	Renault... It's an honor to wield my lance at your side again.
 UcScriptMsgConv.fms:386809	bd968f806f3a4003091e5c17feb2462e5bf7e91f66b5d6704292e2231d8c0d60	The same is true of you, isn't it, Renault?
 UcScriptMsgConv.fms:386820	53ca740672d7bbcb713babca92ef1ce369b6b9d1a89f7cd2516c80931e8eaba4	Renault...
@@ -1150,7 +1150,7 @@ UcScriptMsgConv.fms:389646	0acfd881123e8c4885dea7058a27cc3c229a374a49bb360850525
 UcScriptMsgConv.fms:389647	a36b0e44b1a2b64dbc11a7ca6111809a7f60204b44041dd96efd44591b0807db	...I really can't match you, Sister.
 UcScriptMsgConv.fms:390002	2f1b2f325c01a1920b645dc8f3dcea4fbad091b8998cf4ba95634e3a8b460f68	Josef... No luck.
 UcScriptMsgConv.fms:390009	ca15e6170271c23232ec502c1532cecf80106d1e439a8130b5362ccd4428cee1	I'm grateful to hear such praise from you, Josef.
-UcScriptMsgConv.fms:390024	225ba6b042516843862162afd06900da43323e894dc19f15502d00bdc9771b75	When I found my way into the Liberation Army, Josef took me under his wing.
+UcScriptMsgConv.fms:390024	8aabfb44d0dacbb0058a1685cd00bf805297111c08ffb16240f78ea79f5a234f	When I found my way into the Liberation Army, you looked out for me, Josef.
 UcScriptMsgConv.fms:390033	2ed2b033ee28c0b906a099b4766ae3a048d9944ca9deed73fd93ada4a75ba10c	Come on, Josef. Please raise your head.
 UcScriptMsgConv.fms:392809	ea5be74053f703539e007a034416513e350e89caefbbcef8d69575eedc2119a1	...Fodoquia?
 UcScriptMsgConv.fms:392816	da73b487ee58f13589c91b41ecefedf77a997896c55f406f31bb144be3d5105a	...Fodoquia. I'll come with you.

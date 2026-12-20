@@ -4754,6 +4754,7 @@ UcCharaNpcList.fms:1146	f6faf5e1e381	f5cc8347e69d	It's delicious.
 UcCharaNpcList.fms:1149	0d0777bdff69	d7e2064eaa12	Thanks!
 UcCharaNpcList.fms:1151	24afcca10e22	4ac089e96c32	Thank you very much.
 UcCharaNpcList.fms:1152	c6fa63e09d5f	0a35125379ed	I'm sure you'll like it.
+UcCharaNpcList.fms:1156	a815b890e11e	6647508105c6	Very well.
 UcCharaNpcList.fms:1157	24afcca10e22	dbba856d9858	Thank you very much.
 UcCharaNpcList.fms:1158	1f07c1c8ea42	7858b2fb086d	You'll like it!
 UcCharaNpcList.fms:1474	5e5f8efacd9c	d7e5a132e11c	"I'm tossing it later,
@@ -5831,12 +5832,12 @@ UcQuestList.fms:92	815b9592860d	755adf49c96d	The Cemeteries of Drakengard
 UcQuestList.fms:96	fd5f9239da17	d28ac898f96f	Ancient Magic Circle
 UcQuestList.fms:97	fdf62c65c681	6a950c4f8724	Ancient Magic Circle: Beginner 1
 UcQuestList.fms:98	4ec0f5591f34	5ceac5c89512	Ancient Magic Circle: Beginner 2
-UcQuestList.fms:99	be903afa86db	0836918bbde3	Ancient Magic Circle: Intermediate 1
-UcQuestList.fms:100	2f8eab80239c	ca67ec5d056c	Ancient Magic Circle: Intermediate 2
-UcQuestList.fms:101	d23a67e2e7c1	beb1c92d7a7f	Ancient Magic Circle: Intermediate 3
-UcQuestList.fms:102	7e28353d28bd	e0b64cc774b4	Ancient Magic Circle: Advanced 1
-UcQuestList.fms:103	945416509aa8	aad8c9c362ec	Ancient Magic Circle: Advanced 2
-UcQuestList.fms:104	eed0ba8cbe93	2dfc0d9ded19	Ancient Magic Circle: Advanced 3
+UcQuestList.fms:99	be903afa86db	0836918bbde3	Ancient Magic Circle: Int. 1
+UcQuestList.fms:100	2f8eab80239c	ca67ec5d056c	Ancient Magic Circle: Int. 2
+UcQuestList.fms:101	d23a67e2e7c1	beb1c92d7a7f	Ancient Magic Circle: Int. 3
+UcQuestList.fms:102	7e28353d28bd	e0b64cc774b4	Ancient Magic Circle: Adv. 1
+UcQuestList.fms:103	945416509aa8	aad8c9c362ec	Ancient Magic Circle: Adv. 2
+UcQuestList.fms:104	eed0ba8cbe93	2dfc0d9ded19	Ancient Magic Circle: Adv. 3
 UcQuestList.fms:105	51c2c06906b2	52bb1f7f1860	Ancient Magic Circle: Expert 1
 UcQuestList.fms:106	f518647b9a27	b36c054e3414	Ancient Magic Circle: Expert 2
 UcQuestList.fms:107	5f50286ecff5	fd457057b1c2	Ancient Magic Circle: Ultimate
@@ -5896,20 +5897,18 @@ The village on the border of Cornia and Elheim,
 also known as the Witches' Village, has fallen
 under Zenoiran control. At Yahna's request, the
 Liberation sets out to free it."
-UcQuestList.fms:192	5f4049d8755d	7ff2e33ad890	"The Knights' Domain was granted autonomy
-under Cornian rule, but is now held by the Zenoiran
-general Gaston. Joined by Adel, a knight who
-refused to serve him and left, the Liberation sets out
-to reclaim the domain."
+UcQuestList.fms:192	5f4049d8755d	7ff2e33ad890	"The Knights' Domain, once autonomous under
+Cornia, is now ruled by Zenoira's general Gaston.
+Joined by Adel, a knight who refused to serve him,
+the Liberation sets out to reclaim the domain."
 UcQuestList.fms:193	8231293d46c0	abc5b38b9317	"After the Zenoiran knight Renault takes Scarlett
 captive in a surprise attack, the Liberation sets out
 to capture Renault's stronghold, #FN(C5北の町), and
 rescue Scarlett."
-UcQuestList.fms:194	e3399a2f928c	86181ee5cf14	"When the Black Talon Bandits strike Rondmort Church
-in southwestern Cornia, the Liberation joins forces
-with Ochlys, a Heavenswing Knight
-of the Palevian Orthodoxy, to reclaim the church
-from the bandits."
+UcQuestList.fms:194	e3399a2f928c	86181ee5cf14	"Black Talon Bandits strike Rondmort Church
+in southwestern Cornia. With Ochlys, a Heavenswing
+Knight of the Palevian Orthodoxy, the Liberation
+sets out to reclaim the church."
 UcQuestList.fms:196	e18ad66740df	69b94b14fd9e	"In Cornia's La Criselle region, the Rock Rats
 have taken over a fort and repeatedly raid the towns.
 Defeat them and restore peace to La Criselle
@@ -5975,11 +5974,10 @@ to Galerius. Now gathering troops in Baumratte,
 he is said to be awaiting Alain's arrival.
 
 
-Gilbert, Drakengard's second prince, raised troops
-to restore his kingdom and recaptured Baumratte.
-But Zenoira has returned with a great army. Alain
-joins Gilbert in defending the
-city."
+Gilbert, Drakengard's second prince, raised an
+army to restore his kingdom and retook Baumratte.
+As Zenoira returns in force, Alain joins him
+to defend the city."
 UcQuestList.fms:205	ff2ab733be17	de647a721ee6	"#FN(D4北東の港町), in Drakengard's Früth region, is a
 strategic harbor held by substantial enemy forces.
 Through Leah's arrangements, the Liberation joins
@@ -6027,11 +6025,10 @@ Even residents cannot enter their homes.
 The Liberation marches to lift the blockade.
 
 
-Elina, the mayor's daughter,
-sheltered Ithilion, a
-leader of the surviving Elheim resistance. Fearing
-trouble for the town, he left on his own. The
-Liberation sets out to save him."
+Elina, the mayor's daughter, sheltered Ithilion,
+leader of the surviving Elheim resistance. He
+left to spare the town trouble, and the Liberation
+sets out to rescue him."
 UcQuestList.fms:212	9a737bf9946e	1bb11ac6fdbc	"Laurhal, Elheim's verdant capital, is under
 Zenoiran rule. Within its captured castle is
 Eltolinde, the priestess and Rosalinde's younger
@@ -6079,10 +6076,10 @@ an arrow at him, then drops a pendant and flees
 when he fights back. Alain decides to pursue her.
 
 
-Yunifi and the Frostblooms have risen
-to free Bastorias and retaken #FN(B1城). But on
-hearing that the Zenoiran Army is attacking again,
-the Liberation offers aid and marches into the snow."
+Yunifi and the Frostblooms retook #FN(B1城)
+in their fight to free Bastorias. When word comes
+of another Zenoiran invasion, the Liberation
+offers aid and marches into the snow."
 UcQuestList.fms:220	cef8f3c46302	2dbb30a4678c	"The Liberation encounters Dinah, a bestral who
 leads the Whiteflower Squad in its fight to free
 Bastorias. She sets out to rescue her captured
@@ -6092,15 +6089,12 @@ said to symbolize the bestral king. Ramona is
 said to have hidden it in Blizzard Village.
 
 
-An area battered by ceaseless
-snowstorms.
-Ramona has hidden the Bastorias Blue here. Sensing
-Zenoiran forces nearby, the Liberation heads into
-the blizzard to secure it."
-UcQuestList.fms:222	5f9778e4a63b	b44144b2b188	"Bertrand wants to preserve the present peace
-without fighting. Govil wants to fight Zenoira and
-win back freedom. Their clashing beliefs have
-turned into conflict among the bestrals. Alain
+Ramona hid the Bastorias Blue here, amid
+ceaseless blizzards. Sensing Zenoiran forces
+nearby, the Liberation marches into the storm."
+UcQuestList.fms:222	5f9778e4a63b	b44144b2b188	"Bertrand seeks peace without fighting; Govil
+would fight Zenoira to restore freedom. Their
+clashing convictions divide the bestrals. Alain
 must choose one of three paths."
 UcQuestList.fms:223	cde22ef792a3	dff3549b8207	"Reimann, ruler of Bastorias, has been located.
 As supreme commander of Zenoira's northern army,
@@ -6139,17 +6133,14 @@ meets her childhood friend Umerus, who unlocks
 it and invites her to see their old flower garden.
 
 
-At the garden, Umerus suddenly draws her sword
-and demands that Alain hand over Scarlett. Alain
-disarms her when her guard drops, but she flees.
-Sensing danger, he prepares for battle
-at once."
-UcQuestList.fms:229	2d5613ea5554	f058dcaafcdb	"The Holy Kingdom of Albion surrendered to the
-Zenoiran Empire, but the Palevian Orthodoxy was
-allowed to govern itself. With Scarlett, whose father
-is the Orthodoxy's pontifex, deeply troubled, the
-Liberation sets out to establish a foothold for an
-assault on the capital."
+Umerus draws her sword in the garden and
+demands Scarlett from Alain. He knocks her blade
+aside when she drops her guard, but she flees.
+Sensing danger, Alain readies his troops."
+UcQuestList.fms:229	2d5613ea5554	f058dcaafcdb	"Albion surrendered to Zenoira, but the Palevian
+Orthodoxy still governs itself. Scarlett, daughter
+of its pontifex, is troubled as the Liberation
+seeks a base for its assault on the capital."
 UcQuestList.fms:230	6862c29a2b32	2736f0088a36	"The Liberation secures the bridgehead leading to
 #FN(A6首都), Scarlett's childhood home and a place
 of unforgettable memories.
@@ -6169,16 +6160,14 @@ northwestern Cornia. Summoned by a sage from the
 Zenoiran sanctuary southeast of the ruins, Alain heads there.
 
 
-Scars of the calamity left in ancient Zenoira's ruins
-have opened a gate to another world, and its capital
-is now on the verge of revival. The Liberation faces
-its final trial to free the ancient city of calamity,
-where every possibility converges."
-UcQuestList.fms:233	31e0771e93b8	11aa71eebdf4	"#FN(TK_C01城塞都市) was ruined by a corrupt lord.
-He later died on a campaign in Albion, leaving
-the city under #CN(敵：威圧的ウォーリア), commander of the
-Iron Helm Mercenaries. The Liberation sets out
-to defeat him and free the city."
+Scars of calamity in ancient Zenoira's ruins
+opened a gate to another world. Its capital
+nears revival amid countless possibilities.
+The Liberation faces its final trial to free it."
+UcQuestList.fms:233	31e0771e93b8	11aa71eebdf4	"Corrupt rule ruined #FN(TK_C01城塞都市). Its lord died
+after being sent to fight in Albion. Now #CN(敵：威圧的ウォーリア), leader of
+the Iron Helm Mercenaries, rules the city.
+Defeat him to free it."
 UcQuestList.fms:241	89a0c269942a	d0e990b677a5	"The Liberation sets out to defeat #CN(敵：TKC09_ボス),
 a Zenoiran officer leading ruins investigations,
 and free #FN(TK_C09砦) from his control."
@@ -7469,7 +7458,7 @@ UcScriptMsgConv.fms:48034	08c539332e58	d78551337fbe	"If we're going to side with
 we'll have to go speak to them again."
 UcScriptMsgConv.fms:48038	6734b5cb48ac	c7be8dcd04e4	You probably don't know this, but Bertrand had an only son.
 UcScriptMsgConv.fms:48039	6273ee3841a7	601cce92e49e	They fought together when Zenoira invaded several years ago... but in the middle of it...
-UcScriptMsgConv.fms:48040	9f2c4d660830	e33d40fe02e0	And so, to keep from causing any more casualties, he gave up resisting Zenoira.
+UcScriptMsgConv.fms:48040	9f2c4d660830	e33d40fe02e0	So, to prevent further casualties, he stopped resisting Zenoira.
 UcScriptMsgConv.fms:48041	6cca89d92b7f	dd95412e8852	"Nothing comes from fighting...
 only bloodshed."
 UcScriptMsgConv.fms:48042	c1f0030ab180	6670d6b04272	Is it truly so difficult to put an end to conflict without fighting...?
@@ -8289,7 +8278,7 @@ UcScriptMsgConv.fms:54498	4b551200c12b	b4451a86c2a2	Everyone in the territory is
 UcScriptMsgConv.fms:54499	dd26471b55be	22f4e100c291	If only it could be someone like you, Your Highness...
 UcScriptMsgConv.fms:54500	ee5cbcd68bb1	c602e0a2d132	"We may have had ourselves the odd skirmish
 with Drakengard here or there..."
-UcScriptMsgConv.fms:54501	9d80303754f2	374936361885	Life was easier back in Ilenia-sama's reign.
+UcScriptMsgConv.fms:54501	9d80303754f2	374936361885	But life was easier back in Ilenia-sama's reign.
 UcScriptMsgConv.fms:54502	b3fa86ac0b7d	aab6115d53dd	The last battle I took part in was a pretty minor one, but...
 UcScriptMsgConv.fms:54503	912b6ebb75d5	94c15d8b12b9	Visibility was poor in the forest. We were ambushed and had to keep running...
 UcScriptMsgConv.fms:54504	ff5bc786442c	dec786622bf3	Units made up entirely of cavalry boast excellent mobility.
@@ -12314,7 +12303,7 @@ UcScriptMsgConv.fms:102844	41733716b933	8d7bf4bdcbd2	Thanks. You fought well aga
 UcScriptMsgConv.fms:102845	ca15f723b0f0	482bcc693517	"Take this. I hope it helps,
 even a little."
 UcScriptMsgConv.fms:102846	8ae5de5c1975	cc354cfdd896	There are catapults and support units ahead, reinforcing their defenses.
-UcScriptMsgConv.fms:102849	13efb66b7940	76e148cc0ec9	I was worried about Dinah... Let us help too!
+UcScriptMsgConv.fms:102849	13efb66b7940	76e148cc0ec9	I was worried about you... Let us help too!
 UcScriptMsgConv.fms:102850	9175847f4b29	22e1af004a26	I see... All right, then I'm counting on you.
 UcScriptMsgConv.fms:103201	060ef9a27205	b57d3f2bb70e	Minions of Zenoira, leave this land at once!
 UcScriptMsgConv.fms:103202	da123f454e95	aa73a4fc8838	What a blizzard... I really can't see a thing.
@@ -14463,13 +14452,13 @@ UcScriptMsgConv.fms:152405	26798782fcf8	6c07e8ab8090	...Why can you trust me?
 UcScriptMsgConv.fms:152406	321105e91b49	a7076d1bbac0	Do you remember this?
 UcScriptMsgConv.fms:152407	3db6d7224e76	c02f41bbf77a	You... You still have it?
 UcScriptMsgConv.fms:152408	2572182ad204	b04dc5c6a5b9	When I told you I was going far away without explaining why...
-UcScriptMsgConv.fms:152409	c9722f8427fb	29c5bad6ce93	You gave me these pressed flowers and asked me not to forget you.
-UcScriptMsgConv.fms:152410	5e7ad30539b5	4731072436d8	You were crying, Scarlett, so I gave them to you to cheer you up...
+UcScriptMsgConv.fms:152409	c9722f8427fb	29c5bad6ce93	You gave me this pressed flower and asked me not to forget you.
+UcScriptMsgConv.fms:152410	5e7ad30539b5	4731072436d8	You were crying, Scarlett, so I gave it to you to cheer you up...
 UcScriptMsgConv.fms:152411	8759eb34c928	1f15d4059af9	That's right. But I kept crying and made things difficult for you.
 UcScriptMsgConv.fms:152412	9821b956528b	c609372eafbc	We were both children back then...
-UcScriptMsgConv.fms:152413	fca529045ae6	ffd7e942dd9d	When I felt lonely, I'd look at these pressed flowers and feel as though you were with me. They cheered me up.
+UcScriptMsgConv.fms:152413	fca529045ae6	ffd7e942dd9d	When I felt lonely, I'd look at this pressed flower and feel as though you were with me. It cheered me up.
 UcScriptMsgConv.fms:152414	ac473cda7261	d4f3c6b0e5f5	"I've made so many friends since then,
-but I never let go of this Pressed Flower."
+but I've never let go of this pressed flower."
 UcScriptMsgConv.fms:152415	b2e4e64d9d61	b54ea4847738	...You're my friend.
 UcScriptMsgConv.fms:152417	4ba2809dcd89	446902a63c0f	Umerus, won't you come with us?
 UcScriptMsgConv.fms:152418	90f45a62b3b3	5c0ab97f5fdd	But... I tried to hand you over to Zenoira...!
@@ -14927,7 +14916,7 @@ That'd be no joke, would it?"
 UcScriptMsgConv.fms:160411	ad3a23ac373d	59799eecab53	Hmm, that's true.
 UcScriptMsgConv.fms:160412	36fef099d708	4971c0c684b6	Well, I fight on the front lines, after all...
 UcScriptMsgConv.fms:160413	61a28007bbf1	4d347830a1fe	Given the situation, we've had to keep it under very tight security...
-UcScriptMsgConv.fms:160414	0a12ab32eaaa	7324e9edb275	So Ramona is looking after it.
+UcScriptMsgConv.fms:160414	0a12ab32eaaa	7324e9edb275	So you're keeping it safe, Ramona?
 UcScriptMsgConv.fms:160415	ebed6062e380	3b6c4966e9a0	Yes. But it's not here right now.
 UcScriptMsgConv.fms:160416	2e5efc4bce2e	16d50629d077	Oh, really? Where is it?
 UcScriptMsgConv.fms:160417	6b30dcb5b2ab	4e14dcad7987	I hid it in Blizzard Village in case something like this happened.
@@ -15586,7 +15575,7 @@ UcScriptMsgConv.fms:177607	55f4a1716259	0eeda9574a35	Oh, spare me that. That's m
 UcScriptMsgConv.fms:177608	fc802e682b88	1d54d2a3e62f	This is terrible!
 UcScriptMsgConv.fms:177609	969aefbb4d23	14eff955ef14	What is it?
 UcScriptMsgConv.fms:177610	443ca7033d4a	87a906b12d66	Reporting! The rebel army is on the move!
-UcScriptMsgConv.fms:177611	c1be4400b570	405c6f504f50	From the Lisbouche direction... I thought they'd been quiet for a while.
+UcScriptMsgConv.fms:177611	c1be4400b570	405c6f504f50	From around Lisbouche, huh...? I thought they'd been quiet for a while.
 UcScriptMsgConv.fms:177612	23d99d8a95d2	bfef11ec47e3	According to our reports, Prince Alain himself is leading the army!
 UcScriptMsgConv.fms:177613	00288dc92c5d	565dca7075b7	Wonderful! That's good news.
 UcScriptMsgConv.fms:177614	6ecec2db2847	4c4a7a6635e0	The enemy commander has appeared in person. It's the perfect chance to win great military honors!
@@ -16672,7 +16661,7 @@ UcScriptMsgConv.fms:200069	236c596ea507	014879b07f16	Thanks. I owe you one.
 UcScriptMsgConv.fms:200401	3376d4d8b7d9	4ca320ce9750	I'm glad we were able to get water from the oasis.
 UcScriptMsgConv.fms:200402	1894dadae23f	cfc93797ba6e	Looks like Aubin was right. We should be able to travel safely.
 UcScriptMsgConv.fms:200404	27365de0dca7	c7876beddae9	How did it go?
-UcScriptMsgConv.fms:200405	c55db5ef4d39	2764fcfa6d33	I talked things over with them. This town won't be a problem.
+UcScriptMsgConv.fms:200405	c55db5ef4d39	2764fcfa6d33	I talked things over with them. This town, at least, won't be a problem.
 UcScriptMsgConv.fms:200406	10d34d7c9aa7	94ac097b912d	Just this town...? You mean the others will be?
 UcScriptMsgConv.fms:200407	7bd8ece5f8b4	4340ece259b7	I said I'd guide you through safely, so this is embarrassing to admit...
 UcScriptMsgConv.fms:200408	c8dd08b0c844	2dcb1211f7fb	We've got a problem...
@@ -17742,7 +17731,7 @@ UcScriptMsgConv.fms:227613	1a50673ea794	1d224731bda4	I heard the Liberation Army
 UcScriptMsgConv.fms:227614	0a56d0c9bc14	9a8af6c1a3af	I wanted to devote myself to being the priestess's bow once more.
 UcScriptMsgConv.fms:227615	366bba348e6f	3ec699afd5fc	First, I want to distinguish myself in battle and use that as my chance to make amends.
 UcScriptMsgConv.fms:227616	81a179a70ac7	f5a218f95a74	Please let me fight alongside you. Just don't tell the priestess about it.
-UcScriptMsgConv.fms:227618	6d3c2e0132d2	7ac568e04d2b	You're going to apologize without even bringing her a gift?
+UcScriptMsgConv.fms:227618	6d3c2e0132d2	7ac568e04d2b	If you were going to apologize, would you go without bringing a gift?
 UcScriptMsgConv.fms:227619	d22b09d8ab52	1cf378cfd2af	True...
 UcScriptMsgConv.fms:227620	7a68db0793f7	84d15b372dbc	Come on, Alain. Why not?
 UcScriptMsgConv.fms:227625	0bfd7fb270b4	1ab754ded1ee	Something about this doesn't sit right with me... But if you don't pull your weight, you're out.
@@ -17768,6 +17757,7 @@ UcScriptMsgConv.fms:228021	0a6b05ed41a2	bd7f3d7cb1de	I'm sorry. Galadmir isn't a
 UcScriptMsgConv.fms:228022	f94841925c88	213621df08b6	She's just a little too cautious sometimes...
 UcScriptMsgConv.fms:228023	486334bdc3c8	7882951c5132	Man... It wasn't easy keeping all that a secret!
 UcScriptMsgConv.fms:228024	11fb0b039046	3b622c479a46	Well, I'm glad she's earned your trust...
+UcScriptMsgConv.fms:228401	a23135725afd	81b141d34058	That's strange... There should be a market here.
 UcScriptMsgConv.fms:228402	0f2c6e8e7c4f	cbbfde4ed0ce	...And with the Liberation Army growing so large, keeping everyone fed is getting harder.
 UcScriptMsgConv.fms:228403	7af9468a4ce6	95c4c7fee575	I hope I can find a supplier I can trust around here.
 UcScriptMsgConv.fms:228404	e3666880358c	dcd1e34eb410	Ridiel... It's not your fault you're a half-elf.
@@ -17854,7 +17844,7 @@ UcScriptMsgConv.fms:229635	5baf497fd6ed	e91dcb6fcf09	I'll introduce you to every
 UcScriptMsgConv.fms:230003	2f672a388734	1d3f115232c1	Well, well... Rosalinde-sama.
 UcScriptMsgConv.fms:230005	66db7cd03d1f	cdcf5393af81	They're the Liberation Army from Cornia. They saved me.
 UcScriptMsgConv.fms:230007	b8beb54fac90	2c059987d58e	Railanor...
-UcScriptMsgConv.fms:230008	cf2189d08219	097acbe81a53	I know this town better than they do. I'll crush them here.
+UcScriptMsgConv.fms:230008	cf2189d08219	097acbe81a53	Inside the town, the terrain favors me. I'll crush them here.
 UcScriptMsgConv.fms:230009	234c0a789a38	dafa6a130384	Rosalinde, we need to fall back for now!
 UcScriptMsgConv.fms:230010	53517cc429a0	b6770414bc96	Enemy attack! Fight them off!
 UcScriptMsgConv.fms:230011	d5e3520fb23b	095506fb5865	We'll crush the rebels here! Don't let a single one escape!
@@ -17958,7 +17948,7 @@ under Zenoira's magick of control."
 UcScriptMsgConv.fms:246004	20831e63bbb6	ec3c3664825b	Why not take off that helmet and join the Liberation Army?
 UcScriptMsgConv.fms:246005	7a8dc4e17e63	cc217226afe9	...I don't know the man you're talking about.
 UcScriptMsgConv.fms:246400	e171e8de09a5	296f12f1f88c	Prince Alain... Hodrick...
-UcScriptMsgConv.fms:246401	ae8e799875e1	35ebb74b06ec	Renault... Are you sure?
+UcScriptMsgConv.fms:246401	ae8e799875e1	35ebb74b06ec	Renault... Are you ready to leave it at that?
 UcScriptMsgConv.fms:246403	24beb3b6843c	ea28069759be	Unable to bear my own shame and anger, I struggled to make whatever amends I could...
 UcScriptMsgConv.fms:246404	5b7210a40104	623d34fe1fc5	But in the end, I was only thinking of myself...
 UcScriptMsgConv.fms:246405	0c72516d8668	21e964e87aad	"There was no way to erase the suffering
@@ -20345,7 +20335,7 @@ UcScriptMsgConv.fms:312415	9e83513e0c52	ca9483864647	It's nice to do something l
 UcScriptMsgConv.fms:312416	60c6980db047	8a3d9b601a85	Chloe taught me how to make pie. #w(20)
 UcScriptMsgConv.fms:312417	515f65c590f0	2f2bd4d29a64	That takes me back...
 UcScriptMsgConv.fms:312418	e959ad6fae6a	05c05b9b16ad	It was so good we always wanted more.
-UcScriptMsgConv.fms:312419	c811f2e65477	a3b22961084a	Lex's mother used to treat us to it when we were kids.
+UcScriptMsgConv.fms:312419	c811f2e65477	a3b22961084a	Your mother used to treat us to it when we were kids.
 UcScriptMsgConv.fms:312420	2f7b7fbf6132	e5e33e12a133	Hahaha! You really loved it, Alain. I loved it too, so I was happy!
 UcScriptMsgConv.fms:312421	0854ae291152	21e3af2133ef	She always used to make it for us after training.
 UcScriptMsgConv.fms:312422	78f34cb0ff70	19df7dcbdbb0	I don't know if it's as good as Mom's, but give it a try!
@@ -22160,7 +22150,7 @@ UcScriptMsgConv.fms:335213	bb275c68567e	a3f86ec07a3c	That was the part where I w
 UcScriptMsgConv.fms:335214	4e9393a87b46	a8c0e64a2fcf	Once your cold clears up, let's go apologize to them...
 UcScriptMsgConv.fms:335215	33d4bad99aa9	6fae305aa729	I'll come along with you.
 UcScriptMsgConv.fms:335217	fbfb527ebc97	ded0bd1fadf7	That hot spring felt great, huh?
-UcScriptMsgConv.fms:335218	b7e74bb4b1f4	5573e10f1087	Yes, they did.
+UcScriptMsgConv.fms:335218	b7e74bb4b1f4	5573e10f1087	Yes, it did.
 UcScriptMsgConv.fms:335219	66b61b0f5e56	8bcdfc429716	You practically dragged me in... #w(20)I didn't have much choice.
 UcScriptMsgConv.fms:335220	4c8dbefca587	75ea398ba7f9	But my fatigue is gone, and my skin feels lovely.
 UcScriptMsgConv.fms:335221	119c995353e1	e3fcfb77b6fb	It warmed me right through. That's wonderful for someone as sensitive to cold as I am.
@@ -22266,7 +22256,7 @@ UcScriptMsgConv.fms:336827	76dc9da081a3	4cd302105a28	#w(20)Hey, Josef-sama. Why'
 UcScriptMsgConv.fms:336829	effc7a33fc2c	d72aee37f1b8	"Competing with someone on your level
 helps you improve faster."
 UcScriptMsgConv.fms:336831	a1b1a9741b05	6248732eb5d4	...It's your straightforward nature that makes me feel that way.
-UcScriptMsgConv.fms:336832	78bafa5b1ec2	7b35c9cfb4de	Yeah... Josef-sama. Actually, I was wondering how Mom's doing.
+UcScriptMsgConv.fms:336832	78bafa5b1ec2	7b35c9cfb4de	Ah... Josef-sama. Actually, I was wondering how Mom's doing.
 UcScriptMsgConv.fms:336834	840d1cbe11eb	cae6fead5872	Alain's going to have to live as king, right?
 UcScriptMsgConv.fms:336835	6ff865a6653f	3bd291f7cc32	He's not the Alain from the island anymore. It'd be strange for me to keep hanging around him forever.
 UcScriptMsgConv.fms:336837	28bded3c5a63	6f8c8ad3963e	"As one of His Highness's key supporters,
@@ -23314,7 +23304,7 @@ UcScriptMsgConv.fms:353200	7751b8831a11	87a50d8eb78c	Whew... The desert heat is 
 UcScriptMsgConv.fms:353202	db1845b1ddf2	4c69dee2736f	There, there... Hehe. #w(20)Does that feel nice?
 UcScriptMsgConv.fms:353203	154d9d45e24f	7ccce0246852	Fran-san, what are you doing out here?
 UcScriptMsgConv.fms:353205	f8ef064e6fd6	835e062322d0	It's how she keeps herself clean, but...
-UcScriptMsgConv.fms:353206	08b519e90833	c038736ecc24	Though I think she got a bit too excited about seeing all this sand in one place.
+UcScriptMsgConv.fms:353206	08b519e90833	c038736ecc24	She's never seen a sandpit this big before, so she got a little carried away.
 UcScriptMsgConv.fms:353207	d622d0063e6b	9dce594f8615	"No, that's enough.
 Come on, time to go."
 UcScriptMsgConv.fms:353208	58cf130e98ed	62ea86da50b0	Waaaaah! Waaaaah!
@@ -26412,7 +26402,7 @@ UcScriptMsgConv.fms:386026	b15838db5813	59af6eca681a	Even if the war ends...
 UcScriptMsgConv.fms:386027	6c8c30a32364	9fcd00f18452	I realized I couldn't truly be happy without my irreplaceable friend by my side.
 UcScriptMsgConv.fms:386028	afd673e122f8	59f291c5eed6	...#w(20)A friend... Just a friend, huh.
 UcScriptMsgConv.fms:386029	f4034f87a7f7	a4f786dd9985	That's right... I feel the same.
-UcScriptMsgConv.fms:386030	8d58f4b3a875	b0bd7c6a7bd8	I don’t want to lose any of them. #w(20)Not Alain, Lex, Chloe, or Josef-sama.
+UcScriptMsgConv.fms:386030	8d58f4b3a875	b0bd7c6a7bd8	I don't want to lose anyone. #w(20)Not you, Lex, Chloe, or Josef-sama.
 UcScriptMsgConv.fms:386031	0e0ea8dae2b1	77173c0dc59c	But I'm sure we can make it through the war without losing anyone.
 UcScriptMsgConv.fms:386032	d4da2e7a93d5	7867ab532aab	I managed to come back alive myself, #w(20)after all.
 UcScriptMsgConv.fms:386033	d10b2ff576f5	f479ad57eec8	I'm sure it'll work out...
@@ -26772,7 +26762,7 @@ UcScriptMsgConv.fms:390020	9028dc4651e0	e1a3bf452b36	Maybe I'll leave this one t
 UcScriptMsgConv.fms:390021	bb0d6be4ddb9	aa5fe2fa13b8	You pushed yourself too hard when you first joined the Liberation Army, too.
 UcScriptMsgConv.fms:390022	407fd9c4c095	0f05cd8bf67e	As though you were desperate to prove yourself.
 UcScriptMsgConv.fms:390023	f6564ec26edf	f00fd9da9507	It was the only way an ex-mercenary like me could earn their trust.
-UcScriptMsgConv.fms:390024	f48b5db0b570	4c5929a50e02	When I found my way into the Liberation Army, Josef-san took me under his wing.
+UcScriptMsgConv.fms:390024	f48b5db0b570	4c5929a50e02	When I found my way into the Liberation Army, you looked out for me, Josef-san.
 UcScriptMsgConv.fms:390025	87832b7befb9	38b2caaf6067	I was just keeping an eye on you.
 UcScriptMsgConv.fms:390026	8b9f778bb0dc	ce36e6bd1973	I couldn't allow someone we'd recruited to turn out to be a spy.
 UcScriptMsgConv.fms:390028	c4c69761f824	ba4f8112a4f4	That's exactly why I'm grateful you let me stay in the Liberation Army.
@@ -27395,7 +27385,7 @@ UcScriptMsgConv.fms:398803	3914e4a3ef41	48366e38a0dd	Y-Yeah, of course... #w(30)
 UcScriptMsgConv.fms:398804	5af68b0009ee	981b8835a338	No, your hard work helped the operation go smoothly.
 UcScriptMsgConv.fms:398805	6ab1176e7b0f	329c31f7530c	I'm not mad at you.
 UcScriptMsgConv.fms:398806	9802a7150c90	6cd6c3f74592	You really mean that...?
-UcScriptMsgConv.fms:398807	2b6e9caa85b6	d61a1ca23bc0	I did think anyone who could act that way in those circumstances might go on to great things.
+UcScriptMsgConv.fms:398807	2b6e9caa85b6	d61a1ca23bc0	I did think you'd grow into someone remarkable, acting like that under the circumstances.
 UcScriptMsgConv.fms:398809	6a9253a2ad2a	e0ec86db8486	Getting praised by Rosalinde-sama... Guess I'm pretty impressive, huh?
 UcScriptMsgConv.fms:398810	48da9c1a9273	013bec33b5a8	...Phew... Hehe. That's just what I mean.
 UcScriptMsgConv.fms:398811	2b2c7e5f80a8	c791d1d665f3	But yes...
